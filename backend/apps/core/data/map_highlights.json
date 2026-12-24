@@ -1,0 +1,5213 @@
+{
+ "note": "选手操作锦集为按选手风格与经典名场面整理的战术复盘动效演示：选手、战队为其公开赛场身份，具体站位 / 道具 / 击杀轨迹为示意推演，不是赛事录像，仅用于课程项目演示。",
+ "total": 40,
+ "maps": {
+  "mirage": {
+   "mirage-a-site": [
+    {
+     "id": "mirage-a-1",
+     "player": "ZywOo",
+     "team": "Vitality",
+     "role": "狙击手",
+     "title": "A 点 1v2 残局：三箱拉枪线",
+     "tag": "残局",
+     "weapon": "AWP",
+     "situation": "CT 只剩 ZywOo 一人，T 已下包：一人架三箱，一人藏在包点后。",
+     "steps": [
+      "先丢烟遮住三箱侧翼，拆掉 T 的交叉火力",
+      "卡着爆点时间差拉出，先狙掉近点 T1",
+      "假拆骗出最后一人，切枪完成 1v2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "ZywOo",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.09
+        ],
+        [
+         0.35,
+         -0.06,
+         0.06
+        ],
+        [
+         0.62,
+         0.0,
+         0.03
+        ],
+        [
+         1.0,
+         0.05,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.12
+        ],
+        [
+         0.5,
+         0.07,
+         0.11
+        ],
+        [
+         1.0,
+         0.06,
+         0.1
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         -0.02,
+         -0.09
+        ],
+        [
+         0.7,
+         -0.02,
+         -0.09
+        ],
+        [
+         1.0,
+         0.03,
+         -0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "smoke",
+       "x": -0.02,
+       "y": 0.12,
+       "text": "封烟遮住三箱侧翼"
+      },
+      {
+       "t": 0.56,
+       "type": "kill",
+       "target": 1,
+       "x": 0.069,
+       "y": 0.109,
+       "text": "先手狙掉近点 T1"
+      },
+      {
+       "t": 0.84,
+       "type": "kill",
+       "target": 2,
+       "x": 0.003,
+       "y": -0.085,
+       "text": "假拆骗枪收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1LFtwefEDV",
+      "cid": 25850218188,
+      "title": "这不是透视？3年Top1选手ZywOo的CS2个人集锦！",
+      "author": "逐帧Explore",
+      "duration": 322,
+      "duration_text": "5:22",
+      "url": "https://www.bilibili.com/video/BV1LFtwefEDV",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1LFtwefEDV&page=1&high_quality=1&danmaku=0&autoplay=1&cid=25850218188&aid=113131904831344"
+     }
+    }
+   ],
+   "mirage-connector": [
+    {
+     "id": "mirage-c-1",
+     "player": "ropz",
+     "team": "Vitality",
+     "role": "自由人",
+     "title": "拱门绕后：连接偷背身",
+     "tag": "绕后",
+     "weapon": "M4A1-S",
+     "situation": "T 从 A 点压出，jungle 与拱门被占；ropz 从 CT 家静步摸到连接背身。",
+     "steps": [
+      "静步贴墙到连接口，听清两人站位",
+      "瞬爆闪进拱门，先打背身位的 T1",
+      "不给换枪时间，转身补掉补枪的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "ropz",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.4,
+         -0.04,
+         0.05
+        ],
+        [
+         0.7,
+         0.02,
+         -0.02
+        ],
+        [
+         1.0,
+         0.08,
+         -0.06
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.07,
+         -0.04
+        ],
+        [
+         1.0,
+         0.06,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.11,
+         0.03
+        ],
+        [
+         0.6,
+         0.1,
+         0.02
+        ],
+        [
+         1.0,
+         0.09,
+         0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.28,
+       "type": "flash",
+       "x": 0.03,
+       "y": -0.02,
+       "text": "瞬爆闪致盲拱门"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.065,
+       "y": -0.035,
+       "text": "背身先收 T1"
+      },
+      {
+       "t": 0.8,
+       "type": "kill",
+       "target": 2,
+       "x": 0.095,
+       "y": 0.02,
+       "text": "转身补掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1mYrjBFE2z",
+      "cid": 35371221814,
+      "title": "高智商选手·责任神！RopZ荣获2025年度TOP3！年度精彩时刻合集！同时荣获年度最佳收割者！",
+      "author": "AYCS2",
+      "duration": 841,
+      "duration_text": "14:01",
+      "url": "https://www.bilibili.com/video/BV1mYrjBFE2z",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1mYrjBFE2z&page=1&high_quality=1&danmaku=0&autoplay=1&cid=35371221814&aid=115887948504971"
+     }
+    }
+   ],
+   "mirage-mid": [
+    {
+     "id": "mirage-m-1",
+     "player": "NiKo",
+     "team": "Falcons",
+     "role": "步枪手",
+     "title": "中路首杀：窗口预瞄秒杀",
+     "tag": "首杀",
+     "weapon": "AK-47",
+     "situation": "双方中路抢点，T 一人卡窗口、一人从小道补防；NiKo 带烟抢第一枪位。",
+     "steps": [
+      "先封烟断开远点视野，只打近点窗口",
+      "准星卡在窗口右半格，先手一枪秒掉",
+      "顺手拉小台阶，打掉补枪的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "NiKo",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         -0.06
+        ],
+        [
+         0.5,
+         -0.02,
+         0.0
+        ],
+        [
+         0.65,
+         0.03,
+         0.02
+        ],
+        [
+         1.0,
+         0.05,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.09,
+         -0.01
+        ],
+        [
+         0.72,
+         0.08,
+         0.0
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.05,
+         -0.1
+        ],
+        [
+         0.9,
+         0.04,
+         -0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.22,
+       "type": "smoke",
+       "x": 0.08,
+       "y": 0.05,
+       "text": "烟封中路远点"
+      },
+      {
+       "t": 0.58,
+       "type": "kill",
+       "target": 1,
+       "x": 0.082,
+       "y": -0.002,
+       "text": "预瞄窗口先手秒杀"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 2,
+       "x": 0.04,
+       "y": -0.08,
+       "text": "拉台阶收掉补枪 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1qzmwBnEuc",
+      "cid": 34577319570,
+      "title": "预瞄+点射=视觉盛宴！曾经的世一步NiKo到底有多强？｜选手TOP操作盘点",
+      "author": "滤纸研究社",
+      "duration": 1499,
+      "duration_text": "24:59",
+      "url": "https://www.bilibili.com/video/BV1qzmwBnEuc",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1qzmwBnEuc&page=1&high_quality=1&danmaku=0&autoplay=1&cid=34577319570&aid=115679390866176"
+     }
+    }
+   ],
+   "mirage-b-site": [
+    {
+     "id": "mirage-b-1",
+     "player": "donk",
+     "team": "Spirit",
+     "role": "突破手",
+     "title": "B 点突破：双架清点 3 杀",
+     "tag": "突破",
+     "weapon": "AK-47",
+     "situation": "Spirit 决定强攻 B 点，donk 与队友一前一后准备进点。",
+     "steps": [
+      "闪光弹开路，和队友一前一后进 B 点",
+      "先清门口 T1，再拉进包点打掉 T2",
+      "与队友形成夹角，收掉残血 T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "donk",
+       "path": [
+        [
+         0.0,
+         -0.09,
+         0.1
+        ],
+        [
+         0.35,
+         -0.03,
+         0.05
+        ],
+        [
+         0.55,
+         0.03,
+         -0.02
+        ],
+        [
+         1.0,
+         0.08,
+         -0.07
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.04,
+         0.06
+        ],
+        [
+         0.5,
+         0.03,
+         0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.04
+        ],
+        [
+         0.62,
+         0.07,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         -0.02,
+         -0.08
+        ],
+        [
+         0.85,
+         -0.01,
+         -0.07
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.12
+        ],
+        [
+         0.6,
+         -0.05,
+         0.04
+        ],
+        [
+         1.0,
+         -0.02,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "flash",
+       "x": 0.02,
+       "y": 0.03,
+       "text": "闪进 B 点"
+      },
+      {
+       "t": 0.42,
+       "type": "kill",
+       "target": 1,
+       "x": 0.032,
+       "y": 0.052,
+       "text": "先手清掉门口 T1"
+      },
+      {
+       "t": 0.66,
+       "type": "kill",
+       "target": 2,
+       "x": 0.07,
+       "y": -0.03,
+       "text": "拉进包点收掉 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 3,
+       "x": -0.01,
+       "y": -0.07,
+       "text": "和队友夹掉 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1vWr8BCEwD",
+      "cid": 35331506830,
+      "title": "极致暴力TOP2！Donk年度精彩时刻合集！多项数据排名第一！荣获年度最佳突破手！年度最佳高光时刻！",
+      "author": "AYCS2",
+      "duration": 1827,
+      "duration_text": "30:27",
+      "url": "https://www.bilibili.com/video/BV1vWr8BCEwD",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1vWr8BCEwD&page=1&high_quality=1&danmaku=0&autoplay=1&cid=35331506830&aid=115879777998550"
+     }
+    }
+   ],
+   "mirage-b-apps": [
+    {
+     "id": "mirage-ba-1",
+     "player": "m0NESY",
+     "team": "Falcons",
+     "role": "狙击手",
+     "title": "下水道回防：AWP 封死 B 小",
+     "tag": "回防",
+     "weapon": "AWP",
+     "situation": "B 点告急，m0NESY 从下水道回防，队友报点两人在 B 小架枪。",
+     "steps": [
+      "回防先报点，让队友丢烟封 B 小",
+      "下水道口架住第一身位，先狙掉 T1",
+      "不开镜预瞄 B 小拐角，收掉最后一人"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "m0NESY",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.11
+        ],
+        [
+         0.4,
+         -0.05,
+         0.06
+        ],
+        [
+         0.8,
+         0.0,
+         0.02
+        ],
+        [
+         1.0,
+         0.02,
+         0.0
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.07,
+         -0.06
+        ],
+        [
+         0.5,
+         0.06,
+         -0.05
+        ],
+        [
+         1.0,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.1,
+         0.02
+        ],
+        [
+         0.7,
+         0.09,
+         0.02
+        ],
+        [
+         1.0,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.2,
+       "type": "smoke",
+       "x": 0.05,
+       "y": 0.04,
+       "text": "烟封住 B 小"
+      },
+      {
+       "t": 0.52,
+       "type": "kill",
+       "target": 1,
+       "x": 0.06,
+       "y": -0.05,
+       "text": "下水道口先狙一个"
+      },
+      {
+       "t": 0.82,
+       "type": "kill",
+       "target": 2,
+       "x": 0.086,
+       "y": 0.024,
+       "text": "架死 B 小最后一人"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1MjkvzqEfX",
+      "cid": 44112611851,
+      "title": "简直是艺术！m0nesy告诉你什么叫做优雅残局！",
+      "author": "AYCS2",
+      "duration": 142,
+      "duration_text": "2:22",
+      "url": "https://www.bilibili.com/video/BV1MjkvzqEfX",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1MjkvzqEfX&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44112611851&aid=117717252184454"
+     }
+    }
+   ]
+  },
+  "inferno": {
+   "inferno-a-site": [
+    {
+     "id": "inferno-a-1",
+     "player": "w0nderful",
+     "team": "NAVI",
+     "role": "狙击手",
+     "title": "A 点回防：大狙一封二",
+     "tag": "回防",
+     "weapon": "AWP",
+     "situation": "T 已下包在 A 点：一人守二楼、一人藏在包点后；w0nderful 从 CT 家回防。",
+     "steps": [
+      "先让队友丢闪，自己架住二楼口",
+      "闪爆瞬间拉出，一枪带走二楼的 T1",
+      "退回包点掩体，切位收掉最后一人"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "w0nderful",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.4,
+         -0.04,
+         0.05
+        ],
+        [
+         0.75,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.03,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.06
+        ],
+        [
+         0.55,
+         0.07,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.1,
+         0.04
+        ],
+        [
+         0.85,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.2,
+       "type": "flash",
+       "x": 0.04,
+       "y": 0.0,
+       "text": "队友闪二楼口"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.071,
+       "y": -0.051,
+       "text": "先手狙掉二楼 T1"
+      },
+      {
+       "t": 0.82,
+       "type": "kill",
+       "target": 2,
+       "x": 0.081,
+       "y": 0.03,
+       "text": "退回包点收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1F9Vz62EnA",
+      "cid": 38795021339,
+      "title": "疯狂形态！| w0nderful - 2025&2026年度最佳集锦 - CS2高光时刻",
+      "author": "莫发大叔",
+      "duration": 977,
+      "duration_text": "16:17",
+      "url": "https://www.bilibili.com/video/BV1F9Vz62EnA",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1F9Vz62EnA&page=1&high_quality=1&danmaku=0&autoplay=1&cid=38795021339&aid=116679262608264"
+     }
+    }
+   ],
+   "inferno-apps": [
+    {
+     "id": "inferno-ap-1",
+     "player": "mezii",
+     "team": "Vitality",
+     "role": "辅助",
+     "title": "二楼反清：闪火连招",
+     "tag": "反清",
+     "weapon": "M4A4",
+     "situation": "T 占了 A 二楼并沿公寓压出；mezii 与队友准备把二楼清回来。",
+     "steps": [
+      "先手燃烧弹封住二楼口",
+      "烧出人后跟闪拉出，打掉 T1",
+      "与队友一左一右夹击，清掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "mezii",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         -0.1
+        ],
+        [
+         0.35,
+         -0.04,
+         -0.04
+        ],
+        [
+         0.6,
+         0.03,
+         0.02
+        ],
+        [
+         1.0,
+         0.06,
+         0.06
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         0.08
+        ],
+        [
+         0.5,
+         0.05,
+         0.07
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.1,
+         0.0
+        ],
+        [
+         0.8,
+         0.09,
+         0.01
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.13,
+         -0.12
+        ],
+        [
+         0.7,
+         -0.02,
+         0.05
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.15,
+       "type": "molotov",
+       "x": 0.06,
+       "y": 0.06,
+       "text": "火烧二楼口"
+      },
+      {
+       "t": 0.3,
+       "type": "flash",
+       "x": 0.02,
+       "y": 0.02,
+       "text": "跟闪拉出"
+      },
+      {
+       "t": 0.52,
+       "type": "kill",
+       "target": 1,
+       "x": 0.05,
+       "y": 0.07,
+       "text": "打掉被火逼出的 T1"
+      },
+      {
+       "t": 0.84,
+       "type": "kill",
+       "target": 2,
+       "x": 0.09,
+       "y": 0.01,
+       "text": "和队友夹掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1h1nKzBEjV",
+      "cid": 32566872294,
+      "title": "“英一步”   mezii     2025年奥斯汀major名场面集锦！",
+      "author": "攸城欢少",
+      "duration": 228,
+      "duration_text": "3:48",
+      "url": "https://www.bilibili.com/video/BV1h1nKzBEjV",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1h1nKzBEjV&page=1&high_quality=1&danmaku=0&autoplay=1&cid=32566872294&aid=115250984655094"
+     }
+    }
+   ],
+   "inferno-banana": [
+    {
+     "id": "inferno-ba-1",
+     "player": "frozen",
+     "team": "FaZe",
+     "role": "步枪手",
+     "title": "香蕉道三杀：火雷逼退",
+     "tag": "突破",
+     "weapon": "AK-47",
+     "situation": "FaZe 开局强压香蕉道，frozen 身位最前。",
+     "steps": [
+      "燃烧弹封住香蕉道口，逼 T 后退",
+      "趁着火势拉近点，先收掉 T1",
+      "不给喘息，连续清掉 T2 与 T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "frozen",
+       "path": [
+        [
+         0.0,
+         -0.08,
+         0.11
+        ],
+        [
+         0.3,
+         -0.02,
+         0.06
+        ],
+        [
+         0.55,
+         0.04,
+         0.01
+        ],
+        [
+         1.0,
+         0.09,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.45,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.03
+        ],
+        [
+         0.7,
+         0.08,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.11,
+         0.09
+        ],
+        [
+         0.9,
+         0.1,
+         0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.12,
+       "type": "molotov",
+       "x": 0.04,
+       "y": -0.02,
+       "text": "火封香蕉道口"
+      },
+      {
+       "t": 0.34,
+       "type": "kill",
+       "target": 1,
+       "x": 0.052,
+       "y": -0.032,
+       "text": "火退瞬间先收 T1"
+      },
+      {
+       "t": 0.6,
+       "type": "kill",
+       "target": 2,
+       "x": 0.081,
+       "y": 0.039,
+       "text": "拉近点打掉 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 3,
+       "x": 0.1,
+       "y": 0.08,
+       "text": "追进拐角收掉 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1TeqcBzEKq",
+      "cid": 35219310182,
+      "title": "你滴寒王残局猖狂！frozen荣获2025年度TOP8！年度名场面合集！",
+      "author": "AYCS2",
+      "duration": 691,
+      "duration_text": "11:31",
+      "url": "https://www.bilibili.com/video/BV1TeqcBzEKq",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1TeqcBzEKq&page=1&high_quality=1&danmaku=0&autoplay=1&cid=35219310182&aid=115846106060615"
+     }
+    }
+   ],
+   "inferno-b-site": [
+    {
+     "id": "inferno-bs-1",
+     "player": "donk",
+     "team": "Spirit",
+     "role": "突破手",
+     "title": "B 点 1v3：棺材位反杀",
+     "tag": "残局",
+     "weapon": "AK-47",
+     "situation": "Spirit 只剩 donk 一人，T 三人从棺材与包点两侧压进 B 点。",
+     "steps": [
+      "残局先用烟断开棺材位视野",
+      "先打掉近点 T1，再自闪拉出打掉 T2",
+      "最后听声辨位，收掉包点后的 T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "donk",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.09
+        ],
+        [
+         0.35,
+         -0.05,
+         0.04
+        ],
+        [
+         0.65,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.07,
+         -0.05
+        ],
+        [
+         0.5,
+         0.06,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.1,
+         0.03
+        ],
+        [
+         0.7,
+         0.09,
+         0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.02,
+         0.1
+        ],
+        [
+         0.9,
+         0.03,
+         0.09
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.15,
+       "type": "smoke",
+       "x": 0.04,
+       "y": -0.02,
+       "text": "烟封棺材位"
+      },
+      {
+       "t": 0.36,
+       "type": "kill",
+       "target": 1,
+       "x": 0.063,
+       "y": -0.043,
+       "text": "先手打掉 T1"
+      },
+      {
+       "t": 0.6,
+       "type": "flash",
+       "x": 0.0,
+       "y": 0.04,
+       "text": "自闪后拉出"
+      },
+      {
+       "t": 0.68,
+       "type": "kill",
+       "target": 2,
+       "x": 0.09,
+       "y": 0.02,
+       "text": "再收 T2"
+      },
+      {
+       "t": 0.9,
+       "type": "kill",
+       "target": 3,
+       "x": 0.03,
+       "y": 0.09,
+       "text": "1v1 拿下 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1sqcTeRE9p",
+      "cid": 27824752691,
+      "title": "魔童降世荣誉满身！donk年度名场面合集！荣获2024年度TOP1+最佳选手+最佳新秀+最佳破局者！",
+      "author": "AYCS2",
+      "duration": 1846,
+      "duration_text": "30:46",
+      "url": "https://www.bilibili.com/video/BV1sqcTeRE9p",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1sqcTeRE9p&page=1&high_quality=1&danmaku=0&autoplay=1&cid=27824752691&aid=113813328305469"
+     }
+    }
+   ],
+   "inferno-mid": [
+    {
+     "id": "inferno-m-1",
+     "player": "jL",
+     "team": "NAVI",
+     "role": "步枪手",
+     "title": "连接补枪：拱门双杀",
+     "tag": "补枪",
+     "weapon": "M4A1-S",
+     "situation": "中路队友被 T 压退，jL 从连接方向上前补枪，拱门后还有一名 T。",
+     "steps": [
+      "等队友先拉枪线，自己跟闪补位",
+      "队友倒地前先补掉 T1",
+      "与队友双架，收掉拱门后的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "jL",
+       "path": [
+        [
+         0.0,
+         -0.08,
+         0.09
+        ],
+        [
+         0.4,
+         -0.02,
+         0.04
+        ],
+        [
+         0.7,
+         0.05,
+         0.0
+        ],
+        [
+         1.0,
+         0.08,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         0.02
+        ],
+        [
+         0.5,
+         0.05,
+         0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         -0.05
+        ],
+        [
+         0.75,
+         0.08,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.6,
+         0.02,
+         0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "flash",
+       "x": 0.04,
+       "y": -0.01,
+       "text": "闪拱门"
+      },
+      {
+       "t": 0.45,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": 0.02,
+       "text": "补枪打掉 T1"
+      },
+      {
+       "t": 0.78,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": -0.04,
+       "text": "跟队友一起收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1xM4m1X7qw",
+      "cid": 1495640753,
+      "title": "jL - Major MVP - 高光集锦 - CS2 PGL 哥本哈根 2024 Major!",
+      "author": "NAVI-CSGO",
+      "duration": 478,
+      "duration_text": "7:58",
+      "url": "https://www.bilibili.com/video/BV1xM4m1X7qw",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1xM4m1X7qw&page=1&high_quality=1&danmaku=0&autoplay=1&cid=1495640753&aid=1302618045"
+     }
+    }
+   ]
+  },
+  "nuke": {
+   "nuke-a-site": [
+    {
+     "id": "nuke-a-1",
+     "player": "sh1ro",
+     "team": "Spirit",
+     "role": "狙击手",
+     "title": "A 点铁门：1v2 残局",
+     "tag": "残局",
+     "weapon": "AWP",
+     "situation": "Spirit 只剩 sh1ro，T 已下包 A 点：一人看铁门，一人藏在包点后。",
+     "steps": [
+      "退到铁门后，先封烟拖时间",
+      "架住铁门缝，先手狙掉探头的 T1",
+      "切副武器拉进包点，收掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "sh1ro",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.05
+        ],
+        [
+         0.4,
+         -0.06,
+         0.02
+        ],
+        [
+         0.75,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.04,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.07,
+         -0.04
+        ],
+        [
+         0.55,
+         0.06,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.85,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.2,
+       "type": "smoke",
+       "x": 0.02,
+       "y": 0.06,
+       "text": "烟封铁门"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.061,
+       "y": -0.031,
+       "text": "架铁门先狙 T1"
+      },
+      {
+       "t": 0.84,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "拉进包点收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1pN8h6KETw",
+      "cid": 41197962550,
+      "title": "残局大师！各主播看sh1ro残局1v2假拆骗枪三杀翻盘！灵性大心脏选手！",
+      "author": "切斯特片片",
+      "duration": 504,
+      "duration_text": "8:24",
+      "url": "https://www.bilibili.com/video/BV1pN8h6KETw",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1pN8h6KETw&page=1&high_quality=1&danmaku=0&autoplay=1&cid=41197962550&aid=117145669338795"
+     }
+    }
+   ],
+   "nuke-outside": [
+    {
+     "id": "nuke-o-1",
+     "player": "NiKo",
+     "team": "Falcons",
+     "role": "步枪手",
+     "title": "外场油罐三连杀",
+     "tag": "外场",
+     "weapon": "AK-47",
+     "situation": "Falcons 开局抢外场，NiKo 沿油罐一路向前。",
+     "steps": [
+      "跟闪出外场，先抢油罐掩体",
+      "清掉近点 T1 后拉中，收掉 T2",
+      "不贪枪，稳住准星打掉最后的 T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "NiKo",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.35,
+         -0.04,
+         0.04
+        ],
+        [
+         0.6,
+         0.02,
+         -0.02
+        ],
+        [
+         1.0,
+         0.07,
+         -0.07
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         0.07
+        ],
+        [
+         0.45,
+         0.05,
+         0.06
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         -0.01
+        ],
+        [
+         0.7,
+         0.08,
+         0.0
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.11,
+         -0.09
+        ],
+        [
+         0.9,
+         0.1,
+         -0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.15,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.04,
+       "text": "闪外场"
+      },
+      {
+       "t": 0.38,
+       "type": "kill",
+       "target": 1,
+       "x": 0.052,
+       "y": 0.062,
+       "text": "先收油罐旁 T1"
+      },
+      {
+       "t": 0.62,
+       "type": "kill",
+       "target": 2,
+       "x": 0.081,
+       "y": -0.001,
+       "text": "拉中外场打掉 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 3,
+       "x": 0.1,
+       "y": -0.08,
+       "text": "追上斜坡收掉 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV123411b75J",
+      "cid": 438397710,
+      "title": "《Major Niko 核子危机 背身 沙鹰 3发 名场面》",
+      "author": "呵呵丨口可",
+      "duration": 38,
+      "duration_text": "0:38",
+      "url": "https://www.bilibili.com/video/BV123411b75J",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV123411b75J&page=1&high_quality=1&danmaku=0&autoplay=1&cid=438397710&aid=421559160"
+     }
+    }
+   ],
+   "nuke-ramp": [
+    {
+     "id": "nuke-r-1",
+     "player": "b1t",
+     "team": "NAVI",
+     "role": "步枪手",
+     "title": "黄房爆头：三楼 3 杀",
+     "tag": "突破",
+     "weapon": "M4A1-S",
+     "situation": "NAVI 决定从黄房进 A 点，b1t 负责走第一个身位。",
+     "steps": [
+      "闪光开路进黄房，抢占三楼",
+      "先秒近点 T1，再拉上去清 T2",
+      "压住黄房口，收掉想回防的 T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "b1t",
+       "path": [
+        [
+         0.0,
+         -0.09,
+         0.1
+        ],
+        [
+         0.35,
+         -0.03,
+         0.05
+        ],
+        [
+         0.6,
+         0.03,
+         0.0
+        ],
+        [
+         1.0,
+         0.08,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.04,
+         -0.03
+        ],
+        [
+         0.42,
+         0.03,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.08,
+         0.03
+        ],
+        [
+         0.68,
+         0.07,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.01,
+         0.09
+        ],
+        [
+         0.9,
+         0.0,
+         0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.14,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "闪黄房"
+      },
+      {
+       "t": 0.36,
+       "type": "kill",
+       "target": 1,
+       "x": 0.031,
+       "y": -0.021,
+       "text": "先手爆头 T1"
+      },
+      {
+       "t": 0.64,
+       "type": "kill",
+       "target": 2,
+       "x": 0.071,
+       "y": 0.039,
+       "text": "拉三楼打掉 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 3,
+       "x": 0.0,
+       "y": 0.08,
+       "text": "收掉黄房口 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1GZC1zVENY",
+      "cid": 44426332475,
+      "title": "总决赛1v5名场面！各主播震惊b1t绝境1v5残局逆天3杀+拖够C4时间！Major决赛1v5翻盘名场面！",
+      "author": "CS2主播赛事名场面",
+      "duration": 362,
+      "duration_text": "6:02",
+      "url": "https://www.bilibili.com/video/BV1GZC1zVENY",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1GZC1zVENY&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44426332475&aid=117779478938017"
+     }
+    }
+   ],
+   "nuke-lobby": [
+    {
+     "id": "nuke-l-1",
+     "player": "apEX",
+     "team": "Vitality",
+     "role": "指挥",
+     "title": "匪厅假打：转点 A 点",
+     "tag": "指挥",
+     "weapon": "AK-47",
+     "situation": "Vitality 在匪厅做假动作骗 CT 回防，随后全队转 A 点。",
+     "steps": [
+      "先让队友在匪厅放烟制造假象",
+      "全队同步闪光直接压进 A 点",
+      "三人分摊角度，先收 T1 再夹掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "apEX",
+       "path": [
+        [
+         0.0,
+         -0.09,
+         0.1
+        ],
+        [
+         0.3,
+         -0.02,
+         0.05
+        ],
+        [
+         0.6,
+         0.04,
+         0.0
+        ],
+        [
+         1.0,
+         0.08,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         0.07
+        ],
+        [
+         0.5,
+         0.05,
+         0.06
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         -0.02
+        ],
+        [
+         0.8,
+         0.08,
+         -0.01
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友A",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.7,
+         0.0,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友B",
+       "path": [
+        [
+         0.0,
+         -0.13,
+         0.08
+        ],
+        [
+         0.75,
+         0.03,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.12,
+       "type": "smoke",
+       "x": 0.05,
+       "y": 0.07,
+       "text": "烟封匪厅口"
+      },
+      {
+       "t": 0.34,
+       "type": "flash",
+       "x": 0.02,
+       "y": 0.02,
+       "text": "全队闪进"
+      },
+      {
+       "t": 0.52,
+       "type": "kill",
+       "target": 1,
+       "x": 0.05,
+       "y": 0.06,
+       "text": "先手打掉 T1"
+      },
+      {
+       "t": 0.8,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": -0.01,
+       "text": "三人夹掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1J1HGe7ELo",
+      "cid": 25617893769,
+      "title": "“豆战圣佛”     apEX      封神名场面集锦！",
+      "author": "攸城欢少",
+      "duration": 454,
+      "duration_text": "7:34",
+      "url": "https://www.bilibili.com/video/BV1J1HGe7ELo",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1J1HGe7ELo&page=1&high_quality=1&danmaku=0&autoplay=1&cid=25617893769&aid=113048522196778"
+     }
+    }
+   ],
+   "nuke-b-site": [
+    {
+     "id": "nuke-bs-1",
+     "player": "torzsi",
+     "team": "MOUZ",
+     "role": "狙击手",
+     "title": "B 点大厅狙：封死通风口",
+     "tag": "回防",
+     "weapon": "AWP",
+     "situation": "T 下包 B 点，一人守大厅、一人从通风口绕后；torzsi 从 B 厅回防。",
+     "steps": [
+      "从大厅回防，先让队友闪口",
+      "架住通风口，先手狙掉钻出的 T1",
+      "换到铁柜侧，收掉最后一人"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "torzsi",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.08
+        ],
+        [
+         0.4,
+         -0.04,
+         0.03
+        ],
+        [
+         0.75,
+         0.0,
+         -0.02
+        ],
+        [
+         1.0,
+         0.03,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.06
+        ],
+        [
+         0.5,
+         0.05,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.02
+        ],
+        [
+         0.82,
+         0.08,
+         0.01
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.1
+        ],
+        [
+         0.65,
+         0.02,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "闪大厅"
+      },
+      {
+       "t": 0.45,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.051,
+       "text": "架通风口先狙 T1"
+      },
+      {
+       "t": 0.8,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.01,
+       "text": "换位收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1imCqYmEzA",
+      "cid": 27537834146,
+      "title": "不打简单枪的狙击手！拖神2024名场面合集！torzsi荣获2024年度TOP20！",
+      "author": "AYCS2",
+      "duration": 664,
+      "duration_text": "11:04",
+      "url": "https://www.bilibili.com/video/BV1imCqYmEzA",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1imCqYmEzA&page=1&high_quality=1&danmaku=0&autoplay=1&cid=27537834146&aid=113717312233280"
+     }
+    }
+   ]
+  },
+  "ancient": {
+   "ancient-a-site": [
+    {
+     "id": "ancient-a-1",
+     "player": "m0NESY",
+     "team": "Falcons",
+     "role": "狙击手",
+     "title": "A 点大狙 1v2 残局",
+     "tag": "残局",
+     "weapon": "AWP",
+     "situation": "Falcons 只剩 m0NESY 一人，T 两人从 A 厅与包点后夹击。",
+     "steps": [
+      "退到 A 点后侧，先封烟断开 A 厅",
+      "架住石板缝，先手狙掉 T1",
+      "利用掩体换位，收掉最后的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "m0NESY",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.08
+        ],
+        [
+         0.4,
+         -0.05,
+         0.03
+        ],
+        [
+         0.75,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.05
+        ],
+        [
+         0.5,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.84,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.2,
+       "type": "smoke",
+       "x": 0.01,
+       "y": 0.07,
+       "text": "烟封 A 厅"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.05,
+       "y": -0.04,
+       "text": "先手狙掉 T1"
+      },
+      {
+       "t": 0.84,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "拉回包点收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV117kyzoE7J",
+      "cid": 44135942476,
+      "title": "史上最绝望之人😭！各主播难绷m0NESY大狙冲锋双杀+残局1v2逆天4杀！下局4个队友瞬间死光奖励小孩1v5残局！",
+      "author": "CS2主播赛事名场面",
+      "duration": 653,
+      "duration_text": "10:53",
+      "url": "https://www.bilibili.com/video/BV117kyzoE7J",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV117kyzoE7J&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44135942476&aid=117722067241278"
+     }
+    }
+   ],
+   "ancient-a-hall": [
+    {
+     "id": "ancient-ah-1",
+     "player": "Jimpphat",
+     "team": "MOUZ",
+     "role": "步枪手",
+     "title": "长廊穿烟连杀",
+     "tag": "突破",
+     "weapon": "M4A1-S",
+     "situation": "MOUZ 进攻 A 厅，Jimpphat 用烟遮住长廊视野后强压。",
+     "steps": [
+      "用烟遮住长廊视野，贴墙前压",
+      "听脚步声穿烟打掉 T1",
+      "拉出长廊连续清掉 T2、T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "Jimpphat",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.09
+        ],
+        [
+         0.3,
+         -0.04,
+         0.05
+        ],
+        [
+         0.58,
+         0.02,
+         0.0
+        ],
+        [
+         1.0,
+         0.07,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.05,
+         -0.03
+        ],
+        [
+         0.5,
+         0.04,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.08,
+         0.03
+        ],
+        [
+         0.72,
+         0.07,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.02,
+         0.09
+        ],
+        [
+         0.9,
+         0.01,
+         0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.14,
+       "type": "smoke",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "烟封长廊口"
+      },
+      {
+       "t": 0.34,
+       "type": "kill",
+       "target": 1,
+       "x": 0.043,
+       "y": -0.023,
+       "text": "穿烟先收 T1"
+      },
+      {
+       "t": 0.6,
+       "type": "kill",
+       "target": 2,
+       "x": 0.072,
+       "y": 0.038,
+       "text": "拉出长廊打 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 3,
+       "x": 0.01,
+       "y": 0.08,
+       "text": "清掉包点 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1v84y1m7sv",
+      "cid": 1288867433,
+      "title": "【CSGO】Jimpphat夺得ESL Pro League Season 18 MVP（精华集锦）",
+      "author": "Maker毕的CS2转载鸡",
+      "duration": 968,
+      "duration_text": "16:08",
+      "url": "https://www.bilibili.com/video/BV1v84y1m7sv",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1v84y1m7sv&page=1&high_quality=1&danmaku=0&autoplay=1&cid=1288867433&aid=619346273"
+     }
+    }
+   ],
+   "ancient-mid": [
+    {
+     "id": "ancient-m-1",
+     "player": "Spinx",
+     "team": "MOUZ",
+     "role": "自由人",
+     "title": "中路反清：闪爆双杀",
+     "tag": "反清",
+     "weapon": "M4A4",
+     "situation": "T 占住中路准备转点，Spinx 和队友从两侧同时反清。",
+     "steps": [
+      "和队友约好反清时机，先手丢闪",
+      "出闪瞬间打掉中路的 T1",
+      "队友从侧翼包夹，收掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "Spinx",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.4,
+         -0.04,
+         0.05
+        ],
+        [
+         0.7,
+         0.02,
+         0.0
+        ],
+        [
+         1.0,
+         0.06,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         0.05
+        ],
+        [
+         0.55,
+         0.05,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         -0.03
+        ],
+        [
+         0.84,
+         0.08,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.12
+        ],
+        [
+         0.7,
+         0.0,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.02,
+       "text": "反清闪"
+      },
+      {
+       "t": 0.42,
+       "type": "kill",
+       "target": 1,
+       "x": 0.052,
+       "y": 0.042,
+       "text": "打掉 T1"
+      },
+      {
+       "t": 0.84,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": -0.02,
+       "text": "夹掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1DZ421b7dP",
+      "cid": 1476962390,
+      "title": "“以色列狠人”    Spinx   2023年封神名场面集锦！",
+      "author": "攸城欢少",
+      "duration": 202,
+      "duration_text": "3:22",
+      "url": "https://www.bilibili.com/video/BV1DZ421b7dP",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1DZ421b7dP&page=1&high_quality=1&danmaku=0&autoplay=1&cid=1476962390&aid=1152014975"
+     }
+    }
+   ],
+   "ancient-b-site": [
+    {
+     "id": "ancient-b-1",
+     "player": "XANTARES",
+     "team": "Aurora",
+     "role": "突破手",
+     "title": "B 点 1v3：包点残局",
+     "tag": "残局",
+     "weapon": "AK-47",
+     "situation": "Aurora 只剩 XANTARES，T 三人从 B 点与回防口合围。",
+     "steps": [
+      "残局先封回防口，拖住对手",
+      "先收近点 T1，再闪拉打掉 T2",
+      "最后听声辨位，和 T3 对枪取胜"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "XANTARES",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.09
+        ],
+        [
+         0.35,
+         -0.05,
+         0.04
+        ],
+        [
+         0.62,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.48,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.03
+        ],
+        [
+         0.7,
+         0.08,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.02,
+         0.09
+        ],
+        [
+         0.9,
+         0.03,
+         0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.14,
+       "type": "smoke",
+       "x": 0.03,
+       "y": -0.01,
+       "text": "烟封回防口"
+      },
+      {
+       "t": 0.36,
+       "type": "kill",
+       "target": 1,
+       "x": 0.053,
+       "y": -0.033,
+       "text": "先手打掉 T1"
+      },
+      {
+       "t": 0.62,
+       "type": "flash",
+       "x": 0.0,
+       "y": 0.04,
+       "text": "闪拉 T2"
+      },
+      {
+       "t": 0.7,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.04,
+       "text": "打掉 T2"
+      },
+      {
+       "t": 0.9,
+       "type": "kill",
+       "target": 3,
+       "x": 0.03,
+       "y": 0.08,
+       "text": "1v1 收掉 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1PM4y1u7kU",
+      "cid": 354958493,
+      "title": "【CSGO】人工自瞄XANTARES! - XANTARES高光集锦",
+      "author": "炫迈鸡CS2",
+      "duration": 704,
+      "duration_text": "11:44",
+      "url": "https://www.bilibili.com/video/BV1PM4y1u7kU",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1PM4y1u7kU&page=1&high_quality=1&danmaku=0&autoplay=1&cid=354958493&aid=931142026"
+     }
+    }
+   ],
+   "ancient-t-ramp": [
+    {
+     "id": "ancient-tr-1",
+     "player": "Techno",
+     "team": "The MongolZ",
+     "role": "步枪手",
+     "title": "T 斜坡快攻：2 秒破点",
+     "tag": "快攻",
+     "weapon": "AK-47",
+     "situation": "The MongolZ 开局从 T 斜坡快攻，不给 CT 布防时间。",
+     "steps": [
+      "开局全队闪光直接压斜坡",
+      "先手秒掉 T1，不给 CT 反应时间",
+      "清掉 T2 后丢火封回防，稳稳下包"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "Techno",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.3,
+         -0.03,
+         0.05
+        ],
+        [
+         0.55,
+         0.03,
+         0.0
+        ],
+        [
+         1.0,
+         0.08,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.05,
+         0.04
+        ],
+        [
+         0.4,
+         0.04,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.03
+        ],
+        [
+         0.68,
+         0.07,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.6,
+         0.0,
+         0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.1,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "开局闪斜坡"
+      },
+      {
+       "t": 0.3,
+       "type": "kill",
+       "target": 1,
+       "x": 0.043,
+       "y": 0.033,
+       "text": "2 秒先收 T1"
+      },
+      {
+       "t": 0.58,
+       "type": "kill",
+       "target": 2,
+       "x": 0.071,
+       "y": -0.021,
+       "text": "和队友夹 T2"
+      },
+      {
+       "t": 0.85,
+       "type": "molotov",
+       "x": 0.06,
+       "y": 0.05,
+       "text": "火封回防"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1RC19zrEKP",
+      "cid": 44059199383,
+      "title": "惊天扫转!Techno 1v2 扫转化解双拉残局!",
+      "author": "鼎猫SakunA",
+      "duration": 56,
+      "duration_text": "0:56",
+      "url": "https://www.bilibili.com/video/BV1RC19zrEKP",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1RC19zrEKP&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44059199383&aid=117706632200687"
+     }
+    }
+   ]
+  },
+  "anubis": {
+   "anubis-a-site": [
+    {
+     "id": "anubis-a-1",
+     "player": "woxic",
+     "team": "Aurora",
+     "role": "狙击手",
+     "title": "A 点架 A 大：开局首杀",
+     "tag": "首杀",
+     "weapon": "AWP",
+     "situation": "Aurora 开局守 A，woxic 先抢 A 大枪位。",
+     "steps": [
+      "开局架住 A 大，先拿信息",
+      "队友给闪后拉出，先手狙掉 T1",
+      "退回包点，等 T2 露头再收"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "woxic",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.08
+        ],
+        [
+         0.4,
+         -0.04,
+         0.04
+        ],
+        [
+         0.7,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.04,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.02
+        ],
+        [
+         0.55,
+         0.07,
+         -0.01
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.1,
+         0.06
+        ],
+        [
+         0.86,
+         0.09,
+         0.05
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.2,
+       "type": "flash",
+       "x": 0.04,
+       "y": 0.02,
+       "text": "闪 A 大"
+      },
+      {
+       "t": 0.48,
+       "type": "kill",
+       "target": 1,
+       "x": 0.071,
+       "y": -0.011,
+       "text": "开局狙掉 T1"
+      },
+      {
+       "t": 0.84,
+       "type": "kill",
+       "target": 2,
+       "x": 0.09,
+       "y": 0.05,
+       "text": "退包点收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1upJK6nE5o",
+      "cid": 39121129019,
+      "title": "年度名场面！各主播看傻woxic绝境1v4残局大狙游龙空摘4杀翻盘！这操作给狠人看傻了！",
+      "author": "CS2主播赛事名场面",
+      "duration": 209,
+      "duration_text": "3:29",
+      "url": "https://www.bilibili.com/video/BV1upJK6nE5o",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1upJK6nE5o&page=1&high_quality=1&danmaku=0&autoplay=1&cid=39121129019&aid=116749424919804"
+     }
+    }
+   ],
+   "anubis-mid": [
+    {
+     "id": "anubis-m-1",
+     "player": "kyousuke",
+     "team": "Falcons",
+     "role": "步枪手",
+     "title": "中路桥下：切断回防双杀",
+     "tag": "绕后",
+     "weapon": "AK-47",
+     "situation": "Falcons 在中路桥下卡住 CT 的转点路线，kyousuke 负责绕后。",
+     "steps": [
+      "从桥下摸到中路，先用烟断视野",
+      "卡着回防路线打掉 T1",
+      "与队友一前一后夹掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "kyousuke",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.35,
+         -0.05,
+         0.05
+        ],
+        [
+         0.65,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.07,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.5,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.03
+        ],
+        [
+         0.78,
+         0.08,
+         0.02
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.12
+        ],
+        [
+         0.7,
+         0.0,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "smoke",
+       "x": 0.03,
+       "y": 0.04,
+       "text": "烟封桥口"
+      },
+      {
+       "t": 0.42,
+       "type": "kill",
+       "target": 1,
+       "x": 0.052,
+       "y": -0.032,
+       "text": "桥上先打 T1"
+      },
+      {
+       "t": 0.78,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.02,
+       "text": "和队友夹 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1b9CEzcEzb",
+      "cid": 44340350304,
+      "title": "kyousuke 阿努比斯 格洛克五杀 ACE 名场面！",
+      "author": "CS2落知秋",
+      "duration": 77,
+      "duration_text": "1:17",
+      "url": "https://www.bilibili.com/video/BV1b9CEzcEzb",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1b9CEzcEzb&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44340350304&aid=117762231896587"
+     }
+    }
+   ],
+   "anubis-water": [
+    {
+     "id": "anubis-w-1",
+     "player": "iM",
+     "team": "NAVI",
+     "role": "步枪手",
+     "title": "水下残局：1v2 双杀",
+     "tag": "残局",
+     "weapon": "M4A1-S",
+     "situation": "NAVI 只剩 iM 一人，T 两人从水下出口压进。",
+     "steps": [
+      "残局先封出口，藏在水下听脚步",
+      "等 T1 下台阶，先手打掉",
+      "拉上台阶，卡住 T2 的预瞄位取胜"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "iM",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.09
+        ],
+        [
+         0.4,
+         -0.04,
+         0.04
+        ],
+        [
+         0.7,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.52,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.86,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "smoke",
+       "x": 0.02,
+       "y": -0.03,
+       "text": "烟封出口"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.05,
+       "y": -0.03,
+       "text": "水下先收 T1"
+      },
+      {
+       "t": 0.86,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "拉上台阶收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1qm4y1t773",
+      "cid": 1138559652,
+      "title": "【csgo】巴黎Major参数最高步枪手im击杀混剪",
+      "author": "惠州抽象王",
+      "duration": 95,
+      "duration_text": "1:35",
+      "url": "https://www.bilibili.com/video/BV1qm4y1t773",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1qm4y1t773&page=1&high_quality=1&danmaku=0&autoplay=1&cid=1138559652&aid=698972086"
+     }
+    }
+   ],
+   "anubis-b-site": [
+    {
+     "id": "anubis-b-1",
+     "player": "yuurih",
+     "team": "FURIA",
+     "role": "步枪手",
+     "title": "B 点回防：三杀救主",
+     "tag": "回防",
+     "weapon": "AK-47",
+     "situation": "FURIA 回防 B 点，yuurih 从 B 门第一个拉进包点。",
+     "steps": [
+      "从 B 门回防，先让队友丢闪",
+      "拉进包点先打掉 T1、T2",
+      "配合队友夹击，收掉最后的 T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "yuurih",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.35,
+         -0.05,
+         0.05
+        ],
+        [
+         0.6,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.07,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.45,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.03
+        ],
+        [
+         0.68,
+         0.08,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.03,
+         0.09
+        ],
+        [
+         0.9,
+         0.04,
+         0.08
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.65,
+         0.0,
+         0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.14,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "闪 B 点"
+      },
+      {
+       "t": 0.38,
+       "type": "kill",
+       "target": 1,
+       "x": 0.052,
+       "y": -0.032,
+       "text": "先收 T1"
+      },
+      {
+       "t": 0.64,
+       "type": "kill",
+       "target": 2,
+       "x": 0.081,
+       "y": 0.039,
+       "text": "再收 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 3,
+       "x": 0.04,
+       "y": 0.08,
+       "text": "和队友夹掉 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1vy4y1v7RF",
+      "cid": 279963603,
+      "title": "【CSGO】yuurih下一个最强巴西选手? HLTV.org's #14 Of 2020",
+      "author": "Maker毕的CS2转载鸡",
+      "duration": 919,
+      "duration_text": "15:19",
+      "url": "https://www.bilibili.com/video/BV1vy4y1v7RF",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1vy4y1v7RF&page=1&high_quality=1&danmaku=0&autoplay=1&cid=279963603&aid=801093105"
+     }
+    }
+   ],
+   "anubis-b-door": [
+    {
+     "id": "anubis-bd-1",
+     "player": "bLitz",
+     "team": "The MongolZ",
+     "role": "指挥",
+     "title": "B 门快抢：闪光破门",
+     "tag": "快攻",
+     "weapon": "AK-47",
+     "situation": "The MongolZ 直接抢 B 门，bLitz 指挥全队闪光破门。",
+     "steps": [
+      "指挥全队闪 B 门，直接抢点",
+      "先手打掉门口的 T1，压进包点",
+      "清掉 T2 后封烟断回防，完成下包"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "bLitz",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.3,
+         -0.03,
+         0.05
+        ],
+        [
+         0.55,
+         0.03,
+         0.0
+        ],
+        [
+         1.0,
+         0.08,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.05,
+         0.04
+        ],
+        [
+         0.42,
+         0.04,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.03
+        ],
+        [
+         0.7,
+         0.07,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.6,
+         0.0,
+         0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.1,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.01,
+       "text": "闪 B 门"
+      },
+      {
+       "t": 0.32,
+       "type": "kill",
+       "target": 1,
+       "x": 0.042,
+       "y": 0.032,
+       "text": "破门收 T1"
+      },
+      {
+       "t": 0.62,
+       "type": "kill",
+       "target": 2,
+       "x": 0.071,
+       "y": -0.021,
+       "text": "夹掉 T2"
+      },
+      {
+       "t": 0.86,
+       "type": "smoke",
+       "x": 0.05,
+       "y": 0.06,
+       "text": "烟封回防"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1Ac8gztEPa",
+      "cid": 31319720793,
+      "title": "天神下凡！各主播看傻bLitz逆天1v4残局顶级扫转4杀翻盘猎鹰！玩机器惊呼：此时此刻化身ScreaM和Twistzz结合体！",
+      "author": "CS2主播赛事名场面",
+      "duration": 318,
+      "duration_text": "5:18",
+      "url": "https://www.bilibili.com/video/BV1Ac8gztEPa",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1Ac8gztEPa&page=1&high_quality=1&danmaku=0&autoplay=1&cid=31319720793&aid=114925758319328"
+     }
+    }
+   ]
+  },
+  "dust2": {
+   "dust2-a-site": [
+    {
+     "id": "dust2-a-1",
+     "player": "donk",
+     "team": "Spirit",
+     "role": "突破手",
+     "title": "A 点 1v3：警家回防",
+     "tag": "残局",
+     "weapon": "AK-47",
+     "situation": "Spirit 只剩 donk，T 三人从警家与 A 大方向夹击包点。",
+     "steps": [
+      "残局先封警家烟，切掉第一个角度",
+      "听到脚步先拉 T1，再闪打 T2",
+      "利用 A 大高低差，收掉最后的 T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "donk",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.35,
+         -0.05,
+         0.05
+        ],
+        [
+         0.62,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.06,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.05
+        ],
+        [
+         0.46,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.03
+        ],
+        [
+         0.7,
+         0.08,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.02,
+         0.09
+        ],
+        [
+         0.9,
+         0.03,
+         0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.14,
+       "type": "smoke",
+       "x": 0.02,
+       "y": 0.06,
+       "text": "烟封警家"
+      },
+      {
+       "t": 0.36,
+       "type": "kill",
+       "target": 1,
+       "x": 0.052,
+       "y": -0.042,
+       "text": "先打 T1"
+      },
+      {
+       "t": 0.62,
+       "type": "flash",
+       "x": 0.0,
+       "y": 0.03,
+       "text": "闪拉 T2"
+      },
+      {
+       "t": 0.7,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.04,
+       "text": "打掉 T2"
+      },
+      {
+       "t": 0.9,
+       "type": "kill",
+       "target": 3,
+       "x": 0.03,
+       "y": 0.08,
+       "text": "1v1 拿下 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV11APKzJENM",
+      "cid": 36444507869,
+      "title": "确实逆天！donk狂轰42杀五杀灭队！沙二服务器被炸冒烟了",
+      "author": "摩羯CS",
+      "duration": 1068,
+      "duration_text": "17:48",
+      "url": "https://www.bilibili.com/video/BV11APKzJENM",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV11APKzJENM&page=1&high_quality=1&danmaku=0&autoplay=1&cid=36444507869&aid=116169788955545"
+     }
+    }
+   ],
+   "dust2-long": [
+    {
+     "id": "dust2-l-1",
+     "player": "ZywOo",
+     "team": "Vitality",
+     "role": "狙击手",
+     "title": "A 大对狙：10 秒三杀",
+     "tag": "对狙",
+     "weapon": "AWP",
+     "situation": "Vitality 抢 A 大，对手也架了一把狙；ZywOo 用自闪抢第一枪。",
+     "steps": [
+      "先自闪遮住对面狙击镜",
+      "拉出 A 大，先手对狙取胜",
+      "保持开镜预瞄，连续收掉补枪的 T2、T3"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "ZywOo",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.35,
+         -0.05,
+         0.05
+        ],
+        [
+         0.62,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.06,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.04
+        ],
+        [
+         0.4,
+         0.07,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.1,
+         0.04
+        ],
+        [
+         0.68,
+         0.09,
+         0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.04,
+         0.1
+        ],
+        [
+         0.9,
+         0.05,
+         0.09
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "自闪拉 A 大"
+      },
+      {
+       "t": 0.36,
+       "type": "kill",
+       "target": 1,
+       "x": 0.071,
+       "y": -0.031,
+       "text": "先手狙掉对位 T1"
+      },
+      {
+       "t": 0.64,
+       "type": "kill",
+       "target": 2,
+       "x": 0.091,
+       "y": 0.049,
+       "text": "拉枪打掉 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "kill",
+       "target": 3,
+       "x": 0.05,
+       "y": 0.09,
+       "text": "追上 A 大收 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1wr4y1n7aC",
+      "cid": 587646003,
+      "title": "ZywOo沙二A小道经典五杀",
+      "author": "二渡-",
+      "duration": 53,
+      "duration_text": "0:53",
+      "url": "https://www.bilibili.com/video/BV1wr4y1n7aC",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1wr4y1n7aC&page=1&high_quality=1&danmaku=0&autoplay=1&cid=587646003&aid=768530083"
+     }
+    }
+   ],
+   "dust2-mid": [
+    {
+     "id": "dust2-m-1",
+     "player": "NiKo",
+     "team": "Falcons",
+     "role": "步枪手",
+     "title": "中门穿射：两枪拿下",
+     "tag": "穿射",
+     "weapon": "AK-47",
+     "situation": "T 两人借中门缝隙观察，NiKo 先封烟再听声穿射。",
+     "steps": [
+      "先封烟遮住中路远点",
+      "听声对准中门缝隙穿射，带走 T1",
+      "拉出中门，补掉想绕后的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "NiKo",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.08
+        ],
+        [
+         0.4,
+         -0.04,
+         0.03
+        ],
+        [
+         0.7,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.07,
+         -0.03
+        ],
+        [
+         0.5,
+         0.06,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.05
+        ],
+        [
+         0.84,
+         0.08,
+         0.04
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "smoke",
+       "x": 0.06,
+       "y": -0.05,
+       "text": "烟封中路远点"
+      },
+      {
+       "t": 0.48,
+       "type": "kill",
+       "target": 1,
+       "x": 0.06,
+       "y": -0.02,
+       "text": "中门穿射带走 T1"
+      },
+      {
+       "t": 0.84,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.04,
+       "text": "拉出中门收 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV17sR6YnEV1",
+      "cid": 29269298410,
+      "title": "【NiKo】一口气看完NiKo沙鹰的15个名场面！年轻的沙鹰王子掌控炽烈！！！",
+      "author": "米垃圾的KOKO",
+      "duration": 204,
+      "duration_text": "3:24",
+      "url": "https://www.bilibili.com/video/BV17sR6YnEV1",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV17sR6YnEV1&page=1&high_quality=1&danmaku=0&autoplay=1&cid=29269298410&aid=114291462116121"
+     }
+    }
+   ],
+   "dust2-b-site": [
+    {
+     "id": "dust2-b-1",
+     "player": "sh1ro",
+     "team": "Spirit",
+     "role": "狙击手",
+     "title": "B 点狙位：封死 B 门",
+     "tag": "回防",
+     "weapon": "AWP",
+     "situation": "T 下包 B 点，一人卡 B 门、一人守包点；sh1ro 从 B 洞回防。",
+     "steps": [
+      "退到 B 点狙位，先手丢闪",
+      "架死 B 门缺口，狙掉探头的 T1",
+      "退回包点掩体，等 T2 出现再收"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "sh1ro",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.09
+        ],
+        [
+         0.4,
+         -0.04,
+         0.04
+        ],
+        [
+         0.72,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.03,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.05
+        ],
+        [
+         0.52,
+         0.05,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.86,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "flash",
+       "x": 0.02,
+       "y": 0.01,
+       "text": "闪 B 门"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.05,
+       "y": -0.04,
+       "text": "架门前先狙 T1"
+      },
+      {
+       "t": 0.86,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "退包点收 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1XSTx6JEQj",
+      "cid": 39624903044,
+      "title": "残局之神！| sh1ro —— 2026年度最佳高光 —— CS2",
+      "author": "微辣加一点",
+      "duration": 609,
+      "duration_text": "10:09",
+      "url": "https://www.bilibili.com/video/BV1XSTx6JEQj",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1XSTx6JEQj&page=1&high_quality=1&danmaku=0&autoplay=1&cid=39624903044&aid=116856329342387"
+     }
+    }
+   ],
+   "dust2-tunnels": [
+    {
+     "id": "dust2-t-1",
+     "player": "yuurih",
+     "team": "FURIA",
+     "role": "步枪手",
+     "title": "B 洞强出：双杀下包",
+     "tag": "突破",
+     "weapon": "AK-47",
+     "situation": "FURIA 强出 B 洞，yuurih 第一个冲出去。",
+     "steps": [
+      "让队友丢闪，自己第一个冲出 B 洞",
+      "先收守洞口的 T1，压进包点",
+      "清掉 T2 后立刻封烟，掩护下包"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "yuurih",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.32,
+         -0.03,
+         0.05
+        ],
+        [
+         0.6,
+         0.03,
+         0.0
+        ],
+        [
+         1.0,
+         0.08,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.05,
+         0.04
+        ],
+        [
+         0.44,
+         0.04,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.03
+        ],
+        [
+         0.74,
+         0.07,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.65,
+         0.0,
+         0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.12,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "闪 B 洞"
+      },
+      {
+       "t": 0.34,
+       "type": "kill",
+       "target": 1,
+       "x": 0.042,
+       "y": 0.032,
+       "text": "强出收 T1"
+      },
+      {
+       "t": 0.66,
+       "type": "kill",
+       "target": 2,
+       "x": 0.071,
+       "y": -0.021,
+       "text": "和队友夹 T2"
+      },
+      {
+       "t": 0.88,
+       "type": "smoke",
+       "x": 0.05,
+       "y": 0.05,
+       "text": "烟封回防"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1oDCmzREGV",
+      "cid": 44429608419,
+      "title": "“他们每个人的故事都太曲折了！让我们恭喜FURIA夺得2026新加坡Major总冠军！”",
+      "author": "CSGO钳子z",
+      "duration": 177,
+      "duration_text": "2:57",
+      "url": "https://www.bilibili.com/video/BV1oDCmzREGV",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1oDCmzREGV&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44429608419&aid=117780183516866"
+     }
+    }
+   ]
+  },
+  "train": {
+   "train-a-site": [
+    {
+     "id": "train-a-1",
+     "player": "device",
+     "team": "Astralis",
+     "role": "狙击手",
+     "title": "A 点 1v2：车位双杀",
+     "tag": "残局",
+     "weapon": "AWP",
+     "situation": "Astralis 只剩 device，T 两人从 A 点入口与包点后压进。",
+     "steps": [
+      "残局退到车位后，先封烟断视野",
+      "架住 A 点入口，先手狙掉 T1",
+      "利用车厢掩体换位，收掉最后的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "device",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.09
+        ],
+        [
+         0.4,
+         -0.05,
+         0.04
+        ],
+        [
+         0.72,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.04,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.52,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.86,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "smoke",
+       "x": 0.02,
+       "y": 0.05,
+       "text": "烟封 A 点入口"
+      },
+      {
+       "t": 0.48,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.031,
+       "text": "车位先狙 T1"
+      },
+      {
+       "t": 0.86,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "换位收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV13K4y197pA",
+      "cid": 353525332,
+      "title": "[CSGO]2019柏林major device火车3滴血3枪3个头名场面",
+      "author": "Kuromint-",
+      "duration": 142,
+      "duration_text": "2:22",
+      "url": "https://www.bilibili.com/video/BV13K4y197pA",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV13K4y197pA&page=1&high_quality=1&danmaku=0&autoplay=1&cid=353525332&aid=931077040"
+     }
+    }
+   ],
+   "train-outside": [
+    {
+     "id": "train-out-1",
+     "player": "broky",
+     "team": "FaZe",
+     "role": "狙击手",
+     "title": "外场对狙：先手秒杀",
+     "tag": "对狙",
+     "weapon": "AWP",
+     "situation": "FaZe 抢外场，broky 与对手狙击手在匪口对位。",
+     "steps": [
+      "先自闪遮镜，抢外场第一枪位",
+      "拉出掩体对狙，先手秒掉 T1",
+      "立刻回掩体换弹，不给对手补枪机会"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "broky",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.08
+        ],
+        [
+         0.4,
+         -0.04,
+         0.03
+        ],
+        [
+         0.7,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.03
+        ],
+        [
+         0.55,
+         0.07,
+         -0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.22,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.0,
+       "text": "自闪外场"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.071,
+       "y": -0.021,
+       "text": "对狙秒掉 T1"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1usrmY4EnC",
+      "cid": 27741457171,
+      "title": "残局型狙击手西蓝花！Broky年度名场面合集！荣获2024年度TOP8！",
+      "author": "AYCS2",
+      "duration": 815,
+      "duration_text": "13:35",
+      "url": "https://www.bilibili.com/video/BV1usrmY4EnC",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1usrmY4EnC&page=1&high_quality=1&danmaku=0&autoplay=1&cid=27741457171&aid=113785058629533"
+     }
+    }
+   ],
+   "train-ivy": [
+    {
+     "id": "train-ivy-1",
+     "player": "Twistzz",
+     "team": "Liquid",
+     "role": "步枪手",
+     "title": "绿通绕后：背身双杀",
+     "tag": "绕后",
+     "weapon": "M4A1-S",
+     "situation": "T 正面压 A 点，Twistzz 从绿通静步绕到背身。",
+     "steps": [
+      "静步摸绿通，趁对手看正面绕到背身",
+      "先打掉毫无防备的 T1",
+      "与正面队友夹击，收掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "Twistzz",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.35,
+         -0.05,
+         0.05
+        ],
+        [
+         0.65,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.07,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.5,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.8,
+         0.08,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.7,
+         0.0,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "smoke",
+       "x": 0.03,
+       "y": 0.05,
+       "text": "烟封绿通口"
+      },
+      {
+       "t": 0.44,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.031,
+       "text": "背身先收 T1"
+      },
+      {
+       "t": 0.82,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "和队友夹 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1HqUcz2ESW",
+      "cid": 44459296600,
+      "title": "Twistzz 巅峰时期 绝境 1v4 ACE 名场面！",
+      "author": "CS2落知秋",
+      "duration": 67,
+      "duration_text": "1:07",
+      "url": "https://www.bilibili.com/video/BV1HqUcz2ESW",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1HqUcz2ESW&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44459296600&aid=117787297056328"
+     }
+    }
+   ],
+   "train-b-hall": [
+    {
+     "id": "train-bh-1",
+     "player": "torzsi",
+     "team": "MOUZ",
+     "role": "狙击手",
+     "title": "B 厅架枪：封死 B 门",
+     "tag": "架枪",
+     "weapon": "AWP",
+     "situation": "MOUZ 守 B 点，torzsi 站在 B 厅后半区架 B 门。",
+     "steps": [
+      "站住 B 厅后半区，架死 B 门",
+      "先封侧门烟，保证背后安全",
+      "先手狙掉 T1，再收冲出来的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "torzsi",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.09
+        ],
+        [
+         0.4,
+         -0.04,
+         0.04
+        ],
+        [
+         0.72,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.04,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.55,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.86,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.2,
+       "type": "smoke",
+       "x": 0.02,
+       "y": 0.05,
+       "text": "烟封 B 厅侧门"
+      },
+      {
+       "t": 0.52,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.031,
+       "text": "架 B 门先狙 T1"
+      },
+      {
+       "t": 0.86,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "补掉冲出的 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1q3NK6oEz5",
+      "cid": 39869483378,
+      "title": "“托神”    torzsi   2025年封神名场面集锦！",
+      "author": "攸城欢少",
+      "duration": 407,
+      "duration_text": "6:47",
+      "url": "https://www.bilibili.com/video/BV1q3NK6oEz5",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1q3NK6oEz5&page=1&high_quality=1&danmaku=0&autoplay=1&cid=39869483378&aid=116904614170713"
+     }
+    }
+   ],
+   "train-b-site": [
+    {
+     "id": "train-bs-1",
+     "player": "FalleN",
+     "team": "FURIA",
+     "role": "指挥",
+     "title": "B 点 1v2：老将残局",
+     "tag": "残局",
+     "weapon": "AWP",
+     "situation": "FURIA 只剩 FalleN，T 两人从 B 厅与包点后逼近。",
+     "steps": [
+      "残局先稳住站位，不急着对枪",
+      "利用队友报点，架掉先露头的 T1",
+      "换手枪拉近距离，收掉最后的 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "FalleN",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.09
+        ],
+        [
+         0.4,
+         -0.05,
+         0.04
+        ],
+        [
+         0.72,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.04,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.54,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.86,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.02,
+       "text": "闪 B 点"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.031,
+       "text": "先手狙 T1"
+      },
+      {
+       "t": 0.86,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "切枪收掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1q3UAzGEda",
+      "cid": 44461064814,
+      "title": "这老头真硬啊~教父Fallen超级手枪四杀！关键发挥助力黑豹夺得MAJOR冠军！",
+      "author": "AYCS2",
+      "duration": 143,
+      "duration_text": "2:23",
+      "url": "https://www.bilibili.com/video/BV1q3UAzGEda",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1q3UAzGEda&page=1&high_quality=1&danmaku=0&autoplay=1&cid=44461064814&aid=117788354026048"
+     }
+    }
+   ]
+  },
+  "overpass": {
+   "overpass-a-site": [
+    {
+     "id": "overpass-a-1",
+     "player": "ropz",
+     "team": "Vitality",
+     "role": "自由人",
+     "title": "A 点绕后：喷泉双杀",
+     "tag": "绕后",
+     "weapon": "M4A1-S",
+     "situation": "正面交火吸引注意，ropz 从喷泉一路绕到 A 点背身。",
+     "steps": [
+      "趁正面交火，从喷泉绕到 A 点背身",
+      "先打掉没回过头的 T1",
+      "与正面队友夹击，收掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "ropz",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.35,
+         -0.05,
+         0.05
+        ],
+        [
+         0.65,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.07,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.5,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.8,
+         0.08,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.7,
+         0.0,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.16,
+       "type": "smoke",
+       "x": 0.03,
+       "y": 0.05,
+       "text": "烟封 A 点正面"
+      },
+      {
+       "t": 0.44,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.031,
+       "text": "喷泉先收 T1"
+      },
+      {
+       "t": 0.82,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "夹掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1xH4y1N7sD",
+      "cid": 1510723135,
+      "title": "你永远可以相信责任神的残局！ropz残局名场面合集",
+      "author": "兄弟CS英语",
+      "duration": 917,
+      "duration_text": "15:17",
+      "url": "https://www.bilibili.com/video/BV1xH4y1N7sD",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1xH4y1N7sD&page=1&high_quality=1&danmaku=0&autoplay=1&cid=1510723135&aid=1053428294"
+     }
+    }
+   ],
+   "overpass-toilets": [
+    {
+     "id": "overpass-to-1",
+     "player": "flameZ",
+     "team": "Vitality",
+     "role": "步枪手",
+     "title": "厕所反清：闪爆双杀",
+     "tag": "反清",
+     "weapon": "M4A4",
+     "situation": "T 在厕所架枪拖延，flameZ 与队友从两侧反清。",
+     "steps": [
+      "和队友约好反清，先手丢闪",
+      "闪爆瞬间拉进厕所，收掉 T1",
+      "队友从另一侧包夹，清掉 T2"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "flameZ",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.09
+        ],
+        [
+         0.35,
+         -0.04,
+         0.04
+        ],
+        [
+         0.65,
+         0.02,
+         0.0
+        ],
+        [
+         1.0,
+         0.07,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.05,
+         0.04
+        ],
+        [
+         0.48,
+         0.04,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.08,
+         -0.03
+        ],
+        [
+         0.78,
+         0.07,
+         -0.02
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.68,
+         0.0,
+         0.02
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.14,
+       "type": "flash",
+       "x": 0.03,
+       "y": 0.02,
+       "text": "反清闪"
+      },
+      {
+       "t": 0.4,
+       "type": "kill",
+       "target": 1,
+       "x": 0.042,
+       "y": 0.032,
+       "text": "打掉 T1"
+      },
+      {
+       "t": 0.8,
+       "type": "kill",
+       "target": 2,
+       "x": 0.07,
+       "y": -0.02,
+       "text": "夹掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1LYquBGEVv",
+      "cid": 35236744147,
+      "title": "能躲子弹的突破手！火仔flameZ荣获2025年度TOP7！年度名场面合集！",
+      "author": "AYCS2",
+      "duration": 654,
+      "duration_text": "10:54",
+      "url": "https://www.bilibili.com/video/BV1LYquBGEVv",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1LYquBGEVv&page=1&high_quality=1&danmaku=0&autoplay=1&cid=35236744147&aid=115851877421803"
+     }
+    }
+   ],
+   "overpass-water": [
+    {
+     "id": "overpass-w-1",
+     "player": "FalleN",
+     "team": "FURIA",
+     "role": "狙击手",
+     "title": "下水道回防：一狙穿烟",
+     "tag": "回防",
+     "weapon": "AWP",
+     "situation": "T 从下水道转点，FalleN 提前架住下水道出口。",
+     "steps": [
+      "回防时先封烟，只留一条缝观察",
+      "听声穿烟狙掉 T1",
+      "退回掩体，等 T2 出现补掉"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "FalleN",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.1
+        ],
+        [
+         0.4,
+         -0.04,
+         0.05
+        ],
+        [
+         0.72,
+         0.01,
+         0.0
+        ],
+        [
+         1.0,
+         0.04,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.54,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.86,
+         0.08,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "smoke",
+       "x": 0.03,
+       "y": 0.03,
+       "text": "烟封下水道口"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.031,
+       "text": "穿烟狙 T1"
+      },
+      {
+       "t": 0.86,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "退包点收 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV19gpjeSEB5",
+      "cid": 25632838300,
+      "title": "“巴西教父”    FalleN    封神名场面集锦！",
+      "author": "攸城欢少",
+      "duration": 331,
+      "duration_text": "5:31",
+      "url": "https://www.bilibili.com/video/BV19gpjeSEB5",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV19gpjeSEB5&page=1&high_quality=1&danmaku=0&autoplay=1&cid=25632838300&aid=113104910287163"
+     }
+    }
+   ],
+   "overpass-b-site": [
+    {
+     "id": "overpass-b-1",
+     "player": "Jimpphat",
+     "team": "MOUZ",
+     "role": "步枪手",
+     "title": "B 点 1v3：银行绕后",
+     "tag": "残局",
+     "weapon": "M4A1-S",
+     "situation": "MOUZ 只剩 Jimpphat，T 三人占据 B 点；他决定从银行侧绕进包点。",
+     "steps": [
+      "从银行侧绕进 B 点，先封正面烟",
+      "先手打掉 T1，再闪拉打掉 T2",
+      "最后和 T3 卡掩体对枪获胜"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "Jimpphat",
+       "path": [
+        [
+         0.0,
+         -0.11,
+         0.1
+        ],
+        [
+         0.35,
+         -0.05,
+         0.05
+        ],
+        [
+         0.62,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.06,
+         -0.05
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.46,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.03
+        ],
+        [
+         0.7,
+         0.08,
+         0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T3",
+       "path": [
+        [
+         0.0,
+         0.02,
+         0.09
+        ],
+        [
+         0.9,
+         0.03,
+         0.08
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.14,
+       "type": "smoke",
+       "x": 0.02,
+       "y": 0.06,
+       "text": "烟封 B 点正面"
+      },
+      {
+       "t": 0.36,
+       "type": "kill",
+       "target": 1,
+       "x": 0.052,
+       "y": -0.032,
+       "text": "先收 T1"
+      },
+      {
+       "t": 0.64,
+       "type": "flash",
+       "x": 0.0,
+       "y": 0.03,
+       "text": "闪拉 T2"
+      },
+      {
+       "t": 0.72,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.04,
+       "text": "打掉 T2"
+      },
+      {
+       "t": 0.9,
+       "type": "kill",
+       "target": 3,
+       "x": 0.03,
+       "y": 0.08,
+       "text": "1v1 收 T3"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1azMA6QE6Y",
+      "cid": 39657342196,
+      "title": "Aurora新援Jimpphat高光集锦，这操作太稳了",
+      "author": "莫发大叔",
+      "duration": 338,
+      "duration_text": "5:38",
+      "url": "https://www.bilibili.com/video/BV1azMA6QE6Y",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1azMA6QE6Y&page=1&high_quality=1&danmaku=0&autoplay=1&cid=39657342196&aid=116862671128121"
+     }
+    }
+   ],
+   "overpass-bank": [
+    {
+     "id": "overpass-bank-1",
+     "player": "Jame",
+     "team": "PARIVISION",
+     "role": "狙击手",
+     "title": "银行架枪：一狙定胜负",
+     "tag": "架枪",
+     "weapon": "AWP",
+     "situation": "PARIVISION 守 B 点，Jame 提前站住银行枪位。",
+     "steps": [
+      "提前站住银行枪位，封正面烟",
+      "耐心架点，等 T1 第一个走出来",
+      "队友压上，收掉最后一人锁定胜局"
+     ],
+     "duration": 8100,
+     "actors": [
+      {
+       "side": "star",
+       "label": "Jame",
+       "path": [
+        [
+         0.0,
+         -0.1,
+         0.09
+        ],
+        [
+         0.4,
+         -0.04,
+         0.04
+        ],
+        [
+         0.72,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.04,
+         -0.04
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T1",
+       "path": [
+        [
+         0.0,
+         0.06,
+         -0.04
+        ],
+        [
+         0.55,
+         0.05,
+         -0.03
+        ]
+       ]
+      },
+      {
+       "side": "enemy",
+       "label": "T2",
+       "path": [
+        [
+         0.0,
+         0.09,
+         0.04
+        ],
+        [
+         0.86,
+         0.08,
+         0.03
+        ]
+       ]
+      },
+      {
+       "side": "mate",
+       "label": "队友",
+       "path": [
+        [
+         0.0,
+         -0.12,
+         0.11
+        ],
+        [
+         0.7,
+         0.0,
+         0.03
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.18,
+       "type": "smoke",
+       "x": 0.03,
+       "y": 0.05,
+       "text": "烟封正面"
+      },
+      {
+       "t": 0.5,
+       "type": "kill",
+       "target": 1,
+       "x": 0.051,
+       "y": -0.031,
+       "text": "架银行口狙 T1"
+      },
+      {
+       "t": 0.86,
+       "type": "kill",
+       "target": 2,
+       "x": 0.08,
+       "y": 0.03,
+       "text": "队友夹掉 T2"
+      }
+     ],
+     "video": {
+      "platform": "bilibili",
+      "platform_name": "哔哩哔哩",
+      "bvid": "BV1DY411Z7VG",
+      "cid": 889843066,
+      "title": "Jame time！！！(major名场面)",
+      "author": "制造cs",
+      "duration": 60,
+      "duration_text": "1:00",
+      "url": "https://www.bilibili.com/video/BV1DY411Z7VG",
+      "embed": "https://player.bilibili.com/player.html?bvid=BV1DY411Z7VG&page=1&high_quality=1&danmaku=0&autoplay=1&cid=889843066&aid=262518393"
+     }
+    }
+   ]
+  }
+ },
+ "video_note": "每条点位锦集同时挂载一条 B 站真实实战高光视频（第三方 UP 主投稿剪辑，用于观看职业选手真实操作，非本点位复盘的对应录像）；点击点位即可在页内播放，也可跳转 B 站原页面观看。",
+ "video_total": 40
+}

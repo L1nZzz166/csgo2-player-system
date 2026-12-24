@@ -1,0 +1,41 @@
+player_id,nickname,team_name,country,role,rating,kd_ratio,maps_played
+p001,b1t,Natus Vincere,Ukraine,Rifler,1.16,1.18,86
+p002,jL,Natus Vincere,Lithuania,Rifler,1.12,1.14,84
+p003,Aleksib,Natus Vincere,Finland,IGL,0.98,0.95,90
+p004,iM,Natus Vincere,Romania,Entry,1.08,1.09,82
+p005,w0nderful,Natus Vincere,Ukraine,AWPer,1.18,1.20,80
+p006,donk,Team Spirit,Russia,Entry,1.31,1.34,88
+p007,sh1ro,Team Spirit,Russia,AWPer,1.22,1.24,88
+p008,zont1x,Team Spirit,Russia,Rifler,1.05,1.04,86
+p009,magixx,Team Spirit,Russia,Support,1.02,1.01,85
+p010,chopper,Team Spirit,Russia,IGL,0.96,0.93,87
+p011,ZywOo,Team Vitality,France,AWPer,1.28,1.30,92
+p012,apEX,Team Vitality,France,IGL,1.02,1.00,94
+p013,flameZ,Team Vitality,Israel,Entry,1.14,1.16,78
+p014,mezii,Team Vitality,United Kingdom,Support,1.06,1.05,76
+p015,Spinx,Team Vitality,Israel,Rifler,1.15,1.17,80
+p016,karrigan,FaZe Clan,Denmark,IGL,0.95,0.92,96
+p017,ropz,FaZe Clan,Estonia,Lurker,1.14,1.15,90
+p018,frozen,FaZe Clan,Slovakia,Rifler,1.16,1.18,88
+p019,broky,FaZe Clan,Latvia,AWPer,1.15,1.17,89
+p020,rain,FaZe Clan,Norway,Entry,1.04,1.03,91
+p021,m0NESY,G2 Esports,Russia,AWPer,1.24,1.26,84
+p022,NiKo,G2 Esports,Bosnia,Rifler,1.18,1.20,95
+p023,huNter-,G2 Esports,Bosnia,Rifler,1.10,1.11,90
+p024,malbsMd,G2 Esports,Guatemala,Entry,1.12,1.13,70
+p025,Snax,G2 Esports,Poland,Support,1.01,0.99,88
+p026,torzsi,MOUZ,Hungary,AWPer,1.17,1.19,82
+p027,xertioN,MOUZ,Israel,Rifler,1.13,1.14,80
+p028,Jimpphat,MOUZ,Finland,Rifler,1.11,1.12,79
+p029,Brollan,MOUZ,Sweden,Entry,1.09,1.10,86
+p030,siuhy,MOUZ,Poland,IGL,1.03,1.01,81
+p031,EliGE,Team Liquid,USA,Rifler,1.12,1.13,98
+p032,NAF,Team Liquid,Canada,Rifler,1.08,1.07,97
+p033,ultimate,Team Liquid,USA,Entry,1.06,1.08,72
+p034,YEKINDAR,Team Liquid,Latvia,Entry,1.07,1.09,84
+p035,NertZ,Team Liquid,Israel,AWPer,1.10,1.12,74
+p036,arT,FURIA,Brazil,IGL,1.04,1.02,90
+p037,KSCERATO,FURIA,Brazil,Rifler,1.16,1.18,90
+p038,yuurih,FURIA,Brazil,Rifler,1.13,1.14,89
+p039,FalleN,FURIA,Brazil,AWPer,1.05,1.04,99
+p040,chelo,FURIA,Brazil,Support,1.02,1.01,85

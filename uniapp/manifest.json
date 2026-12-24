@@ -1,0 +1,25 @@
+{
+  "name": "CS赛事观赛",
+  "appid": "",
+  "description": "CS 赛事观赛移动端，H5 可运行",
+  "versionName": "1.33.0",
+  "versionCode": "13300",
+  "vueVersion": "3",
+  "transformPx": false,
+  "h5": {
+    "title": "CS赛事观赛",
+    "router": {
+      "mode": "hash",
+      "base": "/"
+    },
+    "devServer": {
+      "port": 5174,
+      "proxy": {
+        "/api": {
+          "target": "http://127.0.0.1:8000",
+          "changeOrigin": true
+        }
+      }
+    }
+  }
+}

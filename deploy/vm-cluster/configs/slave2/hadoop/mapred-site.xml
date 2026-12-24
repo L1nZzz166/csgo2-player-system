@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <property><name>mapreduce.framework.name</name><value>yarn</value></property>
+  <property><name>yarn.app.mapreduce.am.env</name><value>HADOOP_MAPRED_HOME=/opt/module/hadoop-3.3.6</value></property>
+  <property><name>mapreduce.map.env</name><value>HADOOP_MAPRED_HOME=/opt/module/hadoop-3.3.6</value></property>
+  <property><name>mapreduce.reduce.env</name><value>HADOOP_MAPRED_HOME=/opt/module/hadoop-3.3.6</value></property>
+  <property><name>mapreduce.application.classpath</name><value>/opt/module/hadoop-3.3.6/share/hadoop/mapreduce/*,/opt/module/hadoop-3.3.6/share/hadoop/mapreduce/lib/*,/opt/module/hadoop-3.3.6/share/hadoop/common/*,/opt/module/hadoop-3.3.6/share/hadoop/common/lib/*,/opt/module/hadoop-3.3.6/share/hadoop/hdfs/*,/opt/module/hadoop-3.3.6/share/hadoop/hdfs/lib/*,/opt/module/hadoop-3.3.6/share/hadoop/yarn/*,/opt/module/hadoop-3.3.6/share/hadoop/yarn/lib/*</value></property>
+</configuration>

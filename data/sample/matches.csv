@@ -1,0 +1,37 @@
+match_id,series_id,event_name,event_tier,stage,region,team1_name,team2_name,team1_score,team2_score,winner,map_name,map_no,best_of,start_time,duration_min,viewers,stars,source,source_url
+sample_0001,series_0001,IEM Katowice 2025,S,playoff,EU,Natus Vincere,FaZe Clan,13,7,Natus Vincere,Mirage,1,3,2025-01-18 18:00:00,48,186000,5,sample_public,https://www.hltv.org/results
+sample_0002,series_0002,ESL Pro League 2025,S,playoff,CIS,Team Spirit,G2 Esports,13,11,Team Spirit,Ancient,1,3,2025-02-15 19:00:00,62,210000,5,sample_public,https://www.hltv.org/results
+sample_0003,series_0003,BLAST Premier 2025,S,group,EU,Team Vitality,MOUZ,11,13,MOUZ,Inferno,1,3,2025-03-16 16:00:00,51,142000,4,sample_public,https://www.hltv.org/results
+sample_0004,series_0004,IEM Dallas 2025,A,playoff,NA,Team Liquid,Complexity,13,9,Team Liquid,Dust2,1,3,2025-04-12 20:00:00,44,98000,4,sample_public,https://www.hltv.org/results
+sample_0005,series_0005,PGL Wallachia 2025,A,group,SA,FURIA,paiN Gaming,13,11,FURIA,Anubis,1,3,2025-05-17 22:00:00,49,76000,3,sample_public,https://www.hltv.org/results
+sample_0006,series_0006,Shanghai Major 2025,S,playoff,CN,TYLOO,Lynn Vision,13,8,TYLOO,Mirage,1,3,2025-06-14 14:00:00,46,154000,5,sample_public,https://www.hltv.org/results
+sample_0007,series_0007,BLAST World Final 2025,S,grand_final,APAC,The MongolZ,Team Falcons,12,16,Team Falcons,Nuke,2,5,2025-07-19 18:30:00,55,241000,5,sample_public,https://www.hltv.org/results
+sample_0008,series_0008,BLAST Premier 2025,A,group,EU,HEROIC,Astralis,13,6,HEROIC,Overpass,1,1,2025-08-16 15:00:00,36,88000,3,sample_public,https://www.hltv.org/results
+sample_0009,series_0009,Thunderpick World 2025,A,playoff,CIS,Virtus.pro,Cloud9,13,10,Virtus.pro,Train,1,3,2025-09-13 19:20:00,42,91000,4,sample_public,https://www.hltv.org/results
+sample_0010,series_0010,IEM Cologne 2025,S,playoff,EU,3DMAX,BIG,11,13,BIG,Ancient,1,3,2025-10-18 17:40:00,47,133000,4,sample_public,https://www.hltv.org/results
+sample_0011,series_0011,BLAST Premier 2025,S,playoff,EU,G2 Esports,Team Vitality,13,9,G2 Esports,Mirage,1,3,2025-11-15 18:00:00,45,176000,5,sample_public,https://www.hltv.org/results
+sample_0012,series_0012,Shanghai Major 2025,S,grand_final,EU,Natus Vincere,Team Spirit,16,14,Natus Vincere,Inferno,2,5,2025-12-13 19:00:00,71,268000,5,sample_public,https://www.hltv.org/results
+sample_0013,series_0013,IEM Katowice 2026,S,playoff,EU,FaZe Clan,MOUZ,13,10,FaZe Clan,Nuke,1,3,2026-01-17 18:10:00,50,198000,5,sample_public,https://www.hltv.org/results
+sample_0014,series_0014,ESL Pro League 2026,S,group,NA,Team Liquid,FURIA,13,7,Team Liquid,Dust2,1,3,2026-02-14 21:00:00,39,87000,4,sample_public,https://www.hltv.org/results
+sample_0015,series_0015,PGL Astana 2026,A,playoff,SA,paiN Gaming,MIBR,13,11,paiN Gaming,Anubis,1,3,2026-03-21 22:10:00,48,64000,3,sample_public,https://www.hltv.org/results
+sample_0016,series_0016,Asian Champions League 2026,A,playoff,CN,Lynn Vision,Rare Atom,13,9,Lynn Vision,Mirage,1,3,2026-04-18 13:30:00,43,102000,4,sample_public,https://www.hltv.org/results
+sample_0017,series_0017,Esports World Cup 2026,S,playoff,APAC,Team Falcons,The MongolZ,13,8,Team Falcons,Inferno,1,3,2026-05-16 19:00:00,46,188000,5,sample_public,https://www.hltv.org/results
+sample_0018,series_0018,IEM Cologne 2026,S,playoff,EU,Astralis,HEROIC,10,13,HEROIC,Ancient,1,3,2026-06-13 17:00:00,53,121000,4,sample_public,https://www.hltv.org/results
+sample_0019,series_0019,BLAST Premier 2026,A,group,NA,Cloud9,M80,13,6,Cloud9,Overpass,1,3,2026-07-18 23:00:00,37,54000,3,sample_public,https://www.hltv.org/results
+sample_0020,series_0020,ESL Pro League 2026,S,group,EU,BIG,3DMAX,13,11,BIG,Train,1,3,2026-08-15 16:40:00,44,99000,4,sample_public,https://www.hltv.org/results
+sample_0021,series_0021,IEM Katowice 2026,S,playoff,CIS,Team Spirit,Natus Vincere,13,11,Team Spirit,Mirage,1,3,2026-03-08 18:20:00,49,205000,5,sample_public,https://www.hltv.org/results
+sample_0022,series_0022,BLAST Premier 2026,S,group,EU,MOUZ,Team Vitality,13,5,MOUZ,Dust2,1,3,2026-04-09 15:10:00,35,167000,4,sample_public,https://www.hltv.org/results
+sample_0023,series_0023,IEM Dallas 2026,A,playoff,NA,Complexity,Team Liquid,11,13,Team Liquid,Nuke,1,3,2026-05-22 20:30:00,51,93000,4,sample_public,https://www.hltv.org/results
+sample_0024,series_0024,PGL Astana 2026,A,playoff,SA,Imperial,FURIA,13,9,Imperial,Inferno,1,3,2026-06-27 21:40:00,46,71000,3,sample_public,https://www.hltv.org/results
+sample_0025,series_0025,Major Asia RMR 2026,A,swiss,CN,TYLOO,Rare Atom,13,10,TYLOO,Anubis,1,1,2026-07-11 14:15:00,48,111000,4,sample_public,https://www.hltv.org/results
+sample_0026,series_0026,BLAST Premier 2026,S,playoff,APAC,The MongolZ,TYLOO,13,7,The MongolZ,Ancient,1,3,2026-08-29 12:00:00,42,143000,5,sample_public,https://www.hltv.org/results
+sample_0027,series_0027,CCT Europe 2026,B,group,EU,Aurora,Eternal Fire,13,8,Aurora,Mirage,1,3,2026-09-19 15:40:00,40,28000,2,sample_public,https://www.hltv.org/results
+sample_0028,series_0028,ESL Pro League 2026,S,swiss,EU,fnatic,ENCE,13,11,fnatic,Inferno,1,1,2026-10-17 18:00:00,52,69000,3,sample_public,https://www.hltv.org/results
+sample_0029,series_0029,CCT Europe 2026,B,group,EU,SAW,OG Esports,13,6,SAW,Nuke,1,3,2026-11-14 16:00:00,38,24000,2,sample_public,https://www.hltv.org/results
+sample_0030,series_0030,BLAST World Final 2026,S,grand_final,EU,Team Vitality,FaZe Clan,13,9,Team Vitality,Train,1,5,2026-12-12 19:30:00,47,255000,5,sample_public,https://www.hltv.org/results
+sample_0031,series_0031,BLAST Premier 2025,A,playoff,EU,GamerLegion,fnatic,13,11,GamerLegion,Overpass,1,3,2025-06-28 17:20:00,49,58000,3,sample_public,https://www.hltv.org/results
+sample_0032,series_0032,IEM Cologne 2025,S,playoff,EU,Ninjas in Pyjamas,Astralis,9,13,Astralis,Dust2,1,3,2025-09-27 18:40:00,44,77000,4,sample_public,https://www.hltv.org/results
+sample_0033,series_0033,IEM Dallas 2026,A,group,NA,FlyQuest,M80,13,9,FlyQuest,Anubis,1,3,2026-01-30 23:10:00,43,41000,3,sample_public,https://www.hltv.org/results
+sample_0034,series_0034,PGL Astana 2026,A,group,SA,Legacy,paiN Gaming,8,13,paiN Gaming,Mirage,1,3,2026-02-28 22:00:00,41,52000,3,sample_public,https://www.hltv.org/results
+sample_0035,series_0035,Thunderpick World 2026,A,playoff,CIS,BetBoom,Virtus.pro,13,10,BetBoom,Ancient,1,3,2026-10-04 19:00:00,46,83000,4,sample_public,https://www.hltv.org/results
+sample_0036,series_0036,BLAST Premier 2026,B,group,NA,Wildcard,Cloud9,11,13,Cloud9,Inferno,1,3,2026-11-29 21:20:00,45,36000,2,sample_public,https://www.hltv.org/results

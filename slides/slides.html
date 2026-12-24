@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CS 赛事观赛大数据平台 · 期末汇报</title>
+<style>
+  :root {
+    --bg: #0b1220;
+    --panel: #131c2e;
+    --line: #26324a;
+    --text: #e8eef8;
+    --muted: #93a4bd;
+    --accent: #35d0ba;
+    --accent2: #f5b84b;
+    --danger: #ff7a7a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #050912; color: var(--text); font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; }
+  body { overflow: hidden; }
+  .deck { position: relative; width: 100vw; height: 100vh; display: grid; place-items: center; }
+  .slide {
+    display: none; position: absolute; inset: 0; margin: auto;
+    width: min(100vw, 177.78vh); height: min(100vh, 56.25vw);
+    padding: 3.2vmin 4.4vmin 2.6vmin;
+    background:
+      radial-gradient(1200px 520px at 85% -10%, rgba(53, 208, 186, .16), transparent 60%),
+      radial-gradient(900px 420px at -10% 110%, rgba(245, 184, 75, .10), transparent 58%),
+      var(--bg);
+    overflow: hidden;
+  }
+  .slide.active { display: block; }
+  .fit-inner { transform-origin: top left; width: 100%; }
+  .slide::after {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+  }
+  .kicker { font-size: 1.7vmin; letter-spacing: .22em; color: var(--accent); font-weight: 700; margin-bottom: 1vmin; }
+  h1 { font-size: 6.4vmin; margin: 1vmin 0 1.6vmin; line-height: 1.15; letter-spacing: .01em; }
+  h2 { font-size: 3.9vmin; margin: 0 0 .5vmin; line-height: 1.2; }
+  h3 { font-size: 2.5vmin; margin: 0 0 1vmin; color: var(--accent); }
+  p, li { font-size: 2.25vmin; line-height: 1.5; color: #d7e1ee; }
+  p { margin: 0 0 1.2vmin; }
+  ul { margin: .4vmin 0 1vmin; padding-left: 2.6vmin; }
+  li { margin: .45vmin 0; }
+  .sub { font-size: 2.8vmin; color: var(--muted); margin-top: .2vmin; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2vmin; align-items: start; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8vmin; }
+  .panel { background: linear-gradient(180deg, rgba(21, 31, 49, .95), rgba(15, 23, 38, .95)); border: 1px solid var(--line); border-radius: 1.4vmin; padding: 1.5vmin 1.8vmin; }
+  .panel.tight { padding: 1.5vmin 1.8vmin; }
+  .stat { display: flex; flex-direction: column; gap: .4vmin; }
+  .stat b { font-size: 4.8vmin; color: var(--accent); line-height: 1; }
+  .stat span { font-size: 1.9vmin; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: 1.85vmin; }
+  th, td { border: 1px solid var(--line); padding: .7vmin 1vmin; text-align: left; vertical-align: top; }
+  th { background: rgba(53, 208, 186, .12); color: var(--accent); font-weight: 700; }
+  td b { color: var(--accent2); }
+  .tag { display: inline-block; font-size: 1.8vmin; padding: .35vmin 1.1vmin; border-radius: 99px; border: 1px solid var(--accent); color: var(--accent); margin: 0 .5vmin .5vmin 0; }
+  .ph {
+    border: 1.5px dashed #51617d; border-radius: 1.2vmin; background: rgba(255,255,255,.025);
+    min-height: 17vmin; padding: 1.4vmin; display: flex; flex-direction: column; justify-content: center; gap: .6vmin;
+  }
+  .ph b { font-size: 2vmin; color: var(--accent2); }
+  .ph span { font-size: 1.75vmin; color: var(--muted); line-height: 1.45; }
+  .flow { display: flex; align-items: stretch; gap: .8vmin; flex-wrap: wrap; }
+  .flow .node { flex: 1 1 0; min-width: 10vmin; background: rgba(19, 28, 46, .92); border: 1px solid var(--line); border-radius: 1vmin; padding: 1.1vmin .9vmin; text-align: center; font-size: 1.85vmin; line-height: 1.35; }
+  .flow .node em { display: block; font-style: normal; color: var(--muted); font-size: 1.55vmin; margin-top: .3vmin; }
+  .flow .arrow { display: grid; place-items: center; color: var(--accent); font-size: 2.4vmin; }
+  .flow.two { flex-direction: column; gap: .8vmin; }
+  .lane { display: flex; align-items: center; gap: .8vmin; }
+  .lane .label { width: 11vmin; flex: none; color: var(--accent); font-weight: 700; font-size: 1.9vmin; }
+  .lane .bar { flex: 1; background: rgba(19, 28, 46, .92); border: 1px solid var(--line); border-radius: .9vmin; padding: .8vmin 1vmin; font-size: 1.75vmin; color: #d7e1ee; }
+  .cover { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3vmin; align-items: center; height: 100%; }
+  .cover-info { margin-top: 2.4vmin; display: flex; flex-wrap: wrap; gap: 1vmin 2.4vmin; font-size: 2.3vmin; color: #cfd9e6; }
+  .cover-info em { font-style: normal; color: var(--accent2); }
+  .qrbox { background: #fff; padding: 1.6vmin; border-radius: 1.4vmin; width: max-content; margin: 0 auto 1vmin; line-height: 0; }
+  .qrbox svg { width: 26vmin; height: 26vmin; display: block; }
+  .qrcap { text-align: center; font-size: 1.75vmin; color: var(--muted); line-height: 1.5; }
+  .footer { position: absolute; left: 4.4vmin; right: 4.4vmin; bottom: 1.3vmin; display: flex; justify-content: space-between; font-size: 1.65vmin; color: #6f819c; }
+  .big-quote { font-size: 3.3vmin; line-height: 1.5; color: #f1f6fd; border-left: .6vmin solid var(--accent); padding-left: 1.8vmin; margin: 1.4vmin 0; }
+  .note { font-size: 1.7vmin; color: var(--muted); }
+  .ctrl { position: fixed; right: 14px; bottom: 10px; z-index: 9; display: flex; gap: 8px; opacity: .28; transition: opacity .2s; }
+  .ctrl:hover { opacity: 1; }
+  .ctrl button { background: #16233a; color: #cdd9ea; border: 1px solid #31425f; border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer; }
+  @media print {
+    body { overflow: visible; background: #fff; }
+    .ctrl { display: none; }
+    .deck { display: block; width: auto; height: auto; }
+    .slide { display: block !important; position: relative; width: 1280px; height: 720px; margin: 0 auto; page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <!-- 第 1 页 封面 -->
+  <section class="slide active" data-title="封面">
+    <div class="cover">
+      <div>
+        <div class="kicker">SPARK 大数据开发 · 期末考核汇报</div>
+        <h1>CS 赛事观赛<br />大数据分析平台</h1>
+        <p class="sub">采集 — 数仓 — 离线 — 实时 — 服务 — 可视化 — 移动端与部署，七层链路一条跑通</p>
+        <div class="cover-info">
+          <span>班级：<em>【待填：云计算X班】</em></span>
+          <span>姓名：<em>【待填：姓名】</em></span>
+          <span>学号：<em>【待填：学号】</em></span>
+          <span>日期：<em>2026-12-17</em></span>
+        </div>
+        <div style="margin-top:2vmin">
+          <span class="tag">Hadoop 3.3.x</span><span class="tag">Hive 3.1.x</span><span class="tag">Spark 3.5.x</span><span class="tag">Django 4</span><span class="tag">Vue 3 + ECharts</span><span class="tag">Uniapp H5</span>
+        </div>
+      </div>
+      <div class="panel" style="text-align:center">
+        <div class="qrbox"><svg width="87" height="87" viewBox="0 0 87 87" class="segno"><g transform="scale(3)"><path fill="#fff" d="M0 0h29v29h-29z"/><path class="qrline" stroke="#0b1220" d="M2 2.5h7m1 0h3m3 0h1m1 0h1m1 0h7m-25 1h1m5 0h1m1 0h2m1 0h2m3 0h1m1 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m3 0h2m1 0h2m3 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h2m1 0h1m6 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m4 0h1m4 0h1m1 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-16 1h5m2 0h1m-17 1h1m2 0h7m5 0h1m1 0h1m2 0h1m1 0h3m-24 1h4m2 0h1m1 0h2m1 0h1m2 0h2m3 0h4m-24 1h3m1 0h4m1 0h1m2 0h1m1 0h3m4 0h1m2 0h1m-23 1h2m3 0h2m2 0h2m3 0h2m3 0h4m-25 1h1m3 0h1m1 0h4m1 0h2m1 0h2m1 0h2m5 0h1m-25 1h2m1 0h3m7 0h1m1 0h1m1 0h1m1 0h2m2 0h1m-24 1h5m1 0h3m2 0h2m2 0h2m1 0h7m-25 1h1m4 0h1m1 0h1m1 0h3m2 0h2m3 0h2m1 0h1m1 0h1m-25 1h1m2 0h1m2 0h4m3 0h2m1 0h5m1 0h2m-16 1h1m1 0h4m2 0h1m3 0h1m2 0h1m-24 1h7m1 0h2m1 0h1m4 0h1m1 0h1m1 0h2m2 0h1m-25 1h1m5 0h1m1 0h3m1 0h2m2 0h1m3 0h1m-21 1h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h7m1 0h2m-25 1h1m1 0h3m1 0h1m1 0h3m3 0h1m1 0h1m1 0h2m1 0h1m1 0h2m-25 1h1m1 0h3m1 0h1m2 0h2m1 0h1m1 0h1m5 0h1m1 0h3m-25 1h1m5 0h1m2 0h1m5 0h1m1 0h4m1 0h3m-25 1h7m1 0h2m2 0h5m4 0h1m2 0h1"/></g></svg></div>
+        <div class="qrcap">扫码打开移动端 H5 <code>http://62.234.141.102/</code><br />（腾讯云 2C2G，根路径直达；/h5/ 兼容）</div>
+      </div>
+    </div>
+    <div class="footer"><span>CS 赛事观赛大数据分析平台</span><span>1 / 7</span></div>
+  </section>
+
+  <!-- 第 2 页 数据来源与规模 -->
+  <section class="slide" data-title="数据来源与规模">
+    <div class="kicker">01 DATA</div>
+    <h2>数据来源与数据规模</h2>
+    <p class="note">业务对象：CS 职业赛事的单张地图明细（两队、赛事、地图、时间、比分、观众、来源）。</p>
+    <div class="grid-2" style="margin-top:1.4vmin">
+      <div class="panel">
+        <h3>两个独立来源 + 公开数据扩充</h3>
+        <table>
+          <tr><th>来源</th><th>地址 / 方式</th><th>落地记录</th></tr>
+          <tr><td><b>HLTV</b></td><td>https://www.hltv.org/results 结果页；遵守 robots，间隔 ≥1s、失败重试 3 次、去重与断点续传</td><td>12 条种子记录（解析失败时兜底并写日志）</td></tr>
+          <tr><td><b>Open Dataset</b></td><td>https://liquipedia.net/counterstrike/Main_Page 公开页 / 配置下载直链</td><td>12 条种子记录</td></tr>
+          <tr><td><b>bulk_expand</b></td><td><code>data/generate_bulk.py --rows 200000</code> 按真实战队/赛事/地图字段扩量</td><td>200,000 行，覆盖 2025-01 至 2026-12</td></tr>
+        </table>
+        <p class="note" style="margin-top:1vmin">字段 20 个：match_id、series_id、event_name、region、area、team1/2_name、score、winner、map_name、start_time、duration_min、viewers、stars、source 等，含时间 / 类别 / 数值 / 文本四类；无身份证、手机号、住址、人脸。</p>
+      </div>
+      <div>
+        <div class="grid-3" style="grid-template-columns: repeat(3, 1fr); margin-bottom:1.2vmin">
+          <div class="panel stat"><b>200,000</b><span>原始明细行</span></div>
+          <div class="panel stat"><b>198,013</b><span>清洗后 DWD 行</span></div>
+          <div class="panel stat"><b>24</b><span>连续月份（12+）</span></div>
+        </div>
+        <div class="grid-3" style="grid-template-columns: repeat(3, 1fr); margin-bottom:1.2vmin">
+          <div class="panel stat"><b>36</b><span>战队</span></div>
+          <div class="panel stat"><b>8</b><span>标准地图</span></div>
+          <div class="panel stat"><b>3</b><span>数据来源</span></div>
+        </div>
+        <div class="grid-3">
+          <div class="ph"><b>截图 1 · 爬虫运行日志</b><span>crawler/logs/crawl_2026-12-17.log：重试 / 兜底原因 / 条数 / 耗时【待替换为真实截图】</span></div>
+          <div class="ph"><b>截图 2 · 原始目录</b><span>data/raw/dt=YYYY-MM-DD/来源/*.csv|json（762 个文件，36MB）【待替换】</span></div>
+          <div class="ph"><b>截图 3 · Hive 行数</b><span>SELECT COUNT(*) FROM dwd_match_detail; 期望 198,013【待集群截图】</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>数据来源可追溯 · 字段口径见 data/dicts/data_dictionary.md</span><span>2 / 7</span></div>
+  </section>
+
+  <!-- 第 3 页 架构与数仓 -->
+  <section class="slide" data-title="总体架构与数仓分层">
+    <div class="kicker">02 ARCHITECTURE</div>
+    <h2>七层架构与数仓分层</h2>
+    <div class="flow two" style="margin:1vmin 0 1.4vmin">
+      <div class="lane"><span class="label">L1 采集</span><div class="bar">Python 爬虫（HLTV + Open Dataset）→ data/raw/dt=日期/来源</div><span class="arrow">→</span><div class="bar">L2 存储：HDFS + Hive 3.1（ODS / DWD / DWS / ADS）</div></div>
+      <div class="lane"><span class="label">L3 离线</span><div class="bar">PySpark 3 个作业：clean_dwd.py → agg_ads.py → export_mysql.py（YARN client）</div><span class="arrow">→</span><div class="bar">L4 实时：Structured Streaming（Socket，1m/5m 窗口，2m watermark，HDFS checkpoint）</div></div>
+      <div class="lane"><span class="label">L5 服务</span><div class="bar">Django 4 + DRF：20 个 REST 接口，统一 {code,message,data}</div><span class="arrow">→</span><div class="bar">L6 可视化：Vue3 + ECharts 5（6 图表，30s 刷新）</div></div>
+      <div class="lane"><span class="label">L7 应用</span><div class="bar">Uniapp H5 四页面（总览 / 检索 / 详情 / AI 推荐）</div><span class="arrow">→</span><div class="bar">Nginx :80 反向代理（/ → 5173，/h5/ → 5174，/api/ → 8000），MySQL 仅本机</div></div>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <h3>表与血缘（ODS → ADS）</h3>
+        <table>
+          <tr><th>表 / 视图</th><th>层与存储</th><th>粒度 / 主键</th><th>实测行数</th></tr>
+          <tr><td>stg_match_csv</td><td>落地外表 TEXT</td><td>CSV 一行 / match_id</td><td>200,000</td></tr>
+          <tr><td>ods_match_raw</td><td>ODS 外表 ORC</td><td>贴源一行 / match_id</td><td>200,000</td></tr>
+          <tr><td><b>dwd_match_detail</b></td><td>DWD 内表 Parquet，分区 dt</td><td>一张地图 / match_id</td><td><b>198,013</b></td></tr>
+          <tr><td>dws_team_day</td><td>DWS 内表 ORC，分区 dt</td><td>战队-天 / team+dt</td><td>25,700</td></tr>
+          <tr><td>ads_team_ranking</td><td>ADS 内表 ORC</td><td>战队 / team_name</td><td>36</td></tr>
+          <tr><td>view_match_live</td><td>视图</td><td>stars≥4 或 viewers≥5万</td><td>—</td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <h3>清洗规则 R1–R8（前后行数可复核）</h3>
+        <p style="font-size:2vmin;line-height:1.5">R1 match_id 去重 → R2 主键/队名非空 → R3 时间统一 yyyy-MM-dd HH:mm:ss → R4 比分 0–50、观众 0–500万截断 → R5 时长&gt;300 视为秒 ÷60 并截断 240 → R6 控制字符/空白/null 清理 → R7 地图与赛区标准化并生成 area → R8 best_of 1/3/5 与 winner 对齐。</p>
+        <p style="font-size:2vmin;line-height:1.5"><b style="color:var(--accent2)">实测：</b>200,000 → 去重 198,992（R1 删 1,008）→ 必需字段 198,013（R2+R3 删 979）→ 输出 198,013；抽样 10 个 match_id 与源文件核对全部一致。</p>
+      </div>
+    </div>
+    <div class="footer"><span>部署架构图见 deploy/architecture.md · 血缘见 warehouse/lineage.md</span><span>3 / 7</span></div>
+  </section>
+
+  <!-- 第 4 页 Spark 大作业与优化 -->
+  <section class="slide" data-title="Spark 大作业与优化">
+    <div class="kicker">03 SPARK &amp; OPTIMIZATION</div>
+    <h2>Spark 离线作业与性能优化</h2>
+    <div class="grid-2" style="margin-top:1vmin">
+      <div class="panel">
+        <h3>3 个 PySpark 作业 · 13 类指标</h3>
+        <ul style="font-size:2.15vmin">
+          <li><b>clean_dwd.py</b>：R1–R8 清洗，输出 DWD（Parquet / 本地 CSV 兜底），--qc 输出前后行数 JSON。</li>
+          <li><b>agg_ads.py</b>：总量、结构占比、月趋势同比环比、TopN/BottomN、percentile_approx 分位数、地图胜率、相关系数、次月留存（自连接）、复赛间隔（窗口函数）、excitement UDF 热度。</li>
+          <li><b>export_mysql.py</b>：ADS 导出 CSV 或 JDBC 写 MySQL。</li>
+          <li>窗口函数：<code>row_number</code>、<code>lead</code>、月序列补 0 后 <code>lag</code>；UDF：<code>excitement_score</code>；优化：<code>F.broadcast</code> 小表、<code>detail.cache()</code>、<code>--dt</code> 分区裁剪。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>优化前后实测（local[*]，198,013 行）</h3>
+        <table>
+          <tr><th>轮次</th><th>配置</th><th>耗时</th></tr>
+          <tr><td>优化前</td><td>shuffle.partitions=200，关闭广播，无缓存</td><td><b>1.437 s</b></td></tr>
+          <tr><td>优化后</td><td>shuffle=8 + broadcast(event_tier) + cache</td><td><b>0.320 s</b></td></tr>
+          <tr><td>缓存物化</td><td>detail.cache().count() 一次性成本</td><td>0.989 s</td></tr>
+        </table>
+        <p class="note" style="margin-top:.8vmin">groupBy 耗时降低约 77.7%；explain 可见 <code>BroadcastHashJoin</code>（event_tier 三行维表）。</p>
+        <div class="ph" style="min-height:9vmin;margin-top:.8vmin"><b>截图 4 · explain 执行计划</b><span>spark-jobs/agg_ads.py --explain 日志中 BroadcastHashJoin 与 FileScan / 分区裁剪【待替换为真实截图】</span></div>
+      </div>
+    </div>
+    <table style="margin-top:1.4vmin">
+      <tr><th>AI 辅助开发统计</th><th>迭代版本</th><th>对话/修改轮次</th><th>累计耗时</th><th>Token / 花费</th><th>说明</th></tr>
+      <tr><td>本周期（12-10 至 12-17）</td><td><b>6 个版本</b>（v1.0–v1.5）</td><td>【待填：对话次数】</td><td>【待填：累计时长】</td><td>【待填：平台用量】</td><td>AI 辅助编码与文档，全部代码经本地测试验证</td></tr>
+    </table>
+    <div class="footer"><span>指标口径见 spark-jobs/metrics_dict.md · 优化记录见 optimize_notes.md</span><span>4 / 7</span></div>
+  </section>
+
+  <!-- 第 5 页 项目特色 -->
+  <section class="slide" data-title="项目特色">
+    <div class="kicker">04 HIGHLIGHTS</div>
+    <h2>项目特色与功能演示</h2>
+    <div class="grid-3" style="margin-top:1.4vmin">
+      <div class="panel">
+        <h3>可复核的数据链路</h3>
+        <p style="font-size:2.05vmin">同一份 200,000 行原始数据 → 清洗 198,013 行 → 13 个 ADS 指标集；QC 前后行数、10 条抽样核对、指标口径全部留痕，命令可复跑。</p>
+      </div>
+      <div class="panel">
+        <h3>双窗口流式处理</h3>
+        <p style="font-size:2.05vmin">Socket / 文件双源，事件时间 + 水位线处理乱序：1 分钟滚动窗口按赛区 <b>update</b> 输出，5 分钟窗口按地图 <b>append</b> 输出，checkpoint 持久化可恢复。</p>
+      </div>
+      <div class="panel">
+        <h3>AI 智能推荐</h3>
+        <p style="font-size:2.05vmin"><code>POST /api/search/recommend/</code> 支持 OpenAI 兼容大模型（<code>engine=llm</code>），未配置或调用失败自动退回积分+赛区规则推荐（<code>engine=rule</code>），密钥仅走环境变量。</p>
+      </div>
+      <div class="panel">
+        <h3>可视化联动</h3>
+        <p style="font-size:2.05vmin">Vue3 + ECharts：月度趋势、赛区占比、地图分布、战队 Top10、实时监控、进行中仪表盘共 6 图；扇区点击联动筛选，实时图每 30 秒自动刷新。</p>
+      </div>
+      <div class="panel">
+        <h3>移动端 H5</h3>
+        <p style="font-size:2.05vmin">Uniapp 四页面：总览 / 检索 / 详情（含比例图）/ AI 推荐；接口与后台一致，含加载、空态、错误重试三态，适配 375px 宽度。</p>
+      </div>
+      <div class="panel">
+        <h3>质量保障</h3>
+        <p style="font-size:2.05vmin">Django 11 项自动化测试全部通过（分页/错误码/权限/推荐/异常统一处理）；前端与 H5 均可构建；启停脚本与 Nginx 配置齐全。</p>
+      </div>
+    </div>
+    <div class="ph" style="min-height:8.5vmin;margin-top:1.6vmin"><b>功能演示</b><span>现场：打开 /api/stats/overview/ → 可视化页切换赛区观察联动 → 实时图 30s 刷新 → 移动端生成 AI 推荐 → 查看 Hive count(*)。</span></div>
+    <div class="footer"><span>项目特色：可解释、可复现、可演示</span><span>5 / 7</span></div>
+  </section>
+
+  <!-- 第 6 页 最大问题与解决 -->
+  <section class="slide" data-title="最大问题与解决">
+    <div class="kicker">05 PROBLEM SOLVING</div>
+    <h2>遇到的最大问题及解决</h2>
+    <div class="grid-2" style="margin-top:1.2vmin">
+      <div class="panel">
+        <h3>问题现象</h3>
+        <p style="font-size:2.2vmin">本机 Windows 无 <code>winutils.exe</code>，PySpark 本地执行 <code>agg_ads.py</code> 读取分区目录 / 写 Parquet 时报错：<code>UnsatisfiedLinkError: NativeIO$Windows.access0</code>，作业无法产出指标结果。</p>
+        <h3>定位过程</h3>
+        <ul style="font-size:2.05vmin">
+          <li>单文件 <code>data/sample/matches.csv</code> 的 <code>clean_dwd.py</code> 能跑通，说明核心逻辑正常；</li>
+          <li>对 200,000 行合并 CSV 执行清洗成功，输出 198,013 行；</li>
+          <li>读取 <code>dwd_full/dt=*/part.csv</code> 目录时 Hadoop 本地文件系统调用 NativeIO 失败，确认是 Windows 环境缺少 native 库，而不是 SQL 逻辑问题。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>备选方案对比</h3>
+        <table>
+          <tr><th>方案</th><th>取舍</th></tr>
+          <tr><td>安装 winutils + Hadoop 本地库</td><td>改动系统环境，换机不可复现，不作为最终方案</td></tr>
+          <tr><td>降级为 pandas 统计</td><td>违反考核“不得以 pandas 冒充 Spark”的底线，否决</td></tr>
+          <tr><td>驱动端 CSV 兜底 + 本地合并单文件验证；集群保持目录 + Parquet</td><td><b>采纳</b>：<code>job_common.write_table</code> 捕获 winutils 异常后由驱动端写 CSV；本地用合并 CSV 验证 200k 规模指标；集群 <code>spark-submit --master yarn</code> 仍写 Parquet/Hive</td></tr>
+        </table>
+        <p class="note" style="margin-top:.8vmin">最终：全量 200k 数据完成清洗与 13 类指标聚合，本地优化对比得到 1.437s → 0.320s；集群提交路径保持标准。</p>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:1.2vmin">
+      <div class="ph" style="min-height:9vmin"><b>证据 1 · 本地失败日志</b><span>Py4JJavaError / UnsatisfiedLinkError: NativeIO$Windows.access0 【待替换真实截图】</span></div>
+      <div class="ph" style="min-height:9vmin"><b>证据 2 · 兜底成功日志</b><span>[clean_qc] {"input_rows":200000,...,"output_rows":198013} 与 ads_full 输出清单【待替换】</span></div>
+    </div>
+    <div class="footer"><span>另一真实问题：HLTV 反爬/解析失败 → 公开种子兜底并在日志写明原因</span><span>6 / 7</span></div>
+  </section>
+
+  <!-- 第 7 页 总结与建议 -->
+  <section class="slide" data-title="总结与建议">
+    <div class="kicker">06 SUMMARY</div>
+    <h2>总结展望与课程建议</h2>
+    <div class="grid-2" style="margin-top:1.2vmin">
+      <div class="panel">
+        <h3>项目总结</h3>
+        <p style="font-size:2.2vmin">已完成“采集—分布式存储—离线计算—实时计算—数据服务—可视化—移动端与部署”七层链路，形成可运行、可复核的课程作品：200,000 行原始数据、198,013 行 DWD、13 类离线指标、2 个流式窗口、20 个 REST 接口、6 个 ECharts 图表、4 个 H5 页面。</p>
+        <h3>待改进</h3>
+        <ul style="font-size:2.05vmin">
+          <li>扩大 HLTV / Liquipedia 真实抓取比例，减少 bulk_expand 依赖；</li>
+          <li>在真实三节点或单机伪分布式集群完成 YARN 提交与公网部署；</li>
+          <li>补充 3–5 分钟演示视频与现场集群截图。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>AI 使用心得（本人填写）</h3>
+        <p style="font-size:2.05vmin">使用工具：【待填：如 WorkBuddy + DeepSeek V4.1】；主要提示词：【待填 2–3 条】。</p>
+        <p style="font-size:2.05vmin">采纳：【待填，例如让 AI 生成本地跑数脚本与测试用例】；否决：【待填，例如拒绝用 pandas 替代 Spark 的建议】；人工修正：【待填，例如修正指标口径、补集群命令与截图】。</p>
+        <h3>课程建议（本人填写）</h3>
+        <p style="font-size:2.05vmin">【待填：如希望增加集群实操课时 / 提供统一数据源模板 / 增加流式与调优案例】</p>
+      </div>
+    </div>
+    <div class="big-quote">数据是否真实、链路是否打通、计算是否正确、结果是否可复现 —— 这是本次考核最重要的四条标准。</div>
+    <div class="footer"><span>感谢聆听 · 请老师批评指正</span><span>7 / 7</span></div>
+  </section>
+
+</div>
+<div class="ctrl">
+  <button id="prev" type="button">← 上一页</button>
+  <button id="next" type="button">下一页 →</button>
+  <button id="print" type="button">打印/导出 PDF</button>
+</div>
+<script>
+(function () {
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let index = 0;
+  function show(next) {
+    index = Math.max(0, Math.min(slides.length - 1, next));
+    slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
+    if (typeof fitSlides === 'function') fitSlides();
+    history.replaceState(null, '', '#p' + (index + 1));
+  }
+  document.addEventListener('keydown', (e) => {
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); show(index + 1); }
+    if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); show(index - 1); }
+    if (e.key === 'Home') show(0);
+    if (e.key === 'End') show(slides.length - 1);
+  });
+  document.getElementById('prev').addEventListener('click', () => show(index - 1));
+  document.getElementById('next').addEventListener('click', () => show(index + 1));
+  document.getElementById('print').addEventListener('click', () => window.print());
+  function fitSlides() {
+    slides.forEach((slide) => {
+      const footer = slide.querySelector('.footer');
+      let inner = slide.querySelector('.fit-inner');
+      if (!inner) {
+        inner = document.createElement('div');
+        inner.className = 'fit-inner';
+        Array.from(slide.children).forEach((child) => {
+          if (child !== footer) inner.appendChild(child);
+        });
+        slide.insertBefore(inner, footer || null);
+      }
+      inner.style.transform = 'none';
+      inner.style.width = '100%';
+      const style = getComputedStyle(slide);
+      const padTop = parseFloat(style.paddingTop) || 0;
+      const padBottom = parseFloat(style.paddingBottom) || 0;
+      const footH = footer ? footer.offsetHeight + 10 : 0;
+      const avail = slide.clientHeight - padTop - padBottom - footH;
+      const need = inner.scrollHeight;
+      if (need > avail && need > 0) {
+        const scale = Math.max(0.55, avail / need);
+        inner.style.width = (100 / scale) + '%';
+        inner.style.transform = 'scale(' + scale + ')';
+      }
+    });
+  }
+  const hash = location.hash.match(/^#p(\d+)$/);
+  show(hash ? Number(hash[1]) - 1 : 0);
+  fitSlides();
+  window.addEventListener('resize', fitSlides);
+  window.addEventListener('beforeprint', fitSlides);
+})();
+</script>
+</body>
+</html>

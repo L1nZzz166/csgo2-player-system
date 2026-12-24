@@ -1,0 +1,258 @@
+{
+  "source": "HLTV / 虎扑 CS2 赛程快照",
+  "updated_at": "2026-12-18T23:10:00+08:00",
+  "note": "2026-12-17 至 2026-12-19 真实赛程：ESL 挑战者联赛 S52 亚太区总决赛、ZOWIE 极限之地亚洲公开赛 2026。时间均为北京时间（CST）。",
+  "events": [
+    {
+      "id": "esl-challenger-asia-s52",
+      "name": "ESL 挑战者联赛 S52 亚太区总决赛",
+      "short_name": "ESL 挑战者联赛",
+      "tier": "A",
+      "stage": "淘汰赛",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-18",
+      "location": "线上 · 亚太区",
+      "region": "AS",
+      "prize_pool": 0,
+      "description": "ESL 挑战者联赛 S52 亚太区总决赛淘汰赛：TYLOO 12-17 零封 NEXVOID 晋级，12-18 18:00 BO5 总决赛对阵 ex-Alter Ego，双方战至 2:2 进入图五 Inferno。"
+    },
+    {
+      "id": "zowie-extremesland-asia-2026",
+      "name": "ZOWIE 极限之地亚洲公开赛 2026",
+      "short_name": "极限之地",
+      "tier": "A",
+      "stage": "第二阶段",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-19",
+      "location": "线上 · 亚洲",
+      "region": "AS",
+      "prize_pool": 0,
+      "description": "ZOWIE eXTREMESLAND Asia Open 2026 第二阶段小组赛：A 组 TYLOO 连胜 Chinggis Warriors、FlyQuest 头名晋级四强，FlyQuest 2:0 击败 CW 拿到第二张门票；B 组 Lynn Vision、BC.Game 12-19 出战。"
+    }
+  ],
+  "matches": [
+    {
+      "id": "rs-20261217-esl-nexvoid-tyloo",
+      "start_time": "2026-12-17T18:00:00+08:00",
+      "event_id": "esl-challenger-asia-s52",
+      "event_name": "ESL 挑战者联赛 S52 亚太区总决赛",
+      "event_tier": "A",
+      "stage": "淘汰赛",
+      "team1": {
+        "name": "NEXVOID",
+        "short_name": "NEXVOID",
+        "country": "亚太区"
+      },
+      "team2": {
+        "ref": "TYLOO",
+        "name": "TYLOO",
+        "short_name": "TYLOO",
+        "country": "中国"
+      },
+      "format": "bo3",
+      "status": "finished",
+      "score1": 0,
+      "score2": 2,
+      "map_name": "",
+      "region": "AS",
+      "stream": {
+        "name": "哔哩哔哩",
+        "label": "去哔哩哔哩看直播",
+        "url": "https://live.bilibili.com/21622811",
+        "room_id": "21622811",
+        "note": "CSGO官方赛事直播间 · CS2 赛事官方直播 / 回看"
+      }
+    },
+    {
+      "id": "rs-20261218-extremesland-cw-tyloo",
+      "start_time": "2026-12-18T13:20:00+08:00",
+      "event_id": "zowie-extremesland-asia-2026",
+      "event_name": "ZOWIE 极限之地亚洲公开赛 2026",
+      "event_tier": "A",
+      "stage": "第二阶段 · A 组",
+      "team1": {
+        "name": "Chinggis Warriors",
+        "short_name": "Chinggis",
+        "country": "蒙古"
+      },
+      "team2": {
+        "ref": "TYLOO",
+        "name": "TYLOO",
+        "short_name": "TYLOO",
+        "country": "中国"
+      },
+      "format": "bo1",
+      "status": "finished",
+      "score1": 0,
+      "score2": 1,
+      "map_name": "",
+      "region": "AS",
+      "stream": {
+        "name": "哔哩哔哩",
+        "label": "去哔哩哔哩看直播",
+        "url": "https://live.bilibili.com/21622811",
+        "room_id": "21622811",
+        "note": "CSGO官方赛事直播间 · 2026 极限之地亚洲公开赛官方直播"
+      }
+    },
+    {
+      "id": "rs-20261218-extremesland-flyquest-tyloo",
+      "start_time": "2026-12-18T14:50:00+08:00",
+      "event_id": "zowie-extremesland-asia-2026",
+      "event_name": "ZOWIE 极限之地亚洲公开赛 2026",
+      "event_tier": "A",
+      "stage": "第二阶段 · A 组",
+      "team1": {
+        "name": "FlyQuest",
+        "short_name": "FlyQuest",
+        "country": "澳大利亚"
+      },
+      "team2": {
+        "ref": "TYLOO",
+        "name": "TYLOO",
+        "short_name": "TYLOO",
+        "country": "中国"
+      },
+      "format": "bo1",
+      "status": "finished",
+      "score1": 0,
+      "score2": 1,
+      "map_name": "",
+      "region": "AS",
+      "stream": {
+        "name": "哔哩哔哩",
+        "label": "去哔哩哔哩看直播",
+        "url": "https://live.bilibili.com/21622811",
+        "room_id": "21622811",
+        "note": "CSGO官方赛事直播间 · 2026 极限之地亚洲公开赛官方直播"
+      }
+    },
+    {
+      "id": "rs-20261218-esl-exalter-tyloo",
+      "start_time": "2026-12-18T18:00:00+08:00",
+      "event_id": "esl-challenger-asia-s52",
+      "event_name": "ESL 挑战者联赛 S52 亚太区总决赛",
+      "event_tier": "A",
+      "stage": "总决赛 · BO5",
+      "team1": {
+        "name": "ex-Alter Ego",
+        "short_name": "ex-Alter Ego",
+        "country": "亚太区"
+      },
+      "team2": {
+        "ref": "TYLOO",
+        "name": "TYLOO",
+        "short_name": "TYLOO",
+        "country": "中国"
+      },
+      "format": "bo5",
+      "status": "live",
+      "score1": 2,
+      "score2": 2,
+      "map_name": "",
+      "region": "AS",
+      "stream": {
+        "name": "哔哩哔哩",
+        "label": "去哔哩哔哩看直播",
+        "url": "https://live.bilibili.com/21622811",
+        "room_id": "21622811",
+        "note": "CSGO官方赛事直播间 · CS2 赛事官方直播 / 回看"
+      },
+      "expected_end": "2026-12-19T00:05:00+08:00"
+    },
+    {
+      "id": "rs-20261218-extremesland-flyquest-cw",
+      "start_time": "2026-12-18T18:15:00+08:00",
+      "event_id": "zowie-extremesland-asia-2026",
+      "event_name": "ZOWIE 极限之地亚洲公开赛 2026",
+      "event_tier": "A",
+      "stage": "第二阶段 · A 组",
+      "team1": {
+        "name": "FlyQuest",
+        "short_name": "FlyQuest",
+        "country": "澳大利亚"
+      },
+      "team2": {
+        "name": "Chinggis Warriors",
+        "short_name": "Chinggis",
+        "country": "蒙古"
+      },
+      "format": "bo3",
+      "status": "finished",
+      "score1": 2,
+      "score2": 0,
+      "map_name": "",
+      "region": "AS",
+      "stream": {
+        "name": "哔哩哔哩",
+        "label": "去哔哩哔哩看直播",
+        "url": "https://live.bilibili.com/21622811",
+        "room_id": "21622811",
+        "note": "CSGO官方赛事直播间 · 2026 极限之地亚洲公开赛官方直播"
+      }
+    },
+    {
+      "id": "rs-20261219-extremesland-lv-100ra",
+      "start_time": "2026-12-19T12:00:00+08:00",
+      "event_id": "zowie-extremesland-asia-2026",
+      "event_name": "ZOWIE 极限之地亚洲公开赛 2026",
+      "event_tier": "A",
+      "stage": "第二阶段 · B 组",
+      "team1": {
+        "ref": "LV",
+        "name": "Lynn Vision",
+        "short_name": "Lynn Vision",
+        "country": "中国"
+      },
+      "team2": {
+        "name": "100RA",
+        "short_name": "100RA",
+        "country": "亚洲"
+      },
+      "format": "bo1",
+      "status": "upcoming",
+      "score1": 0,
+      "score2": 0,
+      "map_name": "",
+      "region": "AS",
+      "stream": {
+        "name": "哔哩哔哩",
+        "label": "去哔哩哔哩看直播",
+        "url": "https://live.bilibili.com/21622811",
+        "room_id": "21622811",
+        "note": "CSGO官方赛事直播间 · 2026 极限之地亚洲公开赛官方直播"
+      }
+    },
+    {
+      "id": "rs-20261219-extremesland-bcgroup-6yubojlbl",
+      "start_time": "2026-12-19T13:00:00+08:00",
+      "event_id": "zowie-extremesland-asia-2026",
+      "event_name": "ZOWIE 极限之地亚洲公开赛 2026",
+      "event_tier": "A",
+      "stage": "第二阶段 · B 组",
+      "team1": {
+        "name": "BC.Game",
+        "short_name": "BC.Game",
+        "country": "亚洲"
+      },
+      "team2": {
+        "name": "6yuBoJlbl",
+        "short_name": "6yuBoJlbl",
+        "country": "亚洲"
+      },
+      "format": "bo1",
+      "status": "upcoming",
+      "score1": 0,
+      "score2": 0,
+      "map_name": "",
+      "region": "AS",
+      "stream": {
+        "name": "哔哩哔哩",
+        "label": "去哔哩哔哩看直播",
+        "url": "https://live.bilibili.com/21622811",
+        "room_id": "21622811",
+        "note": "CSGO官方赛事直播间 · 2026 极限之地亚洲公开赛官方直播"
+      }
+    }
+  ]
+}

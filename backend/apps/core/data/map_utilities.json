@@ -1,0 +1,1122 @@
+{
+  "source": "CS2 社区通用道具点位整理（参考 HLTV 战术教学与各地图默认道具位）",
+  "note": "点位坐标按地图雷达俯视图归一化（x 向右、y 向下，0~1）；点击地图上的点位可查看该点位的烟雾 / 闪光 / 燃烧弹 / 手雷等常用道具，仅用于课程项目战术科普。",
+  "maps": {
+    "mirage": {
+      "callouts": [
+        {
+          "id": "mirage-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.73,
+          "y": 0.72,
+          "summary": "T 方爆弹与残局核心区，三烟封回防是标准打法。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点三烟爆弹",
+              "side": "T",
+              "desc": "跳台烟 + 警家烟 + 拱门烟同时落下，封死 CT 从警家、拱门与 Jungle 的回防视野，配合两颗高爆闪光进点。"
+            },
+            {
+              "type": "smoke",
+              "name": "警家烟（CT 烟）",
+              "side": "T",
+              "desc": "从 A 斜坡封住警家口，阻止 CT 增援 A 点。"
+            },
+            {
+              "type": "flash",
+              "name": "A 点 pop flash",
+              "side": "T",
+              "desc": "贴墙高抛瞬爆闪，炸在 A 点上方，适合第一身位拉枪线。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点死角燃烧弹",
+              "side": "T",
+              "desc": "烧跳台下方与包点角落，逼出默认架枪位。"
+            }
+          ]
+        },
+        {
+          "id": "mirage-connector",
+          "name": "拱门 / 连接",
+          "en": "Connector / Jungle",
+          "x": 0.63,
+          "y": 0.56,
+          "summary": "分割 A 点与中路防守联动的关键阀门。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "拱门烟 / 连接烟",
+              "side": "T",
+              "desc": "封住拱门与连接视线，切断 A 点与中路的防守联动。"
+            },
+            {
+              "type": "molotov",
+              "name": "拱门近点燃烧弹",
+              "side": "T",
+              "desc": "清拱门死角与跳台下方，逼迫防守方让点。"
+            },
+            {
+              "type": "smoke",
+              "name": "Jungle 烟",
+              "side": "T",
+              "desc": "从 A 斜坡封 Jungle 口，掩护 A 点爆弹后的补枪。"
+            }
+          ]
+        },
+        {
+          "id": "mirage-mid",
+          "name": "中路",
+          "en": "Mid",
+          "x": 0.45,
+          "y": 0.5,
+          "summary": "控中路上拱门或转 B 的必经之路。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "中路窗口烟（VIP 烟）",
+              "side": "T",
+              "desc": "封 VIP / 窗口狙击视野，掩护 T 方走中路并上拱门。"
+            },
+            {
+              "type": "flash",
+              "name": "中路瞬爆闪",
+              "side": "T",
+              "desc": "从 T 斜坡弹墙瞬爆，抓中路口架枪的 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "中路过点燃烧弹",
+              "side": "CT",
+              "desc": "拖延 T 方中路推进，烧中路近点与斜坡口。"
+            }
+          ]
+        },
+        {
+          "id": "mirage-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.2,
+          "y": 0.27,
+          "summary": "超市与警家回防距离短，封烟质量决定成败。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点警家烟",
+              "side": "T",
+              "desc": "封住警家入口，隔断 CT 从超市回防 B 点。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 点死角燃烧弹",
+              "side": "T",
+              "desc": "烧 B 沙发与包点角落，逼出默认架枪位。"
+            },
+            {
+              "type": "flash",
+              "name": "B 公寓 pop flash",
+              "side": "T",
+              "desc": "从公寓窗口弹入 B 点，掩护第一身位进点。"
+            }
+          ]
+        },
+        {
+          "id": "mirage-b-apps",
+          "name": "B 公寓 / 下水道",
+          "en": "Apartments / Underpass",
+          "x": 0.17,
+          "y": 0.47,
+          "summary": "B 点进攻方集合与拉扯 CT 前压的通道。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 小道烟",
+              "side": "T",
+              "desc": "T 方从 B 小道封住公寓出口，安全进入 B 包点。"
+            },
+            {
+              "type": "molotov",
+              "name": "公寓入口燃烧弹",
+              "side": "CT",
+              "desc": "清公寓近点与门后 T 方，延缓 B 点 rush。"
+            },
+            {
+              "type": "flash",
+              "name": "下水道反清闪",
+              "side": "CT",
+              "desc": "CT 前压下水道时弹墙瞬爆，配合队友反清。"
+            }
+          ]
+        }
+      ]
+    },
+    "inferno": {
+      "callouts": [
+        {
+          "id": "inferno-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.24,
+          "y": 0.27,
+          "summary": "大道、二楼与坑位三线交汇，爆弹道具需求高。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点爆弹烟",
+              "side": "T",
+              "desc": "大道烟 + 阳台烟 + 包点烟封住 A 大、二楼与 CT 口视线，配合高爆闪进点。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点死角燃烧弹",
+              "side": "T",
+              "desc": "烧 A 坑与包点箱子后，清掉默认防守位。"
+            },
+            {
+              "type": "flash",
+              "name": "A 点 pop flash",
+              "side": "T",
+              "desc": "从 A 大拐角弹墙瞬爆，闪白包点与墓地 CT。"
+            }
+          ]
+        },
+        {
+          "id": "inferno-apps",
+          "name": "A 二楼 / 公寓",
+          "en": "Apartments",
+          "x": 0.33,
+          "y": 0.38,
+          "summary": "绕开 A 大正面枪线的室内通道。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "二楼出口烟",
+              "side": "T",
+              "desc": "从二楼封 A 点箱后与 CT 视角，掩护二楼队友下包点。"
+            },
+            {
+              "type": "molotov",
+              "name": "二楼口燃烧弹",
+              "side": "CT",
+              "desc": "烧二楼出口与门后，阻止 T 方从公寓前压。"
+            },
+            {
+              "type": "flash",
+              "name": "二楼 pop flash",
+              "side": "T",
+              "desc": "贴二楼门框瞬爆，闪 A 点近点后跳下。"
+            }
+          ]
+        },
+        {
+          "id": "inferno-banana",
+          "name": "香蕉道",
+          "en": "Banana",
+          "x": 0.69,
+          "y": 0.8,
+          "summary": "B 点前的狭长通道，道具消耗与首杀高发区。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "香蕉道入口烟",
+              "side": "T",
+              "desc": "封香蕉道口，掩护 T 方推进并争夺香蕉道控制权。"
+            },
+            {
+              "type": "molotov",
+              "name": "香蕉道石板燃烧弹",
+              "side": "T",
+              "desc": "烧石板与默认位，阻止 CT 前压香蕉道。"
+            },
+            {
+              "type": "flash",
+              "name": "香蕉道瞬爆闪",
+              "side": "T",
+              "desc": "弹墙瞬爆抢香蕉道，配合队友同步拉出。"
+            },
+            {
+              "type": "he",
+              "name": "香蕉道石板雷",
+              "side": "T",
+              "desc": "炸石板后与凹槽，压低 CT 血量。"
+            }
+          ]
+        },
+        {
+          "id": "inferno-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.83,
+          "y": 0.72,
+          "summary": "包点、警家与花园三向回防，烟墙决定进攻节奏。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点三烟",
+              "side": "T",
+              "desc": "包点烟 + 警家烟 + 花园烟同时封住，隔离 CT 回防路线。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 点死角燃烧弹",
+              "side": "T",
+              "desc": "烧包点棺材位与花园口，逼出防守方。"
+            },
+            {
+              "type": "flash",
+              "name": "B 点回防闪",
+              "side": "CT",
+              "desc": "CT 回防香蕉道时弹墙瞬爆，配合反清。"
+            }
+          ]
+        },
+        {
+          "id": "inferno-mid",
+          "name": "中路 / 连接",
+          "en": "Mid / Arch",
+          "x": 0.5,
+          "y": 0.52,
+          "summary": "连接 A、B 两端的中转站，控中路可快速转点。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "中路烟",
+              "side": "T",
+              "desc": "封中路连接与 CT 口，掩护队伍上连接或转 A。"
+            },
+            {
+              "type": "molotov",
+              "name": "中路近点燃烧弹",
+              "side": "CT",
+              "desc": "拖延 T 方中路推进，烧中路斜坡与拐角。"
+            },
+            {
+              "type": "flash",
+              "name": "连接 pop flash",
+              "side": "T",
+              "desc": "从中路弹墙瞬爆，闪连接与棺材 CT。"
+            }
+          ]
+        }
+      ]
+    },
+    "nuke": {
+      "callouts": [
+        {
+          "id": "nuke-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.52,
+          "y": 0.47,
+          "summary": "正门、黄房与三楼多向入口，爆弹需同时封枪线。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点正门烟 + 黄房烟",
+              "side": "T",
+              "desc": "正门烟封外场入口，黄房烟封三楼与 A 点高台，掩护下包。"
+            },
+            {
+              "type": "flash",
+              "name": "A 点 pop flash",
+              "side": "T",
+              "desc": "从 A 主门弹墙瞬爆，闪包点与电箱 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点死角燃烧弹",
+              "side": "T",
+              "desc": "烧电箱与包点角落，清默认防守位。"
+            }
+          ]
+        },
+        {
+          "id": "nuke-outside",
+          "name": "外场",
+          "en": "Outside",
+          "x": 0.12,
+          "y": 0.52,
+          "summary": "外场一线烟争夺是 T 方打开局面的关键。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "外场一线烟",
+              "side": "T",
+              "desc": "外场烟 + 大门烟 + 正门烟连成烟墙，封住 CT 从外场与正门的枪线。"
+            },
+            {
+              "type": "flash",
+              "name": "外场瞬爆闪",
+              "side": "T",
+              "desc": "外场墙角弹墙瞬爆，闪外场架枪 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "外场近点燃烧弹",
+              "side": "CT",
+              "desc": "烧外场入口，拖延 T 方外场推进。"
+            }
+          ]
+        },
+        {
+          "id": "nuke-ramp",
+          "name": "黄房 / 三楼",
+          "en": "Ramp / Hut",
+          "x": 0.5,
+          "y": 0.36,
+          "summary": "连接 A 包点与外场的过渡区，争夺激烈。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "黄房烟",
+              "side": "T",
+              "desc": "封黄房与三楼视野，掩护从 A 正门进入包点。"
+            },
+            {
+              "type": "molotov",
+              "name": "黄房燃烧弹",
+              "side": "CT",
+              "desc": "烧黄房入口与斜坡，阻止 T 方快速进点。"
+            },
+            {
+              "type": "he",
+              "name": "黄房手雷",
+              "side": "T",
+              "desc": "炸黄房近点与斜坡，压低防守方血量。"
+            }
+          ]
+        },
+        {
+          "id": "nuke-lobby",
+          "name": "匪厅 / 大厅",
+          "en": "Lobby",
+          "x": 0.44,
+          "y": 0.55,
+          "summary": "T 方出生后分流 A、B 的枢纽。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "匪厅烟（铁门烟）",
+              "side": "T",
+              "desc": "封正门与铁门，安全在匪厅集结并转换进攻方向。"
+            },
+            {
+              "type": "flash",
+              "name": "匪厅弹墙闪",
+              "side": "T",
+              "desc": "从大厅弹墙瞬爆，闪铁门与正门近点 CT。"
+            }
+          ]
+        },
+        {
+          "id": "nuke-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.56,
+          "y": 0.67,
+          "summary": "室内近距离交战，燃烧弹与手雷收益极高。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点烟",
+              "side": "T",
+              "desc": "封通风口与 B 点后路，隔离 CT 回防。"
+            },
+            {
+              "type": "he",
+              "name": "B 点手雷",
+              "side": "T",
+              "desc": "炸通风口与双架位，压低 CT 血量。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 点燃烧弹",
+              "side": "T",
+              "desc": "烧 B 点包点角落与通风口，逼出防守方。"
+            }
+          ]
+        }
+      ]
+    },
+    "ancient": {
+      "callouts": [
+        {
+          "id": "ancient-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.82,
+          "y": 0.42,
+          "summary": "甜甜圈与包点连接，回防路线短。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点爆弹烟",
+              "side": "T",
+              "desc": "封甜甜圈、包点与 CT 回防口，配合闪光进点。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点角落燃烧弹",
+              "side": "T",
+              "desc": "烧 A 点石柱后与甜甜圈口，清默认位。"
+            },
+            {
+              "type": "flash",
+              "name": "A 点 pop flash",
+              "side": "T",
+              "desc": "从 A 厅弹墙瞬爆，闪包点与甜甜圈 CT。"
+            }
+          ]
+        },
+        {
+          "id": "ancient-a-hall",
+          "name": "A 厅 / 长廊",
+          "en": "A Hall",
+          "x": 0.7,
+          "y": 0.52,
+          "summary": "T 方进 A 的正面通道，容易被狙架。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 长廊烟",
+              "side": "T",
+              "desc": "封长廊出口与包点连接，掩护推进。"
+            },
+            {
+              "type": "flash",
+              "name": "A 厅弹墙闪",
+              "side": "T",
+              "desc": "弹墙瞬爆，闪长廊口架枪 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 厅入口燃烧弹",
+              "side": "CT",
+              "desc": "拖延 T 方 A 厅推进。"
+            }
+          ]
+        },
+        {
+          "id": "ancient-mid",
+          "name": "中路",
+          "en": "Mid",
+          "x": 0.55,
+          "y": 0.49,
+          "summary": "桥下与中路连接，控制后可快速转 A/B。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "中路烟 / 桥下烟",
+              "side": "T",
+              "desc": "封中路桥与两侧高台，掩护队伍通过。"
+            },
+            {
+              "type": "molotov",
+              "name": "中路斜坡燃烧弹",
+              "side": "CT",
+              "desc": "烧中路斜坡与拐角，拖延 T 方推进。"
+            },
+            {
+              "type": "flash",
+              "name": "中路瞬爆闪",
+              "side": "T",
+              "desc": "弹墙瞬爆，抓中路架枪 CT。"
+            }
+          ]
+        },
+        {
+          "id": "ancient-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.29,
+          "y": 0.3,
+          "summary": "洞穴与包点狭小，道具封锁效果明显。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点烟（洞穴烟）",
+              "side": "T",
+              "desc": "封 B 洞穴口与包点，隔离 CT 回防。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 点死角燃烧弹",
+              "side": "T",
+              "desc": "烧包点角落与洞穴近点，逼出防守方。"
+            },
+            {
+              "type": "flash",
+              "name": "B 点 pop flash",
+              "side": "T",
+              "desc": "从 B 外弹墙瞬爆，闪包点与回防 CT。"
+            }
+          ]
+        },
+        {
+          "id": "ancient-t-ramp",
+          "name": "匪口 / 斜坡",
+          "en": "T Ramp",
+          "x": 0.42,
+          "y": 0.72,
+          "summary": "T 方展开与分流的起点。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "匪口烟",
+              "side": "T",
+              "desc": "封 T 出生点外斜坡与中路入口，安全展开阵型。"
+            },
+            {
+              "type": "he",
+              "name": "中路手雷",
+              "side": "T",
+              "desc": "炸中路近点与斜坡，压低前压 CT 血量。"
+            }
+          ]
+        }
+      ]
+    },
+    "anubis": {
+      "callouts": [
+        {
+          "id": "anubis-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.23,
+          "y": 0.48,
+          "summary": "连接中路与水下的核心区域，回防路线多。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点爆弹烟",
+              "side": "T",
+              "desc": "封 A 连接、包点与 CT 回防口，配合闪光下包。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点角落燃烧弹",
+              "side": "T",
+              "desc": "烧包点柱子后与连接口，清默认位。"
+            },
+            {
+              "type": "flash",
+              "name": "A 点 pop flash",
+              "side": "T",
+              "desc": "从 A 主弹墙瞬爆，闪包点与连接 CT。"
+            }
+          ]
+        },
+        {
+          "id": "anubis-mid",
+          "name": "中路 / 桥",
+          "en": "Mid / Bridge",
+          "x": 0.5,
+          "y": 0.42,
+          "summary": "桥与中路高台控制全图转点。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "中路桥烟",
+              "side": "T",
+              "desc": "封桥上与中路高台视野，掩护过桥。"
+            },
+            {
+              "type": "flash",
+              "name": "中路瞬爆闪",
+              "side": "T",
+              "desc": "弹墙瞬爆，闪中路桥与高台 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "中路高台燃烧弹",
+              "side": "CT",
+              "desc": "烧中路高台与斜坡，拖延 T 方推进。"
+            }
+          ]
+        },
+        {
+          "id": "anubis-water",
+          "name": "水下",
+          "en": "Water",
+          "x": 0.47,
+          "y": 0.59,
+          "summary": "连接 A 与中路的低地通道。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "水下烟",
+              "side": "T",
+              "desc": "封水道与水听器拐角，掩护从水下转 A 或中路。"
+            },
+            {
+              "type": "molotov",
+              "name": "水下燃烧弹",
+              "side": "CT",
+              "desc": "烧水中与拐角，阻止 T 方从水下前压。"
+            },
+            {
+              "type": "he",
+              "name": "水下手雷",
+              "side": "T",
+              "desc": "炸水下近点，清前压 CT。"
+            }
+          ]
+        },
+        {
+          "id": "anubis-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.72,
+          "y": 0.26,
+          "summary": "B 门与后路回防快，需要烟墙隔断。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点烟（后路烟）",
+              "side": "T",
+              "desc": "封 B 门与后路回防口，隔离 CT 增援。"
+            },
+            {
+              "type": "he",
+              "name": "B 点手雷",
+              "side": "T",
+              "desc": "炸包点角落与 B 门后，压低 CT 血量。"
+            },
+            {
+              "type": "flash",
+              "name": "B 点 pop flash",
+              "side": "T",
+              "desc": "从 B 外弹墙瞬爆，闪包点与 B 门 CT。"
+            }
+          ]
+        },
+        {
+          "id": "anubis-b-door",
+          "name": "B 门 / 连接",
+          "en": "B Door",
+          "x": 0.62,
+          "y": 0.36,
+          "summary": "连接 B 点与中路的防守枢纽。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 连接烟",
+              "side": "T",
+              "desc": "封 B 门与包点连接，分割 CT 回防。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 门燃烧弹",
+              "side": "CT",
+              "desc": "烧 B 门入口，拖延 T 方进 B。"
+            }
+          ]
+        }
+      ]
+    },
+    "dust2": {
+      "callouts": [
+        {
+          "id": "dust2-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.81,
+          "y": 0.16,
+          "summary": "平台、跳台与警家三向交叉，爆弹讲究封烟顺序。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点警家烟",
+              "side": "T",
+              "desc": "封 CT 出生点进 A 的通道，隔断警家回防。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点箱子燃烧弹",
+              "side": "T",
+              "desc": "烧平台箱子后与跳台，清默认防守位。"
+            },
+            {
+              "type": "flash",
+              "name": "A 点 pop flash",
+              "side": "T",
+              "desc": "从 A 大拐角弹墙瞬爆，闪平台与警家 CT。"
+            }
+          ]
+        },
+        {
+          "id": "dust2-long",
+          "name": "A 大",
+          "en": "Long A",
+          "x": 0.8,
+          "y": 0.56,
+          "summary": "长枪对狙与道具消耗的主战场。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 大过点烟",
+              "side": "T",
+              "desc": "封 A 大拐角与平台视野，掩护队伍通过 A 大。"
+            },
+            {
+              "type": "flash",
+              "name": "A 大 pop flash",
+              "side": "T",
+              "desc": "弹墙瞬爆，闪 A 大拐角架枪 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 大平台燃烧弹",
+              "side": "T",
+              "desc": "烧平台与 A 大拐角，阻止 CT 前压。"
+            }
+          ]
+        },
+        {
+          "id": "dust2-mid",
+          "name": "中路 / 中门",
+          "en": "Mid",
+          "x": 0.5,
+          "y": 0.48,
+          "summary": "连接 A、B 两端的十字路口。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "中门烟 / 警家烟",
+              "side": "T",
+              "desc": "封中门与 CT 视角，帮助控制中路。"
+            },
+            {
+              "type": "flash",
+              "name": "中门瞬爆闪",
+              "side": "T",
+              "desc": "弹墙瞬爆，闪中门与警家架枪 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "中路近点燃烧弹",
+              "side": "CT",
+              "desc": "拖住 T 方中路推进。"
+            }
+          ]
+        },
+        {
+          "id": "dust2-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.18,
+          "y": 0.14,
+          "summary": "窗口与门洞防守，烟墙可完全切断回防。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点门烟 + 窗口烟",
+              "side": "T",
+              "desc": "同时封 B 门与窗口，隔离 CT 从警家与 B 洞的回防。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 点默认位燃烧弹",
+              "side": "T",
+              "desc": "烧包点箱子后与窗口下，清默认位。"
+            },
+            {
+              "type": "flash",
+              "name": "B 洞 pop flash",
+              "side": "T",
+              "desc": "从 B 洞弹墙瞬爆，闪包点 CT。"
+            }
+          ]
+        },
+        {
+          "id": "dust2-tunnels",
+          "name": "B 洞 / 隧道",
+          "en": "Tunnels",
+          "x": 0.19,
+          "y": 0.52,
+          "summary": "T 方进 B 的室内通道，容易被前压。",
+          "utilities": [
+            {
+              "type": "molotov",
+              "name": "B 洞入口燃烧弹",
+              "side": "CT",
+              "desc": "拖延 CT 前压，掩护 T 方推进 B 洞。"
+            },
+            {
+              "type": "smoke",
+              "name": "B 洞出口烟",
+              "side": "T",
+              "desc": "封 B 洞出口与窗口，安全进入 B 包点。"
+            }
+          ]
+        }
+      ]
+    },
+    "train": {
+      "callouts": [
+        {
+          "id": "train-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.47,
+          "y": 0.42,
+          "summary": "内场大仓，爆弹需同时处理正门、二楼与电箱。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点爆弹烟",
+              "side": "T",
+              "desc": "正门烟 + 二楼烟 + 电箱烟同时封住，掩护从 A 主进点下包。"
+            },
+            {
+              "type": "flash",
+              "name": "A 点 pop flash",
+              "side": "T",
+              "desc": "从 A 主入口弹墙瞬爆，闪包点与电箱 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点内场燃烧弹",
+              "side": "T",
+              "desc": "烧包点角落与电箱后，清默认位。"
+            }
+          ]
+        },
+        {
+          "id": "train-outside",
+          "name": "外场 / 匪口",
+          "en": "Outside",
+          "x": 0.34,
+          "y": 0.22,
+          "summary": "T 方出生后的分流区域，连接 A 主与 B 厅。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "外场一线烟",
+              "side": "T",
+              "desc": "封外场斜坡与连接入口，掩护队伍从外场转移。"
+            },
+            {
+              "type": "flash",
+              "name": "外场瞬爆闪",
+              "side": "T",
+              "desc": "外场墙角弹墙瞬爆，闪前压 CT。"
+            }
+          ]
+        },
+        {
+          "id": "train-ivy",
+          "name": "绿通 / 连接",
+          "en": "Ivy / Connector",
+          "x": 0.68,
+          "y": 0.46,
+          "summary": "分 A、B 的侧翼通道，容易被绕后。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "绿通烟",
+              "side": "T",
+              "desc": "封绿通与侧翼通道，防止 CT 从连接绕后。"
+            },
+            {
+              "type": "molotov",
+              "name": "绿通入口燃烧弹",
+              "side": "CT",
+              "desc": "烧绿通入口，拖延 T 方转点。"
+            }
+          ]
+        },
+        {
+          "id": "train-b-hall",
+          "name": "B 厅",
+          "en": "B Hall",
+          "x": 0.62,
+          "y": 0.6,
+          "summary": "通往 B 包点的室内通道，空间狭窄。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 厅烟",
+              "side": "T",
+              "desc": "封 B 厅与连接通道，帮助队伍安全转 B。"
+            },
+            {
+              "type": "flash",
+              "name": "B 厅 pop flash",
+              "side": "T",
+              "desc": "从 B 厅弹墙瞬爆，闪 B 厅近点 CT。"
+            }
+          ]
+        },
+        {
+          "id": "train-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.44,
+          "y": 0.73,
+          "summary": "上下双层结构，手雷与燃烧弹清点效果好。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点烟",
+              "side": "T",
+              "desc": "封 B 门与后路回防口，切断 CT 增援。"
+            },
+            {
+              "type": "he",
+              "name": "B 点手雷",
+              "side": "T",
+              "desc": "炸 B 点双架位与包点角落，压低 CT 血量。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 点燃烧弹",
+              "side": "T",
+              "desc": "烧包点角落与后路，逼出防守方。"
+            }
+          ]
+        }
+      ]
+    },
+    "overpass": {
+      "callouts": [
+        {
+          "id": "overpass-a-site",
+          "name": "A 包点",
+          "en": "A Site",
+          "x": 0.24,
+          "y": 0.55,
+          "summary": "A 大、厕所与工地多线进入，包点掩体多。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "A 点爆弹烟",
+              "side": "T",
+              "desc": "厕所烟 + 工地烟 + 包点烟同时封住，隔离 CT 从 A 大与工地的枪线。"
+            },
+            {
+              "type": "molotov",
+              "name": "A 点死角燃烧弹",
+              "side": "T",
+              "desc": "烧包点角落与柱子后，清默认架枪位。"
+            },
+            {
+              "type": "he",
+              "name": "A 点手雷",
+              "side": "T",
+              "desc": "炸包点死角与掩体后，压低 CT 血量。"
+            }
+          ]
+        },
+        {
+          "id": "overpass-toilets",
+          "name": "厕所",
+          "en": "Toilets",
+          "x": 0.36,
+          "y": 0.55,
+          "summary": "A 点前的室内通道，道具封锁可无伤通过。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "厕所烟",
+              "side": "T",
+              "desc": "封厕所出口与 A 点连接，掩护队伍穿厕所。"
+            },
+            {
+              "type": "molotov",
+              "name": "厕所入口燃烧弹",
+              "side": "CT",
+              "desc": "烧厕所入口，拖延 T 方从厕所推进。"
+            },
+            {
+              "type": "flash",
+              "name": "厕所 pop flash",
+              "side": "T",
+              "desc": "贴门框弹墙瞬爆，闪厕所出口 CT。"
+            }
+          ]
+        },
+        {
+          "id": "overpass-water",
+          "name": "水道 / 下水道",
+          "en": "Water",
+          "x": 0.52,
+          "y": 0.66,
+          "summary": "连接中路与 B 的低地通道。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "下水道烟",
+              "side": "T",
+              "desc": "封下水道出口与中路视野，掩护转 B。"
+            },
+            {
+              "type": "flash",
+              "name": "水道瞬爆闪",
+              "side": "T",
+              "desc": "弹墙瞬爆，闪水道架枪 CT。"
+            },
+            {
+              "type": "molotov",
+              "name": "水道近点燃烧弹",
+              "side": "CT",
+              "desc": "烧水道入口，拖延 T 方推进。"
+            }
+          ]
+        },
+        {
+          "id": "overpass-b-site",
+          "name": "B 包点",
+          "en": "B Site",
+          "x": 0.74,
+          "y": 0.42,
+          "summary": "包点、银行与后路回防交织，烟雾需求高。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 点烟（后路烟）",
+              "side": "T",
+              "desc": "封 B 点后路与银行回防口，隔断 CT 增援。"
+            },
+            {
+              "type": "molotov",
+              "name": "B 点角落燃烧弹",
+              "side": "T",
+              "desc": "烧包点角落与掩体后，清默认防守位。"
+            },
+            {
+              "type": "flash",
+              "name": "B 点 pop flash",
+              "side": "T",
+              "desc": "从 B 入口弹墙瞬爆，闪包点与银行 CT。"
+            }
+          ]
+        },
+        {
+          "id": "overpass-bank",
+          "name": "B 工地 / 银行",
+          "en": "Bank / Construction",
+          "x": 0.68,
+          "y": 0.66,
+          "summary": "CT 回防 B 的快捷通道，需要燃烧弹拖延。",
+          "utilities": [
+            {
+              "type": "smoke",
+              "name": "B 工地烟",
+              "side": "T",
+              "desc": "封工地与银行通道，隔断 CT 快速回防。"
+            },
+            {
+              "type": "molotov",
+              "name": "工地入口燃烧弹",
+              "side": "T",
+              "desc": "烧工地入口与银行拐角，拖延回防节奏。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

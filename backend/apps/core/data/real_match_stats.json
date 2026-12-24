@@ -1,0 +1,1194 @@
+{
+  "updated_at": "2026-12-18T23:10:00+08:00",
+  "matches": {
+    "rs-20261217-esl-nexvoid-tyloo": {
+      "source": "HLTV / ggscore / Subtick",
+      "updated_at": "2026-12-18T23:10:00+08:00",
+      "note": "地图：Ancient 11-13、Cache 5-13；TYLOO 2:0 晋级。",
+      "maps": [
+        {
+          "name": "Ancient",
+          "label": "远古遗迹",
+          "score1": 11,
+          "score2": 13,
+          "live": false,
+          "rounds": 24,
+          "team1": [
+            {
+              "name": "xerolte",
+              "k": 21,
+              "d": 17,
+              "a": 6,
+              "adr": 89.2,
+              "kast": null
+            },
+            {
+              "name": "MiQ",
+              "k": 17,
+              "d": 15,
+              "a": 10,
+              "adr": 77.1,
+              "kast": null
+            },
+            {
+              "name": "Zesta",
+              "k": 14,
+              "d": 15,
+              "a": 4,
+              "adr": 69.1,
+              "kast": null
+            },
+            {
+              "name": "erkaSt",
+              "k": 11,
+              "d": 15,
+              "a": 6,
+              "adr": 53.5,
+              "kast": null
+            },
+            {
+              "name": "rate",
+              "k": 10,
+              "d": 16,
+              "a": 4,
+              "adr": 54.0,
+              "kast": null
+            }
+          ],
+          "team2": [
+            {
+              "name": "JamYoung",
+              "k": 22,
+              "d": 19,
+              "a": 5,
+              "adr": 111.2,
+              "kast": null
+            },
+            {
+              "name": "L1haNg",
+              "k": 16,
+              "d": 11,
+              "a": 3,
+              "adr": 70.9,
+              "kast": null
+            },
+            {
+              "name": "Jee",
+              "k": 13,
+              "d": 14,
+              "a": 3,
+              "adr": 54.0,
+              "kast": null
+            },
+            {
+              "name": "Mercury",
+              "k": 11,
+              "d": 13,
+              "a": 6,
+              "adr": 51.8,
+              "kast": null
+            },
+            {
+              "name": "Zero",
+              "k": 15,
+              "d": 16,
+              "a": 4,
+              "adr": 74.0,
+              "kast": null
+            }
+          ]
+        },
+        {
+          "name": "Cache",
+          "label": "死城之谜",
+          "score1": 5,
+          "score2": 13,
+          "live": false,
+          "rounds": 18,
+          "team1": [
+            {
+              "name": "MiQ",
+              "k": 13,
+              "d": 15,
+              "a": 5,
+              "adr": 78.9,
+              "kast": null
+            },
+            {
+              "name": "xerolte",
+              "k": 12,
+              "d": 14,
+              "a": 3,
+              "adr": 76.3,
+              "kast": null
+            },
+            {
+              "name": "Zesta",
+              "k": 12,
+              "d": 17,
+              "a": 1,
+              "adr": 67.9,
+              "kast": null
+            },
+            {
+              "name": "erkaSt",
+              "k": 8,
+              "d": 15,
+              "a": 3,
+              "adr": 48.9,
+              "kast": null
+            },
+            {
+              "name": "rate",
+              "k": 5,
+              "d": 14,
+              "a": 5,
+              "adr": 51.7,
+              "kast": null
+            }
+          ],
+          "team2": [
+            {
+              "name": "JamYoung",
+              "k": 26,
+              "d": 12,
+              "a": 3,
+              "adr": 129.7,
+              "kast": null
+            },
+            {
+              "name": "Jee",
+              "k": 17,
+              "d": 9,
+              "a": 3,
+              "adr": 81.1,
+              "kast": null
+            },
+            {
+              "name": "L1haNg",
+              "k": 16,
+              "d": 8,
+              "a": 8,
+              "adr": 103.8,
+              "kast": null
+            },
+            {
+              "name": "Mercury",
+              "k": 9,
+              "d": 10,
+              "a": 5,
+              "adr": 63.7,
+              "kast": null
+            },
+            {
+              "name": "Zero",
+              "k": 7,
+              "d": 11,
+              "a": 6,
+              "adr": 54.5,
+              "kast": null
+            }
+          ]
+        }
+      ],
+      "all": {
+        "team1": [
+          {
+            "name": "xerolte",
+            "k": 33,
+            "d": 31,
+            "a": 9,
+            "adr": 83.7,
+            "kast": null
+          },
+          {
+            "name": "MiQ",
+            "k": 30,
+            "d": 30,
+            "a": 15,
+            "adr": 77.9,
+            "kast": null
+          },
+          {
+            "name": "Zesta",
+            "k": 26,
+            "d": 32,
+            "a": 5,
+            "adr": 68.6,
+            "kast": null
+          },
+          {
+            "name": "erkaSt",
+            "k": 19,
+            "d": 30,
+            "a": 9,
+            "adr": 51.5,
+            "kast": null
+          },
+          {
+            "name": "rate",
+            "k": 15,
+            "d": 30,
+            "a": 9,
+            "adr": 53.0,
+            "kast": null
+          }
+        ],
+        "team2": [
+          {
+            "name": "JamYoung",
+            "k": 48,
+            "d": 31,
+            "a": 8,
+            "adr": 119.1,
+            "kast": null
+          },
+          {
+            "name": "L1haNg",
+            "k": 32,
+            "d": 19,
+            "a": 11,
+            "adr": 85.0,
+            "kast": null
+          },
+          {
+            "name": "Jee",
+            "k": 30,
+            "d": 23,
+            "a": 6,
+            "adr": 65.6,
+            "kast": null
+          },
+          {
+            "name": "Zero",
+            "k": 22,
+            "d": 27,
+            "a": 10,
+            "adr": 65.6,
+            "kast": null
+          },
+          {
+            "name": "Mercury",
+            "k": 20,
+            "d": 23,
+            "a": 11,
+            "adr": 56.9,
+            "kast": null
+          }
+        ],
+        "rounds": 42
+      },
+      "series_rounds": 42
+    },
+    "rs-20261218-extremesland-cw-tyloo": {
+      "source": "HLTV / 虎扑电竞",
+      "updated_at": "2026-12-18T23:10:00+08:00",
+      "note": "地图：Cache 6-13；TYLOO 下半场 7-0 逆转。",
+      "maps": [
+        {
+          "name": "Cache",
+          "label": "死城之谜",
+          "score1": 6,
+          "score2": 13,
+          "live": false,
+          "rounds": 19,
+          "team1": [
+            {
+              "name": "cool4st",
+              "k": 13,
+              "d": 14,
+              "a": 1,
+              "adr": 67.2,
+              "kast": 63.2
+            },
+            {
+              "name": "fury5k",
+              "k": 12,
+              "d": 15,
+              "a": 3,
+              "adr": 63.3,
+              "kast": 52.6
+            },
+            {
+              "name": "ROUX",
+              "k": 10,
+              "d": 12,
+              "a": 6,
+              "adr": 64.7,
+              "kast": 63.2
+            },
+            {
+              "name": "tikuak",
+              "k": 10,
+              "d": 14,
+              "a": 1,
+              "adr": 50.5,
+              "kast": 68.4
+            },
+            {
+              "name": "sk0R",
+              "k": 5,
+              "d": 15,
+              "a": 6,
+              "adr": 49.1,
+              "kast": 57.9
+            }
+          ],
+          "team2": [
+            {
+              "name": "L1haNg",
+              "k": 17,
+              "d": 10,
+              "a": 4,
+              "adr": 91.2,
+              "kast": 78.9
+            },
+            {
+              "name": "JamYoung",
+              "k": 16,
+              "d": 11,
+              "a": 3,
+              "adr": 92.8,
+              "kast": 73.7
+            },
+            {
+              "name": "Jee",
+              "k": 14,
+              "d": 9,
+              "a": 4,
+              "adr": 80.9,
+              "kast": 78.9
+            },
+            {
+              "name": "Mercury",
+              "k": 13,
+              "d": 10,
+              "a": 3,
+              "adr": 70.9,
+              "kast": 89.5
+            },
+            {
+              "name": "Zero",
+              "k": 9,
+              "d": 10,
+              "a": 5,
+              "adr": 40.1,
+              "kast": 78.9
+            }
+          ]
+        }
+      ],
+      "all": {
+        "team1": [
+          {
+            "name": "cool4st",
+            "k": 13,
+            "d": 14,
+            "a": 1,
+            "adr": 67.2,
+            "kast": 63.2
+          },
+          {
+            "name": "fury5k",
+            "k": 12,
+            "d": 15,
+            "a": 3,
+            "adr": 63.3,
+            "kast": 52.6
+          },
+          {
+            "name": "ROUX",
+            "k": 10,
+            "d": 12,
+            "a": 6,
+            "adr": 64.7,
+            "kast": 63.2
+          },
+          {
+            "name": "tikuak",
+            "k": 10,
+            "d": 14,
+            "a": 1,
+            "adr": 50.5,
+            "kast": 68.4
+          },
+          {
+            "name": "sk0R",
+            "k": 5,
+            "d": 15,
+            "a": 6,
+            "adr": 49.1,
+            "kast": 57.9
+          }
+        ],
+        "team2": [
+          {
+            "name": "L1haNg",
+            "k": 17,
+            "d": 10,
+            "a": 4,
+            "adr": 91.2,
+            "kast": 78.9
+          },
+          {
+            "name": "JamYoung",
+            "k": 16,
+            "d": 11,
+            "a": 3,
+            "adr": 92.8,
+            "kast": 73.7
+          },
+          {
+            "name": "Jee",
+            "k": 14,
+            "d": 9,
+            "a": 4,
+            "adr": 80.9,
+            "kast": 78.9
+          },
+          {
+            "name": "Mercury",
+            "k": 13,
+            "d": 10,
+            "a": 3,
+            "adr": 70.9,
+            "kast": 89.5
+          },
+          {
+            "name": "Zero",
+            "k": 9,
+            "d": 10,
+            "a": 5,
+            "adr": 40.1,
+            "kast": 78.9
+          }
+        ],
+        "rounds": 19
+      },
+      "series_rounds": 19
+    },
+    "rs-20261218-extremesland-flyquest-tyloo": {
+      "source": "HLTV / 虎扑电竞",
+      "updated_at": "2026-12-18T23:10:00+08:00",
+      "note": "地图：Cache 5-13；JamYoung 21 杀当选 MVP。",
+      "maps": [
+        {
+          "name": "Cache",
+          "label": "死城之谜",
+          "score1": 5,
+          "score2": 13,
+          "live": false,
+          "rounds": 18,
+          "team1": [
+            {
+              "name": "jks",
+              "k": 17,
+              "d": 11,
+              "a": null,
+              "adr": 107.9,
+              "kast": 88.9
+            },
+            {
+              "name": "nettik",
+              "k": 11,
+              "d": 11,
+              "a": null,
+              "adr": 69.7,
+              "kast": 66.7
+            },
+            {
+              "name": "Vexite",
+              "k": 11,
+              "d": 14,
+              "a": null,
+              "adr": 78.5,
+              "kast": 61.1
+            },
+            {
+              "name": "aliStair",
+              "k": 11,
+              "d": 15,
+              "a": null,
+              "adr": 58.8,
+              "kast": 72.2
+            },
+            {
+              "name": "INS",
+              "k": 8,
+              "d": 14,
+              "a": null,
+              "adr": 53.3,
+              "kast": 72.2
+            }
+          ],
+          "team2": [
+            {
+              "name": "JamYoung",
+              "k": 21,
+              "d": 12,
+              "a": null,
+              "adr": 120.8,
+              "kast": 94.4
+            },
+            {
+              "name": "Mercury",
+              "k": 16,
+              "d": 12,
+              "a": null,
+              "adr": 86.6,
+              "kast": 72.2
+            },
+            {
+              "name": "Zero",
+              "k": 12,
+              "d": 12,
+              "a": null,
+              "adr": 72.7,
+              "kast": 72.2
+            },
+            {
+              "name": "Jee",
+              "k": 10,
+              "d": 10,
+              "a": null,
+              "adr": 45.7,
+              "kast": 83.3
+            },
+            {
+              "name": "L1haNg",
+              "k": 6,
+              "d": 13,
+              "a": null,
+              "adr": 63.6,
+              "kast": 83.3
+            }
+          ]
+        }
+      ],
+      "all": {
+        "team1": [
+          {
+            "name": "jks",
+            "k": 17,
+            "d": 11,
+            "a": null,
+            "adr": 107.9,
+            "kast": 88.9
+          },
+          {
+            "name": "nettik",
+            "k": 11,
+            "d": 11,
+            "a": null,
+            "adr": 69.7,
+            "kast": 66.7
+          },
+          {
+            "name": "Vexite",
+            "k": 11,
+            "d": 14,
+            "a": null,
+            "adr": 78.5,
+            "kast": 61.1
+          },
+          {
+            "name": "aliStair",
+            "k": 11,
+            "d": 15,
+            "a": null,
+            "adr": 58.8,
+            "kast": 72.2
+          },
+          {
+            "name": "INS",
+            "k": 8,
+            "d": 14,
+            "a": null,
+            "adr": 53.3,
+            "kast": 72.2
+          }
+        ],
+        "team2": [
+          {
+            "name": "JamYoung",
+            "k": 21,
+            "d": 12,
+            "a": null,
+            "adr": 120.8,
+            "kast": 94.4
+          },
+          {
+            "name": "Mercury",
+            "k": 16,
+            "d": 12,
+            "a": null,
+            "adr": 86.6,
+            "kast": 72.2
+          },
+          {
+            "name": "Zero",
+            "k": 12,
+            "d": 12,
+            "a": null,
+            "adr": 72.7,
+            "kast": 72.2
+          },
+          {
+            "name": "Jee",
+            "k": 10,
+            "d": 10,
+            "a": null,
+            "adr": 45.7,
+            "kast": 83.3
+          },
+          {
+            "name": "L1haNg",
+            "k": 6,
+            "d": 13,
+            "a": null,
+            "adr": 63.6,
+            "kast": 83.3
+          }
+        ],
+        "rounds": 18
+      },
+      "series_rounds": 18
+    },
+    "rs-20261218-extremesland-flyquest-cw": {
+      "source": "HLTV / 虎扑电竞",
+      "updated_at": "2026-12-18T23:10:00+08:00",
+      "note": "地图：Ancient 13-9、Dust2 13-1；aliStair 两图 36 杀。",
+      "maps": [
+        {
+          "name": "Ancient",
+          "label": "远古遗迹",
+          "score1": 13,
+          "score2": 9,
+          "live": false,
+          "rounds": 22,
+          "team1": [
+            {
+              "name": "nettik",
+              "k": 23,
+              "d": 13,
+              "a": null,
+              "adr": 85.2,
+              "kast": 86.4
+            },
+            {
+              "name": "jks",
+              "k": 18,
+              "d": 14,
+              "a": null,
+              "adr": 96.4,
+              "kast": 86.4
+            },
+            {
+              "name": "Vexite",
+              "k": 17,
+              "d": 13,
+              "a": null,
+              "adr": 86.3,
+              "kast": 77.3
+            },
+            {
+              "name": "aliStair",
+              "k": 17,
+              "d": 15,
+              "a": null,
+              "adr": 71.3,
+              "kast": 86.4
+            },
+            {
+              "name": "INS",
+              "k": 14,
+              "d": 14,
+              "a": null,
+              "adr": 80.9,
+              "kast": 81.8
+            }
+          ],
+          "team2": [
+            {
+              "name": "cool4st",
+              "k": 21,
+              "d": 20,
+              "a": null,
+              "adr": 94.1,
+              "kast": 81.8
+            },
+            {
+              "name": "sk0R",
+              "k": 14,
+              "d": 19,
+              "a": null,
+              "adr": 66.9,
+              "kast": 59.1
+            },
+            {
+              "name": "fury5k",
+              "k": 12,
+              "d": 15,
+              "a": null,
+              "adr": 63.5,
+              "kast": 54.5
+            },
+            {
+              "name": "ROUX",
+              "k": 12,
+              "d": 17,
+              "a": null,
+              "adr": 59.7,
+              "kast": 63.6
+            },
+            {
+              "name": "tikuak",
+              "k": 10,
+              "d": 19,
+              "a": null,
+              "adr": 46.3,
+              "kast": 54.5
+            }
+          ]
+        },
+        {
+          "name": "Dust2",
+          "label": "炙热沙城 II",
+          "score1": 13,
+          "score2": 1,
+          "live": false,
+          "rounds": 14,
+          "team1": [
+            {
+              "name": "nettik",
+              "k": 20,
+              "d": 7,
+              "a": null,
+              "adr": 126.1,
+              "kast": 92.9
+            },
+            {
+              "name": "aliStair",
+              "k": 19,
+              "d": 3,
+              "a": null,
+              "adr": 126.4,
+              "kast": 100.0
+            },
+            {
+              "name": "Vexite",
+              "k": 10,
+              "d": 8,
+              "a": null,
+              "adr": 79.6,
+              "kast": 64.3
+            },
+            {
+              "name": "jks",
+              "k": 8,
+              "d": 5,
+              "a": null,
+              "adr": 62.5,
+              "kast": 92.9
+            },
+            {
+              "name": "INS",
+              "k": 5,
+              "d": 8,
+              "a": null,
+              "adr": 52.6,
+              "kast": 92.9
+            }
+          ],
+          "team2": [
+            {
+              "name": "sk0R",
+              "k": 9,
+              "d": 13,
+              "a": null,
+              "adr": 77.6,
+              "kast": 71.4
+            },
+            {
+              "name": "fury5k",
+              "k": 8,
+              "d": 11,
+              "a": null,
+              "adr": 76.7,
+              "kast": 71.4
+            },
+            {
+              "name": "tikuak",
+              "k": 6,
+              "d": 13,
+              "a": null,
+              "adr": 53.0,
+              "kast": 71.4
+            },
+            {
+              "name": "ROUX",
+              "k": 5,
+              "d": 12,
+              "a": null,
+              "adr": 56.2,
+              "kast": 42.9
+            },
+            {
+              "name": "cool4st",
+              "k": 3,
+              "d": 13,
+              "a": null,
+              "adr": 25.8,
+              "kast": 42.9
+            }
+          ]
+        }
+      ],
+      "all": {
+        "team1": [
+          {
+            "name": "nettik",
+            "k": 43,
+            "d": 20,
+            "a": null,
+            "adr": 101.1,
+            "kast": 88.9
+          },
+          {
+            "name": "aliStair",
+            "k": 36,
+            "d": 18,
+            "a": null,
+            "adr": 92.7,
+            "kast": 91.7
+          },
+          {
+            "name": "Vexite",
+            "k": 27,
+            "d": 21,
+            "a": null,
+            "adr": 83.7,
+            "kast": 72.2
+          },
+          {
+            "name": "jks",
+            "k": 26,
+            "d": 19,
+            "a": null,
+            "adr": 83.2,
+            "kast": 88.9
+          },
+          {
+            "name": "INS",
+            "k": 19,
+            "d": 22,
+            "a": null,
+            "adr": 69.9,
+            "kast": 86.1
+          }
+        ],
+        "team2": [
+          {
+            "name": "cool4st",
+            "k": 24,
+            "d": 33,
+            "a": null,
+            "adr": 67.5,
+            "kast": 66.7
+          },
+          {
+            "name": "sk0R",
+            "k": 23,
+            "d": 32,
+            "a": null,
+            "adr": 71.1,
+            "kast": 63.9
+          },
+          {
+            "name": "fury5k",
+            "k": 20,
+            "d": 26,
+            "a": null,
+            "adr": 68.6,
+            "kast": 61.1
+          },
+          {
+            "name": "ROUX",
+            "k": 17,
+            "d": 29,
+            "a": null,
+            "adr": 58.3,
+            "kast": 55.6
+          },
+          {
+            "name": "tikuak",
+            "k": 16,
+            "d": 32,
+            "a": null,
+            "adr": 48.9,
+            "kast": 61.1
+          }
+        ],
+        "rounds": 36
+      },
+      "series_rounds": 36
+    },
+    "rs-20261218-esl-exalter-tyloo": {
+      "source": "HLTV 实时记分板",
+      "updated_at": "2026-12-18T23:10:00+08:00",
+      "note": "已打 4 图：Mirage 13-10、Ancient 13-9、Cache 11-13、Anubis 5-13，大比分 2:2；图五 Inferno 进行中。全场数据为前 4 图合计，逐图明细暂只含已完赛的 Anubis。",
+      "maps": [
+        {
+          "name": "Mirage",
+          "label": "荒漠迷城",
+          "score1": 13,
+          "score2": 10,
+          "live": false
+        },
+        {
+          "name": "Ancient",
+          "label": "远古遗迹",
+          "score1": 13,
+          "score2": 9,
+          "live": false
+        },
+        {
+          "name": "Cache",
+          "label": "死城之谜",
+          "score1": 11,
+          "score2": 13,
+          "live": false
+        },
+        {
+          "name": "Anubis",
+          "label": "阿努比斯",
+          "score1": 5,
+          "score2": 13,
+          "live": false,
+          "rounds": 18,
+          "team1": [
+            {
+              "name": "shadiy",
+              "k": 16,
+              "d": 13,
+              "a": 2,
+              "adr": 102.2,
+              "kast": 66.7
+            },
+            {
+              "name": "Bloody",
+              "k": 13,
+              "d": 14,
+              "a": 1,
+              "adr": 74.6,
+              "kast": 77.8
+            },
+            {
+              "name": "adeX",
+              "k": 7,
+              "d": 13,
+              "a": 2,
+              "adr": 50.8,
+              "kast": 55.6
+            },
+            {
+              "name": "PokemoN",
+              "k": 7,
+              "d": 15,
+              "a": 3,
+              "adr": 55.3,
+              "kast": 72.2
+            },
+            {
+              "name": "XigN",
+              "k": 6,
+              "d": 14,
+              "a": 1,
+              "adr": 44.2,
+              "kast": 55.6
+            }
+          ],
+          "team2": [
+            {
+              "name": "JamYoung",
+              "k": 18,
+              "d": 12,
+              "a": 5,
+              "adr": 105.9,
+              "kast": 88.9
+            },
+            {
+              "name": "Zero",
+              "k": 15,
+              "d": 8,
+              "a": 3,
+              "adr": 85.6,
+              "kast": 72.2
+            },
+            {
+              "name": "Mercury",
+              "k": 13,
+              "d": 8,
+              "a": 3,
+              "adr": 74.3,
+              "kast": 72.2
+            },
+            {
+              "name": "Jee",
+              "k": 12,
+              "d": 11,
+              "a": 1,
+              "adr": 65.6,
+              "kast": 77.8
+            },
+            {
+              "name": "L1haNg",
+              "k": 11,
+              "d": 10,
+              "a": 3,
+              "adr": 70.7,
+              "kast": 61.1
+            }
+          ]
+        },
+        {
+          "name": "Inferno",
+          "label": "炼狱小镇",
+          "score1": null,
+          "score2": null,
+          "live": true
+        }
+      ],
+      "all": {
+        "team1": [
+          {
+            "name": "shadiy",
+            "k": 67,
+            "d": 57,
+            "a": null,
+            "adr": 84.3,
+            "kast": 73.6
+          },
+          {
+            "name": "XigN",
+            "k": 64,
+            "d": 59,
+            "a": null,
+            "adr": 73.5,
+            "kast": 72.4
+          },
+          {
+            "name": "adeX",
+            "k": 57,
+            "d": 61,
+            "a": null,
+            "adr": 74.1,
+            "kast": 66.7
+          },
+          {
+            "name": "Bloody",
+            "k": 51,
+            "d": 65,
+            "a": null,
+            "adr": 68.9,
+            "kast": 64.4
+          },
+          {
+            "name": "PokemoN",
+            "k": 48,
+            "d": 64,
+            "a": null,
+            "adr": 66.4,
+            "kast": 69.0
+          }
+        ],
+        "team2": [
+          {
+            "name": "JamYoung",
+            "k": 70,
+            "d": 66,
+            "a": null,
+            "adr": 85.3,
+            "kast": 77.0
+          },
+          {
+            "name": "Mercury",
+            "k": 68,
+            "d": 56,
+            "a": null,
+            "adr": 75.3,
+            "kast": 70.1
+          },
+          {
+            "name": "L1haNg",
+            "k": 60,
+            "d": 55,
+            "a": null,
+            "adr": 84.9,
+            "kast": 71.3
+          },
+          {
+            "name": "Zero",
+            "k": 56,
+            "d": 54,
+            "a": null,
+            "adr": 72.4,
+            "kast": 74.7
+          },
+          {
+            "name": "Jee",
+            "k": 52,
+            "d": 58,
+            "a": null,
+            "adr": 62.3,
+            "kast": 65.5
+          }
+        ],
+        "rounds": 87
+      },
+      "series_rounds": 87
+    },
+    "rs-20261219-extremesland-lv-100ra": {
+      "source": "HLTV / 赛事官方名单",
+      "updated_at": "2026-12-18T23:10:00+08:00",
+      "note": "比赛尚未开始，暂无本场选手战绩；以下为双方首发阵容，开赛后自动更新对比数据。",
+      "lineup": {
+        "team1": [
+          "z4KR",
+          "Westmelon",
+          "Starry",
+          "EmiliaQAQ",
+          "C4LLM3SU3"
+        ],
+        "team2": [
+          "anotherrr",
+          "Aceari",
+          "HenX",
+          "Efire",
+          "yAmi"
+        ]
+      }
+    },
+    "rs-20261219-extremesland-bcgroup-6yubojlbl": {
+      "source": "HLTV / 赛事官方名单",
+      "updated_at": "2026-12-18T23:10:00+08:00",
+      "note": "比赛尚未开始，暂无本场选手战绩；以下为双方首发阵容，开赛后自动更新对比数据。",
+      "lineup": {
+        "team1": [
+          "s1mple",
+          "Magisk",
+          "mzinho",
+          "Senzu",
+          "asap"
+        ],
+        "team2": [
+          "ICY",
+          "neaLaN",
+          "Pump",
+          "stratefly",
+          "tasman"
+        ]
+      }
+    }
+  }
+}

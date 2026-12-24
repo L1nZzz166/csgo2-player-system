@@ -1,0 +1,517 @@
+{
+ "mirage-a-site": [
+  {
+   "bvid": "BV1kznjzpEEn",
+   "type": "smoke",
+   "label": "A 点必学 3 颗烟"
+  },
+  {
+   "bvid": "BV128XhYMEAX",
+   "type": "all",
+   "label": "A 区豪华爆弹全套（5 分钟学会）"
+  }
+ ],
+ "mirage-connector": [
+  {
+   "bvid": "BV16UpReME5g",
+   "type": "smoke",
+   "label": "职业同款跳台烟 + 连接烟"
+  },
+  {
+   "bvid": "BV1TFpy6hE8h",
+   "type": "all",
+   "label": "链接瀑布烟 + 跳台烟火爆弹"
+  }
+ ],
+ "mirage-mid": [
+  {
+   "bvid": "BV1WPCyB6E3z",
+   "type": "smoke",
+   "label": "VIP 烟合集（新手向）"
+  },
+  {
+   "bvid": "BV13qcWzuEef",
+   "type": "flash",
+   "label": "中路反清瞬爆闪（ECO 可用）"
+  }
+ ],
+ "mirage-b-site": [
+  {
+   "bvid": "BV17GvpBjExm",
+   "type": "smoke",
+   "label": "B 区必学进攻烟合集"
+  },
+  {
+   "bvid": "BV13u4m1K7iZ",
+   "type": "all",
+   "label": "B 区进攻道具（线下冠军教学）"
+  }
+ ],
+ "mirage-b-apps": [
+  {
+   "bvid": "BV1YnoqYVExz",
+   "type": "smoke",
+   "label": "下水道补 VIP 烟技巧"
+  },
+  {
+   "bvid": "BV1YFAkzPEfx",
+   "type": "all",
+   "label": "下水道隔断烟 + 瞬爆闪组合拳"
+  }
+ ],
+ "inferno-a-site": [
+  {
+   "bvid": "BV1CTJ26XEuR",
+   "type": "smoke",
+   "label": "小镇核心高频进攻烟（新手必备）"
+  },
+  {
+   "bvid": "BV1DEUHzJEB4",
+   "type": "flash",
+   "label": "小镇 5 颗绝世好闪"
+  }
+ ],
+ "inferno-apps": [
+  {
+   "bvid": "BV1ZJwbezEP8",
+   "type": "smoke",
+   "label": "侧道飞二楼链接烟 + 草车烟"
+  },
+  {
+   "bvid": "BV1rpSiYqEdA",
+   "type": "flash",
+   "label": "二楼无敌冲锋闪"
+  },
+  {
+   "bvid": "BV1cztKeUEGD",
+   "type": "all",
+   "label": "二楼进攻道具套餐"
+  }
+ ],
+ "inferno-banana": [
+  {
+   "bvid": "BV1Rwad6cEWS",
+   "type": "all",
+   "label": "香蕉道基础道具 + 烟火套餐"
+  },
+  {
+   "bvid": "BV1ebqJYLEvk",
+   "type": "molotov",
+   "label": "NIKO 车位火 + 雷套餐"
+  }
+ ],
+ "inferno-b-site": [
+  {
+   "bvid": "BV1qXjG6VE9D",
+   "type": "all",
+   "label": "B 点进攻常用道具全套"
+  },
+  {
+   "bvid": "BV1HZC4YcEkC",
+   "type": "smoke",
+   "label": "B 点棺材烟 4 种扔法"
+  }
+ ],
+ "inferno-mid": [
+  {
+   "bvid": "BV1cGss6BEbx",
+   "type": "flash",
+   "label": "中路单向闪光（小豆子）"
+  },
+  {
+   "bvid": "BV1Rfa3zWEx1",
+   "type": "molotov",
+   "label": "职业同款中路火（匪口扔）"
+  }
+ ],
+ "nuke-a-site": [
+  {
+   "bvid": "BV1AMPTexEKY",
+   "type": "all",
+   "label": "A 点职业同款爆弹"
+  },
+  {
+   "bvid": "BV1q389zzEne",
+   "type": "molotov",
+   "label": "A 包点桶子上火"
+  }
+ ],
+ "nuke-outside": [
+  {
+   "bvid": "BV1YQSEBPEgT",
+   "type": "smoke",
+   "label": "外场一线烟 2 种单人扔法"
+  },
+  {
+   "bvid": "BV1G58i6eEC6",
+   "type": "all",
+   "label": "外场进攻实用道具合集"
+  }
+ ],
+ "nuke-ramp": [
+  {
+   "bvid": "BV1zBjB6UEkm",
+   "type": "molotov",
+   "label": "黄房上火（无需跑动）"
+  },
+  {
+   "bvid": "BV1so17BMEh2",
+   "type": "smoke",
+   "label": "三楼烟（职业同款）"
+  },
+  {
+   "bvid": "BV13oHCzSERz",
+   "type": "flash",
+   "label": "出黄房自助闪"
+  }
+ ],
+ "nuke-lobby": [
+  {
+   "bvid": "BV1vETn6KEsm",
+   "type": "smoke",
+   "label": "铁门烟 7 种投掷方法"
+  },
+  {
+   "bvid": "BV1KWsxzFE3S",
+   "type": "all",
+   "label": "铁门硬出玩法合集（烟闪）"
+  }
+ ],
+ "nuke-b-site": [
+  {
+   "bvid": "BV12Hmoz3EtW",
+   "type": "all",
+   "label": "Nuke 全图 CT 防守基础道具"
+  },
+  {
+   "bvid": "BV1hN4y1W7pt",
+   "type": "all",
+   "label": "铁板进攻 B 区常用道具"
+  },
+  {
+   "bvid": "BV11syfzKEbM",
+   "type": "smoke",
+   "label": "大仓满封挂门烟"
+  }
+ ],
+ "ancient-a-site": [
+  {
+   "bvid": "BV19yCzzoEEk",
+   "type": "smoke",
+   "label": "A 包点提速双烟"
+  },
+  {
+   "bvid": "BV1ZFU9zQENP",
+   "type": "molotov",
+   "label": "A 点燃烧弹接手雷守包"
+  }
+ ],
+ "ancient-a-hall": [
+  {
+   "bvid": "BV1BA15ziEVb",
+   "type": "smoke",
+   "label": "最顺手自助 VIP 烟（Jame 严选）"
+  },
+  {
+   "bvid": "BV1u5MFzpEQ3",
+   "type": "smoke",
+   "label": "甜甜圈烟 + 警家烟"
+  },
+  {
+   "bvid": "BV1XMmRzGETv",
+   "type": "flash",
+   "label": "A 厅一颗闪"
+  }
+ ],
+ "ancient-mid": [
+  {
+   "bvid": "BV1zbExzPEjQ",
+   "type": "smoke",
+   "label": "中路快烟（不会扔别玩）"
+  },
+  {
+   "bvid": "BV12nbN6NEJ4",
+   "type": "flash",
+   "label": "抢中路最强闪光"
+  }
+ ],
+ "ancient-b-site": [
+  {
+   "bvid": "BV1VyKB6EE8j",
+   "type": "all",
+   "label": "B 区进攻爆弹 + ropz 同款套餐"
+  },
+  {
+   "bvid": "BV1Qdj761E4a",
+   "type": "molotov",
+   "label": "B 包柱满烧火"
+  }
+ ],
+ "ancient-t-ramp": [
+  {
+   "bvid": "BV1X5zFBnE6A",
+   "type": "smoke",
+   "label": "匪口快烟 5 个出生位扔法"
+  },
+  {
+   "bvid": "BV1MoUbzqEx4",
+   "type": "he",
+   "label": "匪口跳劈斩雷"
+  }
+ ],
+ "anubis-a-site": [
+  {
+   "bvid": "BV1jtpA6cEeM",
+   "type": "all",
+   "label": "A 点职业级爆弹点位合集"
+  },
+  {
+   "bvid": "BV1Lh1BzvEQk",
+   "type": "smoke",
+   "label": "40 秒学会全套 A 爆弹烟"
+  }
+ ],
+ "anubis-mid": [
+  {
+   "bvid": "BV1fJ4m1W7ZT",
+   "type": "smoke",
+   "label": "中路烟两种简单扔法"
+  },
+  {
+   "bvid": "BV16qLo6MEdb",
+   "type": "flash",
+   "label": "donk 同款自助桥洞闪"
+  },
+  {
+   "bvid": "BV14wgfzpEHa",
+   "type": "molotov",
+   "label": "Jamyoung 单人中路烟火套餐"
+  }
+ ],
+ "anubis-water": [
+  {
+   "bvid": "BV13jyQzbEWG",
+   "type": "all",
+   "label": "水下反清道具（自研）"
+  },
+  {
+   "bvid": "BV1FkkzzKEb7",
+   "type": "all",
+   "label": "A 外与水下博弈细节"
+  }
+ ],
+ "anubis-b-site": [
+  {
+   "bvid": "BV1Bp421o74M",
+   "type": "smoke",
+   "label": "B 点一线烟简单扔法"
+  },
+  {
+   "bvid": "BV19vKPziEQi",
+   "type": "all",
+   "label": "B 点最强进攻套餐"
+  }
+ ],
+ "anubis-b-door": [
+  {
+   "bvid": "BV1wE3g6cE7L",
+   "type": "smoke",
+   "label": "B 门展开烟（一个暂停学会）"
+  },
+  {
+   "bvid": "BV1xdFHzsEqK",
+   "type": "all",
+   "label": "B 区爆弹一点多用"
+  }
+ ],
+ "dust2-a-site": [
+  {
+   "bvid": "BV1C3QdYeEns",
+   "type": "smoke",
+   "label": "A 点蓝箱 / 护栏 / 沙袋烟"
+  },
+  {
+   "bvid": "BV1eCU7z2EQ8",
+   "type": "flash",
+   "label": "A 门自助闪 + 保护烟"
+  }
+ ],
+ "dust2-long": [
+  {
+   "bvid": "BV1Ec41117PM",
+   "type": "smoke",
+   "label": "A 大进攻烟（警家深烟 / 过点烟）"
+  },
+  {
+   "bvid": "BV1NYHa64EoY",
+   "type": "all",
+   "label": "A 大进攻闪 + 厕所火闪套餐"
+  }
+ ],
+ "dust2-mid": [
+  {
+   "bvid": "BV16fniz3EvS",
+   "type": "smoke",
+   "label": "中门烟补法"
+  },
+  {
+   "bvid": "BV13WMB6SELy",
+   "type": "flash",
+   "label": "中路反清闪"
+  },
+  {
+   "bvid": "BV1h142197i6",
+   "type": "molotov",
+   "label": "中门防 RUSH 火"
+  }
+ ],
+ "dust2-b-site": [
+  {
+   "bvid": "BV1NXBTYNEjK",
+   "type": "smoke",
+   "label": "B 区进攻烟（B 门瀑布 / 狗洞 / 隔断）"
+  },
+  {
+   "bvid": "BV1GBUozWE5c",
+   "type": "flash",
+   "label": "中夹 B 闪光（sh1ro 同款）"
+  }
+ ],
+ "dust2-tunnels": [
+  {
+   "bvid": "BV1fcn5z6ETA",
+   "type": "all",
+   "label": "B 区 / B 洞进攻道具大合集"
+  },
+  {
+   "bvid": "BV17Zgn6nExA",
+   "type": "molotov",
+   "label": "B 包回防火 / 雷 / 烟闪套餐"
+  }
+ ],
+ "train-a-site": [
+  {
+   "bvid": "BV1MoyfzLE6h",
+   "type": "all",
+   "label": "匪方进攻 A 点道具"
+  },
+  {
+   "bvid": "BV1hVGVzNE5E",
+   "type": "all",
+   "label": "列车停放站全图必备道具教学"
+  }
+ ],
+ "train-outside": [
+  {
+   "bvid": "BV18Nd8Y7EPz",
+   "type": "smoke",
+   "label": "外场单人爆弹 · 三烟四用"
+  },
+  {
+   "bvid": "BV1byypBoE8i",
+   "type": "all",
+   "label": "列车停放站最新必学道具"
+  }
+ ],
+ "train-ivy": [
+  {
+   "bvid": "BV1Ew58zeEYb",
+   "type": "smoke",
+   "label": "A 点爆弹绿通连接烟"
+  },
+  {
+   "bvid": "BV1VptnzKEgn",
+   "type": "flash",
+   "label": "绿通单向闪"
+  }
+ ],
+ "train-b-hall": [
+  {
+   "bvid": "BV1hVGVzNE5E",
+   "type": "all",
+   "label": "列车停放站全图道具教学"
+  },
+  {
+   "bvid": "BV1byypBoE8i",
+   "type": "all",
+   "label": "禁止干拉：Train 最新必学道具"
+  }
+ ],
+ "train-b-site": [
+  {
+   "bvid": "BV1LL4WzyEMJ",
+   "type": "all",
+   "label": "黑豹同款火车 B 区爆弹"
+  },
+  {
+   "bvid": "BV1ac8CziEBs",
+   "type": "all",
+   "label": "小蜜蜂同款出 B 点道具"
+  }
+ ],
+ "overpass-a-site": [
+  {
+   "bvid": "BV1JJ1SBXEdA",
+   "type": "all",
+   "label": "A 区爆弹道具（新手向）"
+  },
+  {
+   "bvid": "BV1RLY6zgEUq",
+   "type": "smoke",
+   "label": "死亡游乐园 A / B / C 烟"
+  }
+ ],
+ "overpass-toilets": [
+  {
+   "bvid": "BV16H4y127rj",
+   "type": "smoke",
+   "label": "匪家丢厕所口烟"
+  },
+  {
+   "bvid": "BV1JJ1SBXEdA",
+   "type": "all",
+   "label": "游乐园 A 区爆弹道具（含厕所）"
+  }
+ ],
+ "overpass-water": [
+  {
+   "bvid": "BV1Dot5zmEpa",
+   "type": "flash",
+   "label": "下水道自助闪"
+  },
+  {
+   "bvid": "BV1H8FqztE2c",
+   "type": "molotov",
+   "label": "下水道火"
+  },
+  {
+   "bvid": "BV1Hu4y1p74Y",
+   "type": "all",
+   "label": "下水道控图常用投掷物"
+  }
+ ],
+ "overpass-b-site": [
+  {
+   "bvid": "BV1vxeDzTE7X",
+   "type": "all",
+   "label": "最速 Rush B · B 点爆弹教学"
+  },
+  {
+   "bvid": "BV1AQ4y1G7s8",
+   "type": "molotov",
+   "label": "B 点油桶火 8 个位置"
+  }
+ ],
+ "overpass-bank": [
+  {
+   "bvid": "BV1kRb9zjEf9",
+   "type": "all",
+   "label": "B 点 / 工地爆弹"
+  },
+  {
+   "bvid": "BV12rgwzbE9p",
+   "type": "all",
+   "label": "游乐园基础道具合集"
+  }
+ ]
+}

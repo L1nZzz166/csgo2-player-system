@@ -1,0 +1,10 @@
+export JAVA_HOME=/opt/module/jdk
+export HADOOP_HOME=/opt/module/hadoop-3.3.6
+export HADOOP_CONF_DIR=/opt/module/hadoop-3.3.6/etc/hadoop
+export YARN_CONF_DIR=/opt/module/hadoop-3.3.6/etc/hadoop
+export SPARK_HOME=/opt/module/spark-3.5.3
+export SPARK_CONF_DIR=/opt/module/spark-3.5.3/conf
+export SPARK_LOG_DIR=/opt/data/logs/spark
+export SPARK_PID_DIR=/opt/data/pids
+export PYSPARK_PYTHON=/usr/bin/python3
+export PYSPARK_DRIVER_PYTHON=/usr/bin/python3

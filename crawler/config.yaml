@@ -1,0 +1,39 @@
+# CS 赛事采集配置。请求间隔、重试次数在代码里还会再兜底：
+# 间隔小于 1 秒会抬到 1 秒，重试少于 3 次会抬到 3 次，并发大于 3 会压到 3。
+
+request:
+  interval_seconds: 1.2
+  retry: 3
+  timeout_seconds: 20
+  max_concurrency: 1
+
+headers:
+  User-Agent: "CSGOCourseBot/1.0 (educational; contact: course-local)"
+  Accept: "text/html,application/json;q=0.9,*/*;q=0.8"
+  Accept-Language: "en-US,en;q=0.9"
+  # 留空则不发送。不要把真实登录 Cookie 提交到仓库。
+  Cookie: ""
+
+sources:
+  hltv:
+    enabled: true
+    base_url: "https://www.hltv.org/results"
+    match_url_prefix: "https://www.hltv.org"
+    page_size: 100
+    max_pages: 3
+  open_dataset:
+    enabled: true
+    # 填写 CSV 或 JSON 直链后会按间隔下载。链接里写 {page} 时按页拼接，从 0 开始。
+    download_url: ""
+    max_pages: 1
+
+output:
+  # 相对项目根目录，落地为 data/raw/dt=YYYY-MM-DD/<source>/
+  raw_root: "data/raw"
+  formats: ["json", "csv"]
+
+checkpoint:
+  dir: "crawler/state"
+
+log:
+  dir: "crawler/logs"

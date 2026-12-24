@@ -1,0 +1,22 @@
+[
+  "match_id",
+  "series_id",
+  "event_name",
+  "event_tier",
+  "stage",
+  "region",
+  "team1_name",
+  "team2_name",
+  "team1_score",
+  "team2_score",
+  "winner",
+  "map_name",
+  "map_no",
+  "best_of",
+  "start_time",
+  "duration_min",
+  "viewers",
+  "stars",
+  "source",
+  "source_url"
+]

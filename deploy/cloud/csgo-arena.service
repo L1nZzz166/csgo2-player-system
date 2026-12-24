@@ -1,0 +1,30 @@
+# 部署位置：/etc/systemd/system/csgo-arena.service
+# 管理命令：sudo systemctl status|restart|stop csgo-arena
+[Unit]
+Description=CS 赛事观赛系统 · Django REST 服务（云端单机部署）
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/csgo-arena/backend
+EnvironmentFile=/etc/csgo-arena/api.env
+ExecStart=/opt/csgo-arena/venv/bin/gunicorn config.wsgi:application \
+    --bind 127.0.0.1:8001 \
+    --workers 2 \
+    --threads 2 \
+    --timeout 60 \
+    --graceful-timeout 30 \
+    --access-logfile /var/log/csgo-arena/gunicorn.access.log \
+    --error-logfile /var/log/csgo-arena/gunicorn.error.log \
+    --capture-output
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,37 @@
+team_id,team_name,region,country,world_rank,coach,founded_year,status
+t01,Natus Vincere,EU,Ukraine,1,,2009,active
+t02,FaZe Clan,EU,Europe,2,,2016,active
+t03,Team Vitality,EU,France,3,,2018,active
+t04,Team Spirit,CIS,Russia,4,,2016,active
+t05,MOUZ,EU,Germany,5,,2017,active
+t06,G2 Esports,EU,Europe,6,,2015,active
+t07,Team Liquid,NA,USA,7,,2015,active
+t08,Complexity,NA,USA,8,,2003,active
+t09,FURIA,SA,Brazil,9,,2017,active
+t10,paiN Gaming,SA,Brazil,10,,2016,active
+t11,TYLOO,CN,China,11,,2014,active
+t12,Lynn Vision,CN,China,12,,2018,active
+t13,The MongolZ,APAC,Mongolia,13,,2015,active
+t14,Team Falcons,APAC,Saudi Arabia,14,,2017,active
+t15,HEROIC,EU,Denmark,15,,2016,active
+t16,Astralis,EU,Denmark,16,,2016,active
+t17,Virtus.pro,CIS,Russia,17,,2003,active
+t18,Cloud9,NA,USA,18,,2014,active
+t19,3DMAX,EU,France,19,,2014,active
+t20,BIG,EU,Germany,20,,2017,active
+t21,MIBR,SA,Brazil,21,,2003,active
+t22,Rare Atom,CN,China,22,,2018,active
+t23,M80,NA,USA,23,,2022,active
+t24,Imperial,SA,Brazil,24,,2022,active
+t25,Aurora,EU,Turkey,25,,2023,active
+t26,Eternal Fire,EU,Turkey,26,,2021,active
+t27,fnatic,EU,Sweden,27,,2004,active
+t28,ENCE,EU,Finland,28,,2013,active
+t29,SAW,EU,Portugal,29,,2020,active
+t30,OG Esports,EU,Europe,30,,2015,active
+t31,GamerLegion,EU,Europe,31,,2019,active
+t32,Ninjas in Pyjamas,EU,Sweden,32,,2000,active
+t33,FlyQuest,NA,USA,33,,2016,active
+t34,Legacy,SA,Brazil,34,,2023,active
+t35,BetBoom,CIS,Russia,35,,2022,active
+t36,Wildcard,NA,USA,36,,2023,active

@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+crawler/logs/*.log
+crawler/state/*.json
+crawler/state/seen_*.txt
+data/raw/**
+!data/raw/.gitkeep
+data/warehouse/
+streaming/inbox/*
+!streaming/inbox/.gitkeep
+streaming/checkpoint/**
+!streaming/checkpoint/.gitkeep
+deploy/run/
+deploy/logs/
+uniapp/node_modules/
+uniapp/dist/
+metastore_db/
+derby.log
+
+# 依赖与构建产物
+node_modules/
+frontend/node_modules/
+frontend/dist/
+uniapp/node_modules/
+uniapp/dist/
+unpackage/
+backend/.venv/
+
+# 本机临时目录与助手工作目录
+.workbuddy/
+.probe/
+.probe_tour/
+*.miora

@@ -1,0 +1,17 @@
+{
+  "name": "csgo-uniapp-h5",
+  "private": true,
+  "version": "1.33.0",
+  "type": "module",
+  "scripts": {
+    "dev:h5": "vite --host 127.0.0.1 --port 5174",
+    "build:h5": "vite build"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.11"
+  }
+}

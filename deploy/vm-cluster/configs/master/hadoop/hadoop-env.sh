@@ -1,0 +1,16 @@
+export JAVA_HOME=/opt/module/jdk
+export HADOOP_HOME=/opt/module/hadoop-3.3.6
+export HADOOP_CONF_DIR=/opt/module/hadoop-3.3.6/etc/hadoop
+export HADOOP_LOG_DIR=/opt/data/logs/hadoop
+export HADOOP_PID_DIR=/opt/data/pids
+export HDFS_NAMENODE_USER=csgo
+export HDFS_DATANODE_USER=csgo
+export HDFS_SECONDARYNAMENODE_USER=csgo
+export YARN_RESOURCEMANAGER_USER=csgo
+export YARN_NODEMANAGER_USER=csgo
+export HADOOP_HEAPSIZE_MAX=512m
+export HDFS_NAMENODE_OPTS="-Xmx512m"
+export HDFS_DATANODE_OPTS="-Xmx384m"
+export HDFS_SECONDARYNAMENODE_OPTS="-Xmx256m"
+export YARN_RESOURCEMANAGER_OPTS="-Xmx384m"
+export YARN_NODEMANAGER_OPTS="-Xmx256m"
