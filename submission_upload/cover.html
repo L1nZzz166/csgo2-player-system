@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>CS：GO2玩家系统 · 封面</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; }
+  body {
+    position: relative;
+    background: #0c0c0d;
+    color: #f2ede3;
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+    padding: 56px 64px;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+  }
+  /* 背景层次：网格 + 橙色信号光 + 钢蓝冷光 */
+  .bg-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(242, 237, 227, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242, 237, 227, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: linear-gradient(120deg, rgba(0,0,0,.9), rgba(0,0,0,.25) 60%, transparent);
+  }
+  .glow-a {
+    position: absolute; width: 760px; height: 760px; right: -180px; top: -280px;
+    background: radial-gradient(circle, rgba(255, 90, 31, 0.34) 0%, rgba(255, 90, 31, 0.10) 42%, transparent 68%);
+  }
+  .glow-b {
+    position: absolute; width: 620px; height: 620px; left: -220px; bottom: -300px;
+    background: radial-gradient(circle, rgba(143, 169, 189, 0.22) 0%, transparent 66%);
+  }
+  .watermark {
+    position: absolute; right: -20px; bottom: -112px;
+    font-family: "Bahnschrift", "Arial Narrow", "Microsoft YaHei", sans-serif;
+    font-weight: 900; font-size: 360px; letter-spacing: -0.04em; line-height: 1;
+    color: rgba(242, 237, 227, 0.035);
+    user-select: none;
+  }
+  /* 左侧文字区 */
+  .left { position: relative; z-index: 2; width: 700px; display: flex; flex-direction: column; }
+  .top-row { display: flex; align-items: center; gap: 12px; }
+  .kicker {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-size: 13px; font-weight: 700; letter-spacing: 0.18em; color: #b1bdc6;
+    padding: 7px 12px; border: 1px solid rgba(242, 237, 227, 0.16); border-radius: 6px;
+    background: rgba(242, 237, 227, 0.03);
+  }
+  .kicker i { width: 8px; height: 8px; border-radius: 50%; background: #ff5a1f; box-shadow: 0 0 0 4px rgba(255,90,31,.16); }
+  .ver {
+    font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
+    color: #ff8b5c; padding: 7px 10px; border-radius: 6px; border: 1px solid rgba(255, 90, 31, 0.42);
+    background: rgba(255, 90, 31, 0.10);
+  }
+  h1 {
+    margin-top: 28px;
+    font-size: 86px; line-height: 1.06; font-weight: 900; letter-spacing: 0.005em;
+    color: #f2ede3;
+  }
+  h1 .colon { color: #ff5a1f; }
+  h1 .go { color: #ff5a1f; }
+  .subline {
+    display: flex; align-items: center; gap: 14px; margin-top: 22px;
+  }
+  .subline .bar { width: 46px; height: 5px; background: #ff5a1f; border-radius: 1px; flex: 0 0 auto; }
+  .subtitle { font-size: 27px; font-weight: 700; color: #f2ede3; letter-spacing: 0.01em; }
+  .subtitle em { font-style: normal; color: #dba23f; }
+  .desc { margin-top: 18px; width: 640px; font-size: 15.5px; line-height: 1.85; color: #b1bdc6; }
+  .desc b { color: #f2ede3; font-weight: 700; }
+  .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; width: 660px; }
+  .tag {
+    font-size: 13px; font-weight: 650; color: #e9e1d3;
+    padding: 7px 13px; border-radius: 5px;
+    border: 1px solid rgba(242, 237, 227, 0.14);
+    background: rgba(242, 237, 227, 0.04);
+  }
+  .tag.hot { color: #ffb08d; border-color: rgba(255, 90, 31, 0.45); background: rgba(255, 90, 31, 0.11); }
+  .stats {
+    display: flex; align-items: center; gap: 30px; margin-top: auto; padding-top: 22px;
+    border-top: 1px solid rgba(242, 237, 227, 0.12); width: 660px;
+  }
+  .stat b { display: block; font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 30px; font-weight: 800; color: #f2ede3; line-height: 1; }
+  .stat b i { font-style: normal; color: #ff5a1f; font-size: 17px; margin-left: 2px; }
+  .stat span { display: block; margin-top: 7px; font-size: 11.5px; letter-spacing: 0.1em; color: #8b98a3; }
+  .stat + .stat { padding-left: 30px; border-left: 1px solid rgba(242, 237, 227, 0.11); }
+  .footer {
+    margin-top: 16px; font-size: 11.5px; letter-spacing: 0.1em; color: #6f7f8c;
+    display: flex; gap: 9px; align-items: center; flex-wrap: wrap;
+  }
+  .footer span.dot { width: 3px; height: 3px; border-radius: 50%; background: #5c6c79; }
+  /* 右侧手机 */
+  .right { position: relative; z-index: 2; width: 420px; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
+  .phone-wrap { position: relative; width: 286px; transform: rotate(2.2deg); }
+  .phone {
+    position: relative; width: 286px; border-radius: 36px; padding: 8px;
+    background: linear-gradient(145deg, #272320, #141211);
+    border: 1px solid rgba(242, 237, 227, 0.2);
+    box-shadow: 0 34px 70px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(0,0,0,.6) inset;
+  }
+  .screen { border-radius: 29px; overflow: hidden; background: #0c0c0d; display: block; width: 100%; }
+  .screen img { width: 100%; display: block; }
+  .badge {
+    position: absolute; z-index: 3; display: flex; align-items: center; gap: 8px;
+    padding: 10px 14px; border-radius: 9px; background: #171513;
+    border: 1px solid rgba(255, 90, 31, 0.5); color: #f2ede3;
+    font-size: 12px; font-weight: 700; box-shadow: 0 16px 36px rgba(0,0,0,.55);
+    white-space: nowrap;
+  }
+  .badge b { font-family: "Bahnschrift", "Segoe UI", sans-serif; color: #ff5a1f; font-size: 15px; }
+  .badge.b1 { top: 54px; left: -30px; }
+  .badge.b2 { bottom: 90px; right: -34px; }
+  .badge.b3 { bottom: 24px; left: -12px; border-color: rgba(219, 162, 63, 0.46); }
+  .badge.b3 b { color: #dba23f; }
+</style>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow-a"></div>
+  <div class="glow-b"></div>
+  <div class="watermark">GO2</div>
+
+  <div class="left">
+    <div class="top-row">
+      <span class="kicker"><i></i>SPARK 大数据开发 · 期末作品</span>
+      <span class="ver">v1.34.0</span>
+    </div>
+
+    <h1>CS<span class="colon">：</span><span class="go">GO2</span><br />玩家系统</h1>
+
+    <div class="subline">
+      <span class="bar"></span>
+      <div class="subtitle">一站式 CS2 赛事观赛与玩家数据平台</div>
+    </div>
+
+    <p class="desc">
+      以 CS2 职业赛事单张地图明细为业务对象，打通 <b>采集 → Hive 数仓 → Spark 离线 / 实时 → Django 接口 → Vue / Uniapp</b> 七层链路；
+      集赛事观赛、战队选手、武器探员、战术工具、玩家战绩与社区于一体，<b>39 个 REST 接口</b>驱动移动端 6 个主 Tab 与 22 个页面。
+    </p>
+
+    <div class="tags">
+      <span class="tag hot">近半年 106 场赛程</span>
+      <span class="tag hot">地图点位锦集 · B 站视频</span>
+      <span class="tag">战队近期比赛</span>
+      <span class="tag">武器皮肤 2152 款</span>
+      <span class="tag">官匹战绩查询</span>
+      <span class="tag">BP 模拟 · 胜负预测</span>
+      <span class="tag">实时大屏</span>
+      <span class="tag">炙热沙城自走棋</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>7<i>层</i></b><span>采集 · 数仓 · 离线 · 实时 · 服务 · 可视化 · 移动端</span></div>
+      <div class="stat"><b>39<i>个</i></b><span>REST 接口</span></div>
+      <div class="stat"><b>22<i>页</i></b><span>Uniapp H5 页面（含 6 Tab）</span></div>
+      <div class="stat"><b>20<i>万</i></b><span>原始数据行</span></div>
+    </div>
+    <div class="footer">
+      <span>Django 4</span><span class="dot"></span><span>Vue 3</span><span class="dot"></span><span>Uniapp H5</span><span class="dot"></span><span>Spark 3.5</span><span class="dot"></span><span>Hive 3.1</span><span class="dot"></span><span>HDFS</span><span class="dot"></span><span>Structured Streaming</span>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="phone-wrap">
+      <div class="badge b1"><b>106</b> 场近半年比赛记录</div>
+      <div class="badge b2"><b>40</b> 个点位 · 实战高光视频</div>
+      <div class="badge b3"><b>6</b> Tab 移动端 H5</div>
+      <div class="phone">
+        <span class="screen"><img src="screenshots/01_home.png" alt="" /></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
