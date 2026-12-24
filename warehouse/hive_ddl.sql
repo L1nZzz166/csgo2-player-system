@@ -1,4 +1,4 @@
--- CS 赛事观赛数仓。在集群上执行：
+-- CS：GO2玩家系统数仓。在集群上执行：
 --   hdfs dfs -mkdir -p /user/csgo/landing/match
 --   hdfs dfs -mkdir -p /user/csgo/warehouse/ods/ods_match_raw
 --   hdfs dfs -put data/sample/matches.csv /user/csgo/landing/match/
@@ -6,7 +6,7 @@
 -- 原始 CSV 先进入外表 stg_match_csv，再由 etl_ods_to_dwd.sql 写入 ORC 的 ODS。
 
 CREATE DATABASE IF NOT EXISTS csgo_dw
-COMMENT 'CS 赛事观赛数据仓库'
+COMMENT 'CS：GO2玩家系统数据仓库'
 LOCATION '/user/csgo/warehouse/csgo_dw.db';
 
 USE csgo_dw;

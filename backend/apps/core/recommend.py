@@ -101,7 +101,7 @@ def call_llm(teams: list[Team], region: str | None, favorite: str, timeout: floa
         "messages": [
             {
                 "role": "system",
-                "content": "你是 CS 赛事观赛助手的推荐模块。只输出 JSON，不要额外解释。",
+                "content": "你是 CS：GO2玩家系统助手的推荐模块。只输出 JSON，不要额外解释。",
             },
             {
                 "role": "user",

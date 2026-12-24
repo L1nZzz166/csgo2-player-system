@@ -6,7 +6,7 @@
 
 产物位于 submit/：
   {学号}-{姓名}-source.zip      源码 + 数据 + 文档（已排除 node_modules / .venv / 重建产物）
-  {学号}-{姓名}-技术文档.docx   复制 docs/技术文档-CS赛事观赛系统.docx（如存在）
+  {学号}-{姓名}-技术文档.docx   复制 docs/技术文档-CS：GO2玩家系统.docx（如存在）
   {学号}-{姓名}-slides.html     复制 slides/slides.html（如存在）
 """
 from __future__ import annotations
@@ -129,7 +129,7 @@ def main() -> int:
     size_mb = zip_path.stat().st_size / 1024 / 1024
     print(f"[zip] {zip_path} | {count} 个文件 | 原始 {total / 1024 / 1024:.1f} MB | 压缩后 {size_mb:.1f} MB")
 
-    docx = ROOT / "docs" / "技术文档-CS赛事观赛系统.docx"
+    docx = ROOT / "docs" / "技术文档-CS：GO2玩家系统.docx"
     if docx.exists():
         docx_out = out_dir / f"{prefix}-技术文档.docx"
         shutil.copy2(docx, docx_out)

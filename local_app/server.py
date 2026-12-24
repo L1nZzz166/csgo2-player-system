@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""CS 赛事观赛系统 · 本机运行版启动器
+"""CS：GO2玩家系统 · 本机运行版启动器
 
 双击 start.bat（或桌面快捷方式）即可：
   1. 自动启动 Django 后端（只监听 127.0.0.1，端口自动挑选空闲的 8000 起）；
@@ -308,7 +308,7 @@ def main():
     atexit.register(cleanup)
 
     out("=" * 46)
-    out("  CS 赛事观赛系统 · 本机运行版")
+    out("  CS：GO2玩家系统 · 本机运行版")
     out("=" * 46)
 
     if not (H5_DIR / "index.html").is_file():

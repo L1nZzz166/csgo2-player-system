@@ -125,9 +125,9 @@ sudo mysql csgo_data < csgo_data_master.sql
 
 | 检查项 | 结果 |
 | --- | --- |
-| `GET /` | 200，`text/html`，标题「CS赛事观赛」，引用 `/assets/index-Dqa90k05.js`、`/assets/index-FlxNmcnj.css`（移动端 H5） |
+| `GET /` | 200，`text/html`，标题「CS：GO2玩家系统」，引用 `/assets/index-CZBRlUQI.js`、`/assets/index-BYZPz0el.css`（移动端 H5，v1.34.0） |
 | `GET /h5/` | 200，返回同一份 H5（旧入口可用） |
-| `GET /assets/index-Dqa90k05.js` / `.css` | 200 |
+| `GET /assets/index-CZBRlUQI.js` / `.css` | 200 |
 | `GET /maps/mirage_icon.png`、`/teams/vitality.webp` | 200（H5 根路径资源） |
 | `GET /api/` | 200，端点列表 39 个（v1.25.0 新增 `GET /api/mystats/official/?steamid=`、`GET /api/mystats/avatar/?url=`；v1.24.0 为 37 个（`GET /api/bp/?team1=&team2=&fmt=bo3`、`GET /api/live/`）；v1.22.0 ~ v1.23.0 为 35 个，v1.21.0 为 34 个，v1.12.0 上线时为 26 个） |
 | `GET /api/stats/overview/` | 375 场 / 36 队 / 164 选手（v1.23.0 核对后）/ 25 赛事 |
@@ -405,3 +405,12 @@ sudo chown -R root:root /var/www/csgo-arena/h5 && sudo chmod -R a+rX /var/www/cs
 - 云端校验与测试：`/api/` 39 端点；`deploy_schedule_v133.py` 校验 schedule / team1 / team9 / detail / js / css / marker / media 全部正常；云端 `ScheduleApiTests` 4/5 通过，唯一失败为原有的 `test_schedule_player_avatar_files_exist`（云主机未部署 `frontend/public`，检查源站头像文件不存在，属环境差异；其余地图、接口用例通过）。
 - 公网实测（`cdp_schedule_v133.py`，390×844，经 `cloud_mirror.py` 8898）：22 项检查全 PASS，包括接口 106 场 / 9 赛事、6 个月份标签、默认 12-19、切 11 月 / 7 月、点 day chip、进 `id=271` 详情并返回保持 7 月 07-20、已结束筛选 91 场、赛事 Tab 9 项与 IEM Cologne 15 场、Vitality 18 场展开与点行进 `id=345` 详情、TYLOO 含待赛与快照 `rs-20261218-esl-exalter-tyloo` 进详情、无横向溢出 / JS 报错 / 破图；本机回归 `cdp_back_v127.py` 返回态保持 PASS。
 - 截图：`docs/screenshots/cloud_v133_{matches_dec,matches_nov,matches_jul,detail_from_matches,team_vitality,team_vitality_full,detail_from_team,team_tyloo,team_tyloo_detail}.png`（另有本机 `local_v133_*.png`）。
+
+## 21. v1.34.0 品牌更名「CS：GO2玩家系统」部署记录（2026-12-24）
+
+- 变更范围：仅展示品牌与文档命名——Uniapp H5（`index.html` 标题、`manifest.json`、`App.vue` 页面标题、首页品牌「GO2」与 `PLAYER ARENA` 副标、我的页页脚 / 「关于项目」弹层）、PC 端 `frontend`（标题 / 页头 / 页脚 / 路由标题）、`local_app`（启动器横幅与 README）、`backend/apps/core/recommend.py` 推荐提示词、`slides/slides.html`、`docs/demo_video_script.md`、技术文档（`docs/技术文档-CS：GO2玩家系统.docx`，文件名与封面 / 页脚标题）、部署与数仓注释；接口 39 个与数据库结构不变。
+- 云端变更：仅更新 `apps/core/recommend.py` 与 H5 产物；部署脚本 `E:/vmware-csgo/scripts/deploy_rename_v134.py`（备份 `recommend.py.bak-v133`、H5 `/tmp/h5-backup-v133.tar.gz`）。
+- 云端校验（`verify_v134_cloud.py`）：`/` 返回 `<title>CS：GO2玩家系统</title>`，引用 `assets/index-CZBRlUQI.js`（466,330 字节，200）与 `assets/index-BYZPz0el.css`（290,998 字节，200）；H5 JS 中新品牌 5 处、旧品牌 0 处、`PLAYER ARENA` 1 处；`/api/` 39 端点；`/api/schedule/` total=106 / history=99 / events=9；Team Vitality 18 场（15 胜 3 负）；`/media/teams/tyloo.webp` 200；`recommend.py` 提示词包含新名称。
+- 公网实测（`cdp_rename_v134.py`，390×844，经 `cloud_mirror.py` 8898）：首页 `document.title=发现 · CS：GO2玩家系统`、品牌名与 GO2 标识正确、无横向溢出 / 破图；我的页页脚与「关于项目」弹层品牌 / v1.34.0 正确；赛事中心页标题 `赛事中心 · CS：GO2玩家系统`；无 JS 报错，全部 PASS。
+- 版本：`uniapp/package.json` / `manifest.json` / `mine.vue` 同步 1.34.0（13400）；本地 48 项后端测试通过；`local_app` 8686 重启后校验通过。
+- 截图：`docs/screenshots/cloud_v134_{index,index_full,mine_about,mine_about_sheet,mine_full}.png`（另有本机 `local_v134_*.png`）。

@@ -138,10 +138,10 @@ onUnmounted(() => clearInterval(heroTimer))
   <view class="page discover">
     <header class="d-top">
       <div class="brand">
-        <div class="brand-logo">CS<span>2</span></div>
+        <div class="brand-logo">GO<span>2</span></div>
         <div>
-          <div class="brand-name">CS 赛事</div>
-          <div class="brand-sub">PRO LEAGUE HUB</div>
+          <div class="brand-name">CS：GO2玩家系统</div>
+          <div class="brand-sub">PLAYER ARENA</div>
         </div>
       </div>
       <div class="top-actions">

@@ -1,13 +1,13 @@
 {
-  "name": "CS赛事观赛",
+  "name": "CS：GO2玩家系统",
   "appid": "",
-  "description": "CS 赛事观赛移动端，H5 可运行",
-  "versionName": "1.33.0",
-  "versionCode": "13300",
+  "description": "CS：GO2玩家系统移动端，H5 可运行",
+  "versionName": "1.34.0",
+  "versionCode": "13400",
   "vueVersion": "3",
   "transformPx": false,
   "h5": {
-    "title": "CS赛事观赛",
+    "title": "CS：GO2玩家系统",
     "router": {
       "mode": "hash",
       "base": "/"

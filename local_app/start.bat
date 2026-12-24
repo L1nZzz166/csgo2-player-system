@@ -1,5 +1,5 @@
 @echo off
-title CS Arena - Local
+title CSGO2 Player System - Local
 cd /d "%~dp0"
 set "PY=%~dp0..\backend\.venv\Scripts\python.exe"
 if not exist "%PY%" set "PY=python"

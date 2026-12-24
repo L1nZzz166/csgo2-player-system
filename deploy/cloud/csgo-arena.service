@@ -1,7 +1,7 @@
 # 部署位置：/etc/systemd/system/csgo-arena.service
 # 管理命令：sudo systemctl status|restart|stop csgo-arena
 [Unit]
-Description=CS 赛事观赛系统 · Django REST 服务（云端单机部署）
+Description=CS：GO2玩家系统 · Django REST 服务（云端单机部署）
 After=network.target
 
 [Service]

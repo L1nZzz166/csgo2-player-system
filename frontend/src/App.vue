@@ -8,6 +8,6 @@ import AppHeader from '@/components/AppHeader.vue'
     <main class="main">
       <router-view />
     </main>
-    <footer class="foot">CS赛事数据中心</footer>
+    <footer class="foot">CS：GO2玩家系统</footer>
   </div>
 </template>

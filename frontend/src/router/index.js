@@ -38,7 +38,7 @@ const router = createRouter({
 })
 
 router.afterEach((to) => {
-  const base = 'CS赛事数据中心'
+  const base = 'CS：GO2玩家系统'
   document.title = to.meta.title ? `${to.meta.title} - ${base}` : base
 })
 

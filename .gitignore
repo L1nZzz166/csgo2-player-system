@@ -33,3 +33,6 @@ backend/.venv/
 .probe/
 .probe_tour/
 *.miora
+
+# 本机运行版运行时日志
+local_app/backend.log

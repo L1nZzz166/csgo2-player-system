@@ -1,6 +1,6 @@
 # 地图与选手照片素材说明
 
-本次为观赛系统补齐了**真实、可对应**的地图与选手照片，所有文件已随项目本地化，运行时不依赖外网。
+本次为玩家系统补齐了**真实、可对应**的地图与选手照片，所有文件已随项目本地化，运行时不依赖外网。
 
 ## 1. 地图（8 张现役 CS2 地图）
 
@@ -177,3 +177,12 @@
 | 战队比赛 | `schedule.team_matches(team)` 从合并后的近半年赛程中筛出该队作为 `team1` 或 `team2` 的场次，计算 `team_side` / `opponent` / `team_score` / `opponent_score` / `result`（胜 / 负 / 平 / 未开始 / 直播中）与近半年 `match_summary`；战队详情接口直接内嵌 `recent_matches` 与 `match_summary`，前端「近期比赛」默认 5 条、可展开全部 |
 | 观看跳转 | 点击任一场进入比赛详情页：站内赛事库比赛走 `/api/matches/{id}/`，快照比赛走 `/api/schedule/{id}/`；详情页 `stream` 为哔哩哔哩 CSGO 官方赛事直播间 `https://live.bilibili.com/21622811`（观看 / 回看入口） |
 | 口径说明 | 近半年历史场次（站内赛事库）为课程项目演示数据（球队 / 赛事 / 赛制 / 队标为真实 CS2 对象，比分与日程由生成脚本产生），赛事中心页脚与接口 `source` 字段均并列标注「站内赛事库 + HLTV / 虎扑」，不冒充逐条抓取的真实历史赛果 |
+
+## 17. 项目更名（v1.34.0）
+
+| 项目 | 说明 |
+| --- | --- |
+| 名称 | v1.34.0 起项目统一更名为「CS：GO2玩家系统」：定位为面向 CS2 玩家的一站式系统（赛事观赛、玩家战绩、武器探员、社区与内置小游戏），原有七层数据链路、39 个接口与数据库结构保持不变 |
+| 前端品牌 | Uniapp H5：`uniapp/index.html` 标题、`manifest.json` 名称与描述、`App.vue` 页面标题、首页品牌名与「GO2」标识、我的页页脚与关于页；PC 端 `frontend`：`index.html` 标题、页头品牌、页脚与路由标题 |
+| 本机与文档 | `local_app/server.py` 启动横幅与 `local_app/README.md`；技术文档 `docs/技术文档-CS：GO2玩家系统.docx`（文件名、封面标题与页脚）；`slides/slides.html` 封面与页脚；`docs/demo_video_script.md` 讲稿；部署配置与数仓 SQL 注释 |
+| 兼容性 | 目录名、接口路径、数据库文件、云端目录 `/opt/csgo-arena` 与 `/var/www/csgo-arena`、systemd 服务名 `csgo-arena` 均不变；本次仅变更展示名称、文档标题与文件名 |

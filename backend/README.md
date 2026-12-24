@@ -1,4 +1,4 @@
-# CSGO 赛事数据中心 API
+# CS：GO2玩家系统 API
 
 Django 4 + Django REST Framework，本地演示后端。默认使用 SQLite，也可通过环境变量切到 MySQL。
 

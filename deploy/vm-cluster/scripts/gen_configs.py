@@ -102,7 +102,7 @@ export HDFS_SECONDARYNAMENODE_OPTS="-Xmx256m"
 export YARN_RESOURCEMANAGER_OPTS="-Xmx384m"
 export YARN_NODEMANAGER_OPTS="-Xmx256m"
 '''
-profile = f'''# CS 赛事观赛系统 3 节点环境变量
+profile = f'''# CS：GO2玩家系统 3 节点环境变量
 export JAVA_HOME={JDK}
 export HADOOP_HOME={HADOOP_HOME}
 export HADOOP_CONF_DIR={HADOOP_HOME}/etc/hadoop

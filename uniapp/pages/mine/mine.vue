@@ -279,8 +279,8 @@ onMounted(() => {
     </view>
 
     <div class="mine-foot">
-      <div class="foot-brand"><span class="foot-logo">CS</span> CS 赛事观赛系统</div>
-      <div>v1.33.0 · Spark · Hive · Django · Vue · Uniapp H5</div>
+      <div class="foot-brand"><span class="foot-logo">GO2</span> CS：GO2玩家系统</div>
+      <div>v1.34.0 · Spark · Hive · Django · Vue · Uniapp H5</div>
     </div>
 
     <!-- 资料弹层 -->
@@ -376,7 +376,7 @@ onMounted(() => {
             <button class="icon-btn" type="button" aria-label="关闭" @click="closeSheet"><AppIcon name="close" :size="17" /></button>
           </div>
           <div class="about-block">
-            <div class="about-brand"><span class="foot-logo big">CS</span><div><b>CS 赛事观赛系统</b><small>v1.33.0 移动端 H5</small></div></div>
+            <div class="about-brand"><span class="foot-logo big">GO2</span><div><b>CS：GO2玩家系统</b><small>v1.34.0 移动端 H5</small></div></div>
             <p>基于 CS2 职业赛事单张地图明细数据，覆盖采集、HDFS 存储、Hive 数仓、Spark 离线与实时计算、Django 接口到 Vue / Uniapp 展示的完整链路。</p>
           </div>
           <label class="sheet-label">技术栈</label>

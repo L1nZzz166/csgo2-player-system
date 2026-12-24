@@ -74,7 +74,7 @@ function readHash() {
   path.value = views[pathname] ? pathname : '/pages/index/index'
   query.value = nextQuery
   const item = pages.pages.find((page) => `/${page.path}` === path.value)
-  document.title = item?.style?.navigationBarTitleText ? `${item.style.navigationBarTitleText} · CS 赛事` : 'CS 赛事观赛'
+  document.title = item?.style?.navigationBarTitleText ? `${item.style.navigationBarTitleText} · CS：GO2玩家系统` : 'CS：GO2玩家系统'
   nextTick(() => window.scrollTo(0, 0))
 }
 

@@ -68,7 +68,7 @@ onBeforeUnmount(() => {
   <header class="topbar">
     <router-link to="/" class="brand">
       <span class="mark" aria-hidden="true"></span>
-      <span>CS赛事数据中心</span>
+      <span>CS：GO2玩家系统</span>
     </router-link>
     <nav class="nav">
       <router-link
