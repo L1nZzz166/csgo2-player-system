@@ -10,11 +10,19 @@ from pathlib import Path
 
 import paramiko
 
-DEFAULT_USER = "csgo"
+DEFAULT_USER = os.environ.get("VM_USER", "csgo")
 DEFAULT_PASS = os.environ.get("VM_PASSWORD", "")
 
 
+def _password(password):
+    value = password or os.environ.get("VM_PASSWORD") or DEFAULT_PASS
+    if not value:
+        raise RuntimeError("请先设置环境变量 VM_PASSWORD（或传入 password）；仓库不保存 SSH 明文口令")
+    return value
+
+
 def connect(host, user=DEFAULT_USER, password=DEFAULT_PASS, timeout=15):
+    password = _password(password)
     cli = paramiko.SSHClient()
     cli.set_missing_host_key_policy(paramiko.AutoAddPolicy())
     cli.connect(host, 22, user, password, timeout=timeout, look_for_keys=False, allow_agent=False)
@@ -30,6 +38,7 @@ def run(cli, cmd, timeout=600, get_pty=False):
 
 
 def run_remote(host, cmd, sudo=False, timeout=600, user=DEFAULT_USER, password=DEFAULT_PASS):
+    password = _password(password)
     cli = connect(host, user, password)
     try:
         if sudo:

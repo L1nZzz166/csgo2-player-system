@@ -50,7 +50,7 @@
 | HTTP | `80/tcp`（安全组放行 80 与 22） |
 | gunicorn | `127.0.0.1:8001`（仅本机监听，外部不可直连） |
 | 应用数据库 | SQLite `/opt/csgo-arena/backend/db.sqlite3`（36 队 / 164 选手（143 现役 + 21 替补）/ 375 场 / 3460 条选手统计 / 25 赛事 / 32 转会；v1.23.0 核对后） |
-| MySQL | `127.0.0.1:3306`，库 `csgo_data`，账号 `csgo_arena@localhost`（演示口令，仅授权 `csgo_data.*`） |
+| MySQL | `127.0.0.1:3306`，库 `csgo_data`，账号 `csgo_arena@localhost`（口令部署时自行生成并只保存在服务器上，不写入仓库；仅授权 `csgo_data.*`） |
 
 ## 3. 部署步骤（复现用）
 
@@ -114,9 +114,12 @@ sudo nginx -t && sudo systemctl reload nginx
 （可选）导入 Spark 导出表到 MySQL：
 
 ```bash
-# master 上：mysqldump -uroot -p'CHANGE_ME_STRONG_PASSWORD' --single-transaction csgo_data > csgo_data_master.sql
+# 在集群 master 上导出（回车后交互输入 MySQL 口令，不把口令写进命令历史）：
+mysqldump -uroot -p --single-transaction csgo_data > csgo_data_master.sql
+
+# 在云主机上创建库与账号：把 <STRONG_DB_PASSWORD> 换成自行生成的强口令，不要写进仓库或文档
 sudo mysql -e "CREATE DATABASE IF NOT EXISTS csgo_data CHARACTER SET utf8mb4; \
-  CREATE USER IF NOT EXISTS 'csgo_arena'@'localhost' IDENTIFIED BY 'CHANGE_ME_STRONG_DB_PASSWORD'; \
+  CREATE USER IF NOT EXISTS 'csgo_arena'@'localhost' IDENTIFIED BY '<STRONG_DB_PASSWORD>'; \
   GRANT ALL PRIVILEGES ON csgo_data.* TO 'csgo_arena'@'localhost'; FLUSH PRIVILEGES;"
 sudo mysql csgo_data < csgo_data_master.sql
 ```

@@ -1,5 +1,10 @@
 # -*- coding: utf-8 -*-
+import os
 from pathlib import Path
+
+MYSQL_PWD = os.environ.get('MYSQL_PASSWORD')
+if not MYSQL_PWD:
+    raise SystemExit('请先设置环境变量 MYSQL_PASSWORD（写入 OEM/集群配置用，仓库不保存明文口令）')
 BASE = Path(r'E:\vmware-csgo\configs')
 for p in list(BASE.glob('*')):
     if p.is_dir():
@@ -21,7 +26,7 @@ HADOOP_HOME = '/opt/module/hadoop-3.3.6'
 HIVE_HOME = '/opt/module/hive-3.1.3'
 SPARK_HOME = '/opt/module/spark-3.5.3'
 DATA = '/opt/data'
-MYSQL_PWD = 'CHANGE_ME_STRONG_PASSWORD'
+# MYSQL_PWD 从环境变量 MYSQL_PASSWORD 读取（上面已校验非空）
 
 core_site = f'''<?xml version="1.0" encoding="UTF-8"?>
 <configuration>

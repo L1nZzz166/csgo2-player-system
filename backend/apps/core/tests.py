@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from django.conf import settings
 from django.core.management import call_command
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.utils import timezone
 
 from apps.core.exceptions import custom_exception_handler
@@ -128,6 +128,7 @@ class ApiContractTests(TestCase):
         self.assertEqual(len(transfers["list"]), 5)
         self.assertGreaterEqual(transfers["total"], 30)
 
+    @override_settings(REVIEW_ADMIN_TOKEN="test-review-token")
     def test_review_validation_permission_and_approve(self):
         match = Match.objects.filter(status="finished", format="bo3").order_by("id").first()
         self.assertIsNotNone(match)
@@ -184,7 +185,7 @@ class ApiContractTests(TestCase):
                 "action": "approve",
             },
             content_type="application/json",
-            HTTP_X_ADMIN_TOKEN="CHANGE_ME_LONG_RANDOM_ADMIN_TOKEN",
+            HTTP_X_ADMIN_TOKEN="test-review-token",
         )
         self.assertEqual(approved.json()["code"], 0)
         self.assertEqual(approved.json()["data"]["status"], "approved")

@@ -72,7 +72,7 @@
 | note | 选填，最多 500 字 |
 | action | `submit`（默认，待审核）、`approve`、`reject` |
 
-`submit` 只写入审核单，不改原比分。`approve` / `reject` 必须带请求头 `X-Admin-Token`（由环境变量 `REVIEW_ADMIN_TOKEN` 配置，演示默认 `CHANGE_ME_LONG_RANDOM_ADMIN_TOKEN`），否则 40301。通过后把比赛改为该比分并标记 `finished`。未开始的比赛不可提交。
+`submit` 只写入审核单，不改原比分。`approve` / `reject` 必须带请求头 `X-Admin-Token`（由环境变量 `REVIEW_ADMIN_TOKEN` 配置，占位符见 `deploy/env.example`；未配置时审核接口禁用并返回 40301）。通过后把比赛改为该比分并标记 `finished`。未开始的比赛不可提交。
 
 ```bash
 curl -X POST http://127.0.0.1:8000/api/matches/review/ \

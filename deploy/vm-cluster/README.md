@@ -11,7 +11,7 @@
 | csgo-slave2 | 192.168.29.12 | 4 vCPU / 3.5 GB / 50 GB | DataNode、NodeManager |
 
 - 虚拟机文件：`E:\vmware-csgo\csgo-{master,slave1,slave2}\*.vmx`，克隆自同一份已安装 Ubuntu 22.04 的磁盘，克隆后重新生成 machine-id 与 SSH host key，分别用 netplan 配置静态 IP。
-- 系统用户：`csgo / CHANGE_ME_VM_PASSWORD`（sudo 免密）；MySQL：`root / CHANGE_ME_STRONG_PASSWORD`（Hive 元数据库 `hive_meta`、业务库 `csgo_data`）；`csgo / CHANGE_ME_STRONG_PASSWORD`。
+- 系统用户：`csgo`（sudo 免密；SSH 口令与 MySQL `root` / `csgo` 口令均为搭建时通过环境变量 `VM_PASSWORD` / `MYSQL_PASSWORD` 注入，不写入仓库；配置模板中为占位符 `CHANGE_ME_MYSQL_PASSWORD`）。MySQL 承载 Hive 元数据库 `hive_meta` 与业务库 `csgo_data`。
 - 软件版本：OpenJDK 8、Hadoop 3.3.6、Hive 3.1.3、Spark 3.5.3、MySQL 8、Python 3.10、Nginx 1.18、Django 4.2.30 + DRF + gunicorn。
 - 主机侧工具：`D:\新建文件夹 (2)\vmrun.exe`（VMware Workstation）。启动三台虚拟机：
 
@@ -60,7 +60,7 @@
 | 离线指标 ADS | `spark-submit --master yarn --deploy-mode client ... spark-jobs/agg_ads.py --input hdfs:///user/csgo/warehouse/csgo_dw.db/dwd_match_detail --output hdfs:///user/csgo/warehouse/ads --format parquet --min-maps 10` | YARN 应用 `csgo_agg_ads` `FINISHED / SUCCEEDED`，日志 `[agg_ads] map_cnt=198013 team_cnt=36 stat_date=2026-12-16`；HDFS 产出 14 个目录：overview、structure_region、structure_map、month_trend、distribution、distribution_region、conversion_map、relation、retention、rematch_gap、topn、bottomn、team_ranking、dws_team_day |
 | ADS 注册到 Hive | `configs/register_ads.sql`：建 14 张 `EXTERNAL TABLE ... STORED AS PARQUET` 外表（`ads_overview`、`ads_topn`、`ads_team_ranking_src`、`ads_dws_team_day` 等） | `MSCK REPAIR TABLE ads_dws_team_day` 登记 716 行分区；`csgo_dw` 下共 20 张表/视图 |
 | DWS 与排行榜入内表 | Hive SQL：`INSERT OVERWRITE TABLE ads_team_ranking SELECT * FROM ads_team_ranking_src`；`INSERT OVERWRITE TABLE dws_team_day PARTITION (dt) SELECT ... FROM ads_dws_team_day`（`hive.exec.max.dynamic.partitions=3000`） | ORC 内表 `ads_team_ranking` 36 行、`dws_team_day` 25,700 行 / 715 天 |
-| 导出 HDFS CSV 与 MySQL | `spark-submit --master yarn ... --jars mysql-connector-j-8.0.33.jar spark-jobs/export_mysql.py --input hdfs:///user/csgo/warehouse/ads --output hdfs:///user/csgo/export --dataset team_ranking --jdbc-url "jdbc:mysql://192.168.29.10:3306/csgo_data?..." --jdbc-table ads_team_ranking --jdbc-user root --jdbc-password CHANGE_ME_STRONG_PASSWORD` | `[export] csv -> hdfs:///user/csgo/export/team_ranking`、`[export] jdbc -> ads_team_ranking`；MySQL `csgo_data.ads_team_ranking` 36 行 |
+| 导出 HDFS CSV 与 MySQL | `spark-submit --master yarn ... --jars mysql-connector-j-8.0.33.jar spark-jobs/export_mysql.py --input hdfs:///user/csgo/warehouse/ads --output hdfs:///user/csgo/export --dataset team_ranking --jdbc-url "jdbc:mysql://192.168.29.10:3306/csgo_data?..." --jdbc-table ads_team_ranking --jdbc-user root --jdbc-password "$MYSQL_PASSWORD"` | `[export] csv -> hdfs:///user/csgo/export/team_ranking`、`[export] jdbc -> ads_team_ranking`；MySQL `csgo_data.ads_team_ranking` 36 行 |
 | 实时 Structured Streaming | 生产者 `python3 streaming/producer.py --source socket --port 9999 --rate 6 --seconds 700 --clients 2`；作业 `spark-submit --master yarn --deploy-mode client --num-executors 2 --executor-cores 1 --executor-memory 768m --driver-memory 512m streaming/stream_socket.py --source socket --host 127.0.0.1 --port 9999 --checkpoint hdfs://csgo-master:9000/user/csgo/ck/match_stream --output console --timeout 640` | 见第 5 节；checkpoint 落在 HDFS `/user/csgo/ck/match_stream/{region_1m,map_5m}` |
 
 排行榜前 5（Hive `ads_team_ranking` / MySQL 一致）：

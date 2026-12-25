@@ -20,14 +20,15 @@ if out.strip() != "active":
     print(cluster_ops.sudo(host, "journalctl -u mysql -n 30 --no-pager")[1])
     raise SystemExit(1)
 
-sql = """ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'CHANGE_ME_STRONG_PASSWORD';
-CREATE USER IF NOT EXISTS 'root'@'%' IDENTIFIED WITH mysql_native_password BY 'CHANGE_ME_STRONG_PASSWORD';
-ALTER USER 'root'@'%' IDENTIFIED WITH mysql_native_password BY 'CHANGE_ME_STRONG_PASSWORD';
+_pwd = MYSQL_PASSWORD.replace("'", "''")
+sql = f"""ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '{_pwd}';
+CREATE USER IF NOT EXISTS 'root'@'%' IDENTIFIED WITH mysql_native_password BY '{_pwd}';
+ALTER USER 'root'@'%' IDENTIFIED WITH mysql_native_password BY '{_pwd}';
 GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' WITH GRANT OPTION;
 CREATE DATABASE IF NOT EXISTS hive_meta CHARACTER SET latin1 COLLATE latin1_bin;
 CREATE DATABASE IF NOT EXISTS csgo_dw CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-CREATE USER IF NOT EXISTS 'csgo'@'%' IDENTIFIED WITH mysql_native_password BY 'CHANGE_ME_STRONG_PASSWORD';
-CREATE USER IF NOT EXISTS 'csgo'@'localhost' IDENTIFIED WITH mysql_native_password BY 'CHANGE_ME_STRONG_PASSWORD';
+CREATE USER IF NOT EXISTS 'csgo'@'%' IDENTIFIED WITH mysql_native_password BY '{_pwd}';
+CREATE USER IF NOT EXISTS 'csgo'@'localhost' IDENTIFIED WITH mysql_native_password BY '{_pwd}';
 GRANT ALL PRIVILEGES ON *.* TO 'csgo'@'%' WITH GRANT OPTION;
 GRANT ALL PRIVILEGES ON *.* TO 'csgo'@'localhost' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
@@ -37,5 +38,5 @@ code, out, err = cluster_ops.sudo(host, "mysql -uroot < /tmp/init_mysql.sql")
 print("init sql rc", code, out, err)
 if code != 0:
     raise SystemExit(1)
-code, out, err = cluster_ops.sudo(host, "mysql -uroot -pCHANGE_ME_STRONG_PASSWORD -e 'SHOW DATABASES;'")
+code, out, err = cluster_ops.sudo(host, "mysql -uroot -p%s -e 'SHOW DATABASES;'" % shlex.quote(MYSQL_PASSWORD))
 print(out, err)

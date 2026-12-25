@@ -47,7 +47,7 @@ curl -X POST http://127.0.0.1:8000/api/search/recommend/ -H "Content-Type: appli
 | --- | --- | --- |
 | `DB_ENGINE` | `sqlite` | 设为 `mysql` 时改用 MySQL |
 | `DB_NAME` / `DB_USER` / `DB_PASSWORD` / `DB_HOST` / `DB_PORT` | `csgo_data` / `root` / 空 / `127.0.0.1` / `3306` | MySQL 连接 |
-| `REVIEW_ADMIN_TOKEN` | `CHANGE_ME_LONG_RANDOM_ADMIN_TOKEN` | 赛果审核“通过 / 驳回”所需请求头 `X-Admin-Token`，线上请改掉默认值 |
+| `REVIEW_ADMIN_TOKEN` | 空 | 赛果审核“通过 / 驳回”所需请求头 `X-Admin-Token`；留空则审核接口禁用，部署时设置长随机串 |
 | `DJANGO_DEBUG` | `1` | 设为 `0` 关闭调试 |
 | `LLM_API_BASE` | 空 | 大模型 OpenAI 兼容接口地址，如 `https://dashscope.aliyuncs.com/compatible-mode/v1` |
 | `LLM_API_KEY` | 空 | 大模型密钥，只从环境变量读，不入库 |

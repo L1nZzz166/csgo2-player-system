@@ -1,12 +1,15 @@
 import os
+import secrets
 from pathlib import Path
 
 from corsheaders.defaults import default_headers
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "dev-only-change-me-secret-key")
 DEBUG = os.environ.get("DJANGO_DEBUG", "1") == "1"
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY") or ("dev-insecure-" + secrets.token_hex(24) if DEBUG else "")
+if not SECRET_KEY:
+    raise RuntimeError("DJANGO_SECRET_KEY 未设置：生产环境（DJANGO_DEBUG=0）必须通过环境变量提供随机密钥")
 
 _hosts = os.environ.get("ALLOWED_HOSTS", "*")
 ALLOWED_HOSTS = [item.strip() for item in _hosts.split(",") if item.strip()]
@@ -126,7 +129,7 @@ REST_FRAMEWORK = {
 }
 
 # 审核通过/驳回需要请求头 X-Admin-Token
-REVIEW_ADMIN_TOKEN = os.environ.get("REVIEW_ADMIN_TOKEN", "CHANGE_ME_LONG_RANDOM_ADMIN_TOKEN")
+REVIEW_ADMIN_TOKEN = os.environ.get("REVIEW_ADMIN_TOKEN", "")
 
 # 移动端 AI 推荐：兼容 OpenAI Chat Completions 的大模型服务。
 # 三个变量留空时不发外部请求，自动退回本地规则推荐；密钥只从环境变量读取，不写进仓库。

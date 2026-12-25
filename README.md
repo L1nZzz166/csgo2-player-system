@@ -76,14 +76,7 @@
 
 ## 演示账号
 
-后端初始化时使用下面这组课程账号，也写在 `deploy/env.example`。业务代码里不要再写死另一套口令。
-
-| 角色 | 用户名 | 密码 |
-| --- | --- | --- |
-| 管理员 | admin | CHANGE_ME_STRONG_PASSWORD |
-| 访客 | guest | CHANGE_ME_STRONG_GUEST_PASSWORD |
-
-MySQL 用户 `csgo`，演示口令同样是 `CHANGE_ME_STRONG_PASSWORD`，只监听本机 3306。
+账号与数据库口令不再写入仓库：部署时复制 `deploy/env.example` 为 `.env`（或写入服务器环境变量文件），把其中占位符替换为自行生成的强随机口令后再启动。管理员 / 访客用户名见 `DJANGO_SUPERUSER` / `DJANGO_GUEST_USER`，口令分别由 `DJANGO_SUPERUSER_PASSWORD` / `DJANGO_GUEST_PASSWORD` 注入；MySQL 仅监听本机 3306，口令由 `MYSQL_PASSWORD` 注入。
 
 ## 端口
 
@@ -138,7 +131,7 @@ Windows 主机 VMware Workstation 里已搭好一主二从：`csgo-master 192.16
 | REST API | http://192.168.29.10/api/ |
 | HDFS UI / YARN UI | http://192.168.29.10:9870 / http://192.168.29.10:8088 |
 
-- 登录：`ssh csgo@192.168.29.10`（登录凭据见私有配置），MySQL `root / CHANGE_ME_STRONG_PASSWORD`。
+- 登录：`ssh csgo@192.168.29.10`，系统账号、SSH 与 MySQL 口令均为搭建时自行设置，不写入仓库（见 `deploy/vm-cluster/README.md`）。
 - 虚拟机重启后在 master 执行 `/home/csgo/start-cluster.sh` 拉起全部服务，`/home/csgo/stop-cluster.sh` 停止。
 - 完整部署记录、实测命令/输出与踩坑说明见 [`deploy/vm-cluster/README.md`](deploy/vm-cluster/README.md)；页面截图见 `docs/screenshots/`（含地图图池 `vm_maps.png`、选手照片 `vm_players.png`、详情 `vm_player_zywoo.png`、H5 旧版 `vm_h5_home.png`、`vm_h5_detail.png`）。
 - 新版移动端应用截图在 `docs/screenshots/app/`：底部导航与发现页 `discover_top.png`、赛事 `matches_top.png`、赛事-战队 `matches_teams.png`、赛事-选手榜与数据图 `matches_players_top.png`、武器库 `weapons_top.png`（排序下拉 `weapons_sort.png`）、武器详情 `weapon_ak_top.png`（完整长图 `weapon_ak_tall.png`、数值区 `weapon_ak_mid.png`）、AK-47 皮肤网格 `weapon_ak_skins.png` 与皮肤弹层 `weapon_ak_sheet.png`、探员列表 `weapons_agents_all.png`（T 阵营 `weapons_agents_t.png`、CT 阵营 `weapons_agents_ct.png`、长图 `weapons_agents_tall.png`）、探员详情 `agent_t.png` / `agent_ct.png`（长图 `agent_t_tall.png`）、社区 `community_top.png`、数据总览 `data_top.png`、我的 `mine_top.png`，以及详情 `detail.png`、地图 `maps.png`、选手详情（七维雷达 + Rating 趋势）`player.png`、战队 `team.png`、战队排行 `teams.png`、推荐 `recommend.png`、搜索 `search.png`、发帖弹层 `community_composer.png`、个人资料弹层 `mine_profile.png`。
