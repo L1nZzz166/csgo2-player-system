@@ -42,3 +42,6 @@ local_app/backend.log
 backend/db.sqlite3
 deploy/.env
 .env.local
+
+# 本地生成的作业打包产物
+submit/

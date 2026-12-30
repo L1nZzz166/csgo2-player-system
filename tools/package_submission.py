@@ -3,6 +3,7 @@
 
 用法（在项目根目录）：
   python tools/package_submission.py --student-id 20260001 --name 张三
+  python tools/package_submission.py            # 可省略学号姓名，用默认前缀「CS-GO2玩家系统」
 
 产物位于 submit/：
   {学号}-{姓名}-source.zip      源码 + 数据 + 文档（已排除 node_modules / .venv / 重建产物）
@@ -34,6 +35,8 @@ INCLUDE = [
     "docs",
     "slides",
     "tools",
+    "local_app",
+    "submission_upload",
 ]
 
 EXCLUDE_DIRS = {
@@ -50,6 +53,9 @@ EXCLUDE_DIRS = {
     ".pytest_cache",
     ".idea",
     ".vscode",
+    ".probe",
+    ".probe_tour",
+    ".workbuddy",
 }
 
 # 本地验证产生的大体积中间产物，可用脚本/命令重建，不打进压缩包
@@ -63,9 +69,10 @@ EXCLUDE_PATHS = {
     "deploy/logs",
     "backend/db.sqlite3",
     "docs/_build_tech_doc.py",
+    "local_app/backend.log",
 }
 
-EXCLUDE_SUFFIX = {".pyc", ".pyo"}
+EXCLUDE_SUFFIX = {".pyc", ".pyo", ".miora"}
 
 
 def should_skip(rel: Path) -> bool:
@@ -106,7 +113,7 @@ def build_zip(target: Path) -> tuple[int, int]:
             rel = file.relative_to(ROOT)
             if should_skip(rel):
                 continue
-            arcname = Path("csgo-viewing-system") / rel
+            arcname = Path("csgo2-player-system") / rel
             zf.write(file, arcname.as_posix())
             count += 1
             total += file.stat().st_size
@@ -115,14 +122,14 @@ def build_zip(target: Path) -> tuple[int, int]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="打包期末考核提交材料")
-    parser.add_argument("--student-id", required=True, help="学号")
-    parser.add_argument("--name", required=True, help="姓名")
+    parser.add_argument("--student-id", default="CS-GO2玩家系统", help="学号（默认 CS-GO2玩家系统）")
+    parser.add_argument("--name", default="", help="姓名（可省略）")
     parser.add_argument("--output-dir", default=str(ROOT / "submit"), help="输出目录")
     args = parser.parse_args()
 
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    prefix = f"{args.student_id}-{args.name}"
+    prefix = f"{args.student_id}-{args.name}" if args.name else args.student_id
 
     zip_path = out_dir / f"{prefix}-source.zip"
     count, total = build_zip(zip_path)
