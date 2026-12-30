@@ -9,7 +9,7 @@
 | 1 | 项目源码包（zip） | 根目录各层；`python tools/package_submission.py --student-id 24510206030229 --name 林志杰` 生成 | [x] 已生成 `submit/24510206030229-林志杰-source.zip` |
 | 2 | 数据集与建库脚本 | `data/raw`（36MB）、`data/sample`、`warehouse/hive_ddl.sql`、`warehouse/clean_rules.md`、`data/qc_report.md` | [x] 已有；[ ] 集群重跑后补 `count(*)` 截图 |
 | 3 | 技术文档 | `docs/技术文档-CS：GO2玩家系统.docx` | [x] 成稿，六部分约 8000 汉字；[x] 封面已填 2024级云计算应用02班 / 林志杰 / 24510206030229；[ ] 6.4 节本人总结与 AI 心得（待本人填写） |
-| 4 | 汇报文件 | `slides/slides.html`（单文件 7 页 HTML，方向键/按钮翻页，可打印） | [x] 成稿；二维码已更新为公网地址 `http://62.234.141.102/`；[ ] 填封面信息、替换截图占位 |
+| 4 | 汇报文件 | `submit/24510206030229-林志杰-汇报.pptx`（13 页学术风 PPT，封面含班级 / 姓名 / 学号 / 日期与公网二维码；源文件与 DESIGN 在 `ppt/csgo2-player-deck/`；旧 `slides/slides.html` 仅存档） | [x] 成稿（2026-12-31）：按表 5 顺序 7 个章节，含三张 H5 实拍、优化前后对比与 explain 摘录 |
 | 5 | 演示视频 | `docs/demo_video_script.md` 提供 3–5 分钟分镜与讲解词 | [ ] 本人录制 mp4（≤200MB），命名 `学号-姓名` |
 
 统一命名规则：学号-姓名。压缩包超过 200MB 时，把数据集或视频上传网盘，将链接与提取码写入 README 说明文件，压缩包内保留说明文件。

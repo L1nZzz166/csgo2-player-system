@@ -1,0 +1,52 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 15, color: '#1E4FA8', letterSpacing: 3, fontWeight: 700 }}>CONTENTS</Text>
+    <Text style={{ fontSize: 46, color: '#0E3F8C', fontWeight: 700, marginTop: 6, lineHeight: 1.2 }}>汇报路线</Text>
+    <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>七个问题、十三页，按考核要求的顺序展开：每页回答一个问题，能用数据说明的不用形容词。</Text>
+
+    <Box style={{ flexDirection: 'column', marginTop: 26 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', height: 62, gap: 18, borderBottom: '1px solid #E5E7EB' }}>
+        <Text style={{ width: 46, fontSize: 24, fontWeight: 700, color: '#1E4FA8' }}>01</Text>
+        <Text style={{ width: 320, fontSize: 24, fontWeight: 700, color: '#1A2230' }}>数据来源与数据规模</Text>
+        <Text style={{ flex: 1, fontSize: 17, color: '#4A5568' }}>3 个来源、20 个字段、200,000 行原始明细与清洗后 198,013 行</Text>
+        <Text style={{ width: 70, fontSize: 14, color: '#5F6B7D', textAlign: 'right' }}>P03</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', height: 62, gap: 18, borderBottom: '1px solid #E5E7EB' }}>
+        <Text style={{ width: 46, fontSize: 24, fontWeight: 700, color: '#1E4FA8' }}>02</Text>
+        <Text style={{ width: 320, fontSize: 24, fontWeight: 700, color: '#1A2230' }}>总体架构与数仓血缘</Text>
+        <Text style={{ flex: 1, fontSize: 17, color: '#4A5568' }}>七层技术栈、组件部署位置，ODS → DWD → DWS → ADS 表与行数</Text>
+        <Text style={{ width: 70, fontSize: 14, color: '#5F6B7D', textAlign: 'right' }}>P04–05</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', height: 62, gap: 18, borderBottom: '1px solid #E5E7EB' }}>
+        <Text style={{ width: 46, fontSize: 24, fontWeight: 700, color: '#1E4FA8' }}>03</Text>
+        <Text style={{ width: 320, fontSize: 24, fontWeight: 700, color: '#1A2230' }}>Spark 作业与性能优化</Text>
+        <Text style={{ flex: 1, fontSize: 17, color: '#4A5568' }}>3 个作业、13 类指标、1.437 s → 0.320 s 的前后耗时对比</Text>
+        <Text style={{ width: 70, fontSize: 14, color: '#5F6B7D', textAlign: 'right' }}>P06</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', height: 62, gap: 18, borderBottom: '1px solid #E5E7EB' }}>
+        <Text style={{ width: 46, fontSize: 24, fontWeight: 700, color: '#1E4FA8' }}>04</Text>
+        <Text style={{ width: 320, fontSize: 24, fontWeight: 700, color: '#1A2230' }}>实时流计算双窗口</Text>
+        <Text style={{ flex: 1, fontSize: 17, color: '#4A5568' }}>Structured Streaming 双查询、水位线、checkpoint 断点恢复</Text>
+        <Text style={{ width: 70, fontSize: 14, color: '#5F6B7D', textAlign: 'right' }}>P07</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', height: 62, gap: 18, borderBottom: '1px solid #E5E7EB' }}>
+        <Text style={{ width: 46, fontSize: 24, fontWeight: 700, color: '#1E4FA8' }}>05</Text>
+        <Text style={{ width: 320, fontSize: 24, fontWeight: 700, color: '#1A2230' }}>项目特色与功能演示</Text>
+        <Text style={{ flex: 1, fontSize: 17, color: '#4A5568' }}>39 个接口、22 个页面、127 条点位视频与三台手机实拍</Text>
+        <Text style={{ width: 70, fontSize: 14, color: '#5F6B7D', textAlign: 'right' }}>P08–10</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', height: 62, gap: 18, borderBottom: '1px solid #E5E7EB' }}>
+        <Text style={{ width: 46, fontSize: 24, fontWeight: 700, color: '#1E4FA8' }}>06</Text>
+        <Text style={{ width: 320, fontSize: 24, fontWeight: 700, color: '#1A2230' }}>最大问题及解决</Text>
+        <Text style={{ flex: 1, fontSize: 17, color: '#4A5568' }}>Windows 缺 winutils 导致读写失败的现象、定位、方案对比与结果</Text>
+        <Text style={{ width: 70, fontSize: 14, color: '#5F6B7D', textAlign: 'right' }}>P11</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', height: 62, gap: 18 }}>
+        <Text style={{ width: 46, fontSize: 24, fontWeight: 700, color: '#1E4FA8' }}>07</Text>
+        <Text style={{ width: 320, fontSize: 24, fontWeight: 700, color: '#1A2230' }}>总结展望与 AI 心得</Text>
+        <Text style={{ flex: 1, fontSize: 17, color: '#4A5568' }}>项目待改进之处、AI 使用的采纳与否决、对课程的建议</Text>
+        <Text style={{ width: 70, fontSize: 14, color: '#5F6B7D', textAlign: 'right' }}>P12</Text>
+      </Box>
+    </Box>
+  </Box>
+</Slide>

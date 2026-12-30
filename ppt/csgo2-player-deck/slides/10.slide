@@ -1,0 +1,79 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>05</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>功能演示 · 二</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>功能演示 II：地图点位视频、道具教学与自走棋</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 24, marginTop: 14, minHeight: 0 }}>
+      {/* 三台手机实拍 */}
+      <Box style={{ flexDirection: 'row', gap: 16 }}>
+        <Box style={{ width: 202, flexDirection: 'column' }}>
+          <Box style={{ width: 202, height: 431, border: '1px solid #D6DCE5', borderRadius: 18, padding: 5, background: '#F0F5FC' }}>
+            <Image src='assets/maps.png' style={{ width: 190, height: 409, borderRadius: 13, objectFit: 'cover' }} />
+          </Box>
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>地图图池：8 图 × 5 点位，雷达标注</Text>
+        </Box>
+        <Box style={{ width: 202, flexDirection: 'column' }}>
+          <Box style={{ width: 202, height: 431, border: '1px solid #D6DCE5', borderRadius: 18, padding: 5, background: '#F0F5FC' }}>
+            <Image src='assets/map_video.png' style={{ width: 190, height: 409, borderRadius: 13, objectFit: 'cover' }} />
+          </Box>
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>点位锦集：B 站实战高光页内播放</Text>
+        </Box>
+        <Box style={{ width: 202, flexDirection: 'column' }}>
+          <Box style={{ width: 202, height: 431, border: '1px solid #D6DCE5', borderRadius: 18, padding: 5, background: '#F0F5FC' }}>
+            <Image src='assets/autochess.png' style={{ width: 190, height: 409, borderRadius: 13, objectFit: 'cover' }} />
+          </Box>
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>炙热沙城自走棋：15 关、20 探员</Text>
+        </Box>
+      </Box>
+
+      {/* 右侧说明 */}
+      <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between', minWidth: 0 }}>
+        <Box style={{ flexDirection: 'column' }}>
+          <Text style={{ fontSize: 13, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>功能演示 · 内容与玩法</Text>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.35, marginTop: 6 }}>把点位、教学与玩法装进同一个 App</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6, marginTop: 8 }}>地图页点击标注即可看锦集；每个点位都配了道具教学；自走棋是完整可玩的小游戏。</Text>
+
+          <Box style={{ flexDirection: 'column', gap: 10, marginTop: 14 }}>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+              <Box style={{ width: 26, height: 26, borderRadius: 6, background: '#E8EFF8', alignItems: 'center', justifyContent: 'center', marginTop: 2 }}>
+                <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>1</Text>
+              </Box>
+              <Text style={{ flex: 1, fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700 }}>地图点位锦集</span>：点雷达编号即出该处选手操作锦集，40 条 B 站高光视频逐条校验在线。</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+              <Box style={{ width: 26, height: 26, borderRadius: 6, background: '#E8EFF8', alignItems: 'center', justifyContent: 'center', marginTop: 2 }}>
+                <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>2</Text>
+              </Box>
+              <Text style={{ flex: 1, fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700 }}>道具教学</span>：40 个点位全覆盖 87 条教学，烟 / 闪 / 火 / 雷按类型精确匹配。</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+              <Box style={{ width: 26, height: 26, borderRadius: 6, background: '#E8EFF8', alignItems: 'center', justifyContent: 'center', marginTop: 2 }}>
+                <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>3</Text>
+              </Box>
+              <Text style={{ flex: 1, fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700 }}>自走棋</span>：20 探员、6 职业、8 羁绊、3 合 1 升星，15 关固定对手，最高纪录存本地。</Text>
+            </Box>
+          </Box>
+        </Box>
+
+        <Box style={{ background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '10px 12px' }}>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 700, color: '#0E3F8C' }}>判定：</span>40 条高光 + 87 条教学全部逐条校验在线；自走棋引擎纯前端实现，断网也能玩。</Text>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>10</span> / 13</Text>
+  </Box>
+</Slide>

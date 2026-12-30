@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#0E3F8C', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#FFFFFF', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 60, top: 60, width: 1160, height: 600, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Box style={{ width: 700, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: 'rgba(255,255,255,0.72)', letterSpacing: 3 }}>THANK YOU FOR LISTENING</Text>
+      <Text style={{ fontSize: 68, fontWeight: 700, color: '#FFFFFF', marginTop: 14, lineHeight: 1.15 }}>谢谢聆听</Text>
+      <Text style={{ fontSize: 30, fontWeight: 700, color: '#FFFFFF', marginTop: 10 }}>请老师和同学批评指正</Text>
+      <Text style={{ fontSize: 19, color: 'rgba(255,255,255,0.88)', marginTop: 34, lineHeight: 1.6 }}>CS：GO2玩家系统 · 《Spark 大数据开发》期末考核汇报</Text>
+      <Text style={{ fontSize: 17, color: 'rgba(255,255,255,0.82)', marginTop: 6 }}>2024级云计算应用02班 · 林志杰 · 24510206030229</Text>
+      <Text style={{ fontSize: 15, color: 'rgba(255,255,255,0.62)', marginTop: 22 }}>2026 年 12 月 · 现场演示地址 http://62.234.141.102/</Text>
+    </Box>
+
+    <Box style={{ width: 320, flexDirection: 'column', alignItems: 'center' }}>
+      <Box style={{ width: 232, height: 232, background: '#FFFFFF', borderRadius: 14, padding: 18, alignItems: 'center', justifyContent: 'center' }}>
+        <QRCode text='http://62.234.141.102/' width={196} darkColor='#0E3F8C' lightColor='#FFFFFF' errorCorrectionLevel='M' />
+      </Box>
+      <Text style={{ fontSize: 18, fontWeight: 700, color: '#FFFFFF', marginTop: 16, letterSpacing: 0.5 }}>http://62.234.141.102/</Text>
+      <Text style={{ fontSize: 14, color: 'rgba(255,255,255,0.72)', marginTop: 4 }}>扫码即可打开在线系统</Text>
+      <Text style={{ fontSize: 13, color: 'rgba(255,255,255,0.62)', marginTop: 14 }}>github.com/L1nZzz166/csgo2-player-system</Text>
+    </Box>
+  </Box>
+</Slide>

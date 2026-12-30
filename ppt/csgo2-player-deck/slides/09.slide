@@ -1,0 +1,79 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>05</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>功能演示 · 一</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>功能演示 I：H5 六 Tab、近半年赛程与战队比赛</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 24, marginTop: 14, minHeight: 0 }}>
+      {/* 三台手机实拍 */}
+      <Box style={{ flexDirection: 'row', gap: 16 }}>
+        <Box style={{ width: 202, flexDirection: 'column' }}>
+          <Box style={{ width: 202, height: 431, border: '1px solid #D6DCE5', borderRadius: 18, padding: 5, background: '#F0F5FC' }}>
+            <Image src='assets/home.png' style={{ width: 190, height: 409, borderRadius: 13, objectFit: 'cover' }} />
+          </Box>
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>发现首页：GO2 品牌 + 10 个快捷入口</Text>
+        </Box>
+        <Box style={{ width: 202, flexDirection: 'column' }}>
+          <Box style={{ width: 202, height: 431, border: '1px solid #D6DCE5', borderRadius: 18, padding: 5, background: '#F0F5FC' }}>
+            <Image src='assets/matches.png' style={{ width: 190, height: 409, borderRadius: 13, objectFit: 'cover' }} />
+          </Box>
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>赛事中心：近半年 106 场，月份 + 日期两级筛选</Text>
+        </Box>
+        <Box style={{ width: 202, flexDirection: 'column' }}>
+          <Box style={{ width: 202, height: 431, border: '1px solid #D6DCE5', borderRadius: 18, padding: 5, background: '#F0F5FC' }}>
+            <Image src='assets/team_matches.png' style={{ width: 190, height: 409, borderRadius: 13, objectFit: 'cover' }} />
+          </Box>
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>战队详情：近期比赛 15 场，点击行进入观看</Text>
+        </Box>
+      </Box>
+
+      {/* 右侧说明 */}
+      <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between', minWidth: 0 }}>
+        <Box style={{ flexDirection: 'column' }}>
+          <Text style={{ fontSize: 13, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>功能演示 · 移动端 H5</Text>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.35, marginTop: 6 }}>六个 Tab、22 个页面，按观赛路径组织</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6, marginTop: 8 }}>截图均为公网 v1.34.0 手机实拍，下方对应三个连续动作。</Text>
+
+          <Box style={{ flexDirection: 'column', gap: 10, marginTop: 14 }}>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+              <Box style={{ width: 26, height: 26, borderRadius: 6, background: '#E8EFF8', alignItems: 'center', justifyContent: 'center', marginTop: 2 }}>
+                <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>1</Text>
+              </Box>
+              <Text style={{ flex: 1, fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700 }}>首页</span>聚合焦点对阵与 10 个快捷入口，自走棋横幅一键开一局。</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+              <Box style={{ width: 26, height: 26, borderRadius: 6, background: '#E8EFF8', alignItems: 'center', justifyContent: 'center', marginTop: 2 }}>
+                <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>2</Text>
+              </Box>
+              <Text style={{ flex: 1, fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700 }}>赛事中心</span>按月份与比赛日筛选，覆盖近半年 106 场、9 项赛事。</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+              <Box style={{ width: 26, height: 26, borderRadius: 6, background: '#E8EFF8', alignItems: 'center', justifyContent: 'center', marginTop: 2 }}>
+                <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>3</Text>
+              </Box>
+              <Text style={{ flex: 1, fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700 }}>战队页</span>近半年 15 场胜率 81.8%，点任意一场进详情跳转 B 站观看。</Text>
+            </Box>
+          </Box>
+        </Box>
+
+        <Box style={{ background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '10px 12px' }}>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 700, color: '#0E3F8C' }}>判定：</span>日期条 → 战队近期比赛 → 比赛详情观看，一条路径三次点击完成；筛选与日期写入地址栏，返回后保持原状态。</Text>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>09</span> / 13</Text>
+  </Box>
+</Slide>

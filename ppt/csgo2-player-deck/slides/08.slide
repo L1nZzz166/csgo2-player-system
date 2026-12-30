@@ -1,0 +1,61 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>05</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>项目特色</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>项目特色：22 个页面、39 个接口、127 条点位视频</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 14, marginTop: 14 }}>
+      <Box style={{ flexDirection: 'row', gap: 16, height: 240 }}>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>数据可复核</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>原始 200,000 行 → 清洗 198,013 行 → 14 个 ADS 结果集；R1–R8 规则、抽样核对与口径全部留痕，可一键复跑。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>198,013</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 5 }}>DWD 明细 · 715 个分区</Text>
+          </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>内容资产</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>55 把武器、2,152 款皮肤、63 位探员、36 支战队 164 名选手；点位挂 40 条高光视频与 87 条道具教学。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>127 条</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 5 }}>40 高光 + 87 教学（84 个独立 bvid）</Text>
+          </Box>
+        </Box>
+      </Box>
+
+      <Box style={{ flexDirection: 'row', gap: 16, height: 240 }}>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>工程与接口</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>39 个 REST 接口统一 code / message / data 与分页；48 项自动化测试通过；README 三条命令启动本机版。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>39 · 48</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 5 }}>REST 接口 · 项自动化测试</Text>
+          </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>交互与玩法</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>6 个底部 Tab、22 个页面、首页 10 个快捷入口；近半年 106 场赛程两级筛选；自走棋 20 探员、15 关。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>22 页</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 5 }}>6 个 Tab · 内置 15 关自走棋</Text>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>08</span> / 13</Text>
+  </Box>
+</Slide>

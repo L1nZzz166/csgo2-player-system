@@ -1,0 +1,60 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#F7F9FC', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  {/* 左侧主色竖条 */}
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 14, height: 720, background: '#1E4FA8' }} />
+
+  {/* 右侧深蓝面板：扫码区 */}
+  <Box style={{ position: 'absolute', right: 0, top: 0, width: 430, height: 720, background: '#0E3F8C', padding: '64px 48px', flexDirection: 'column', alignItems: 'center' }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 20, color: '#FFFFFF', letterSpacing: 1 }}>扫码打开在线系统</Text>
+    <Text style={{ fontSize: 14, color: 'rgba(255,255,255,0.72)', marginTop: 6 }}>手机或电脑浏览器均可访问</Text>
+    <Box style={{ marginTop: 22, width: 224, height: 224, background: '#FFFFFF', borderRadius: 14, padding: 16, alignItems: 'center', justifyContent: 'center' }}>
+      <QRCode text='http://62.234.141.102/' width={192} darkColor='#0E3F8C' lightColor='#FFFFFF' errorCorrectionLevel='M' />
+    </Box>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 22, color: '#FFFFFF', marginTop: 18, letterSpacing: 0.5 }}>http://62.234.141.102/</Text>
+    <Text style={{ fontSize: 14, color: 'rgba(255,255,255,0.72)', marginTop: 6 }}>腾讯云 2C2G · 根路径直达 H5 · 39 个 REST 接口</Text>
+
+    <Box style={{ width: 300, height: 1, background: 'rgba(255,255,255,0.22)', marginTop: 26, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', flexDirection: 'column', gap: 4 }}>
+      <Text style={{ fontSize: 13, color: 'rgba(255,255,255,0.62)', letterSpacing: 1 }}>源码仓库 · GITHUB</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 15, color: '#FFFFFF' }}>github.com/L1nZzz166/csgo2-player-system</Text>
+    </Box>
+
+    <Box style={{ width: '100%', marginTop: 26, flexDirection: 'column', gap: 5 }}>
+      <Text style={{ fontSize: 13, color: 'rgba(255,255,255,0.62)', letterSpacing: 1 }}>技术栈</Text>
+      <Text style={{ fontSize: 14, color: 'rgba(255,255,255,0.88)', lineHeight: 1.6 }}>Python · Hadoop 3.3 · Hive 3.1 · Spark 3.5</Text>
+      <Text style={{ fontSize: 14, color: 'rgba(255,255,255,0.88)', lineHeight: 1.6 }}>Structured Streaming · Django 4.2 · Vue 3 · Uniapp H5</Text>
+    </Box>
+  </Box>
+
+  {/* 左侧主内容 */}
+  <Box style={{ width: 730, height: 600, position: 'relative', zIndex: 1, flexDirection: 'column', justifyContent: 'space-between' }}>
+    <Box style={{ flexDirection: 'column' }}>
+      <Text style={{ fontSize: 16, color: '#4A5568', letterSpacing: 1 }}>清远职业技术学院 · 2024级云计算应用02班</Text>
+      <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1, marginTop: 6, fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700 }}>《Spark 大数据开发》期末考核汇报</Text>
+
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 80, color: '#0E3F8C', lineHeight: 1.12, marginTop: 40 }}>CS：GO2玩家系统</Text>
+      <Text style={{ fontFamily: 'Times New Roman', fontWeight: 700, fontSize: 21, color: '#4A5568', lineHeight: 1.4, marginTop: 14, width: 720 }}>CS:GO2 PLAYER SYSTEM — A SEVEN-LAYER DATA PIPELINE FROM 200,000 MATCH ROWS TO A PLAYABLE H5 ARENA</Text>
+
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 25, color: '#1A2230', marginTop: 26 }}>七层数据链路 × 39 个 REST 接口 × 22 个 H5 页面</Text>
+      <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65, marginTop: 10, width: 700 }}>从 20 万行地图级明细出发，打通采集、Hive 数仓、Spark 离线与实时、Django 接口、可视化与云端部署，做成公网可扫码体验的 CS2 观赛与玩家数据平台。</Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'column' }}>
+      <Box style={{ flexDirection: 'row', gap: 44, alignItems: 'flex-end' }}>
+        <Box style={{ flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 13, color: '#5F6B7D', letterSpacing: 1 }}>班 级</Text>
+          <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 19, color: '#1A2230' }}>2024级云计算应用02班</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 13, color: '#5F6B7D', letterSpacing: 1 }}>姓 名</Text>
+          <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 19, color: '#1A2230' }}>林志杰</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 13, color: '#5F6B7D', letterSpacing: 1 }}>学 号</Text>
+          <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 700, fontSize: 19, color: '#1A2230' }}>24510206030229</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 15, color: '#5F6B7D', marginTop: 16 }}>2026 年 12 月</Text>
+    </Box>
+  </Box>
+</Slide>

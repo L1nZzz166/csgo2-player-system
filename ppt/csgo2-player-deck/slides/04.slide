@@ -1,0 +1,108 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>02</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>总体架构与部署</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>总体架构：七层链路与组件部署位置</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 18, marginTop: 14, minHeight: 0 }}>
+      {/* 左：L1–L7 清单 */}
+      <Box style={{ width: 668, flexDirection: 'column', gap: 7 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', height: 54, gap: 10, background: '#F7F9FC', border: '1px solid #E5E7EB', borderRadius: 8, padding: '0 12px' }}>
+          <Box style={{ width: 38, height: 28, background: '#E8EFF8', borderRadius: 6, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>L1</Text>
+          </Box>
+          <Text style={{ width: 108, fontSize: 18, fontWeight: 700, color: '#1A2230' }}>数据采集</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#4A5568' }}>Python requests · 重试 / 去重 / 断点</Text>
+          <Text style={{ fontSize: 12, color: '#5F6B7D' }}>crawler/ → data/raw</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', height: 54, gap: 10, background: '#F7F9FC', border: '1px solid #E5E7EB', borderRadius: 8, padding: '0 12px' }}>
+          <Box style={{ width: 38, height: 28, background: '#E8EFF8', borderRadius: 6, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>L2</Text>
+          </Box>
+          <Text style={{ width: 108, fontSize: 18, fontWeight: 700, color: '#1A2230' }}>离线数仓</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#4A5568' }}>Hive 3.1.3 · HDFS 3.3.6</Text>
+          <Text style={{ fontSize: 12, color: '#5F6B7D' }}>ODS / DWD / DWS / ADS</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', height: 54, gap: 10, background: '#F7F9FC', border: '1px solid #E5E7EB', borderRadius: 8, padding: '0 12px' }}>
+          <Box style={{ width: 38, height: 28, background: '#E8EFF8', borderRadius: 6, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>L3</Text>
+          </Box>
+          <Text style={{ width: 108, fontSize: 18, fontWeight: 700, color: '#1A2230' }}>Spark 批处理</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#4A5568' }}>PySpark 3.5.3 on YARN · 3 个作业</Text>
+          <Text style={{ fontSize: 12, color: '#5F6B7D' }}>clean → agg → export</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', height: 54, gap: 10, background: '#F7F9FC', border: '1px solid #E5E7EB', borderRadius: 8, padding: '0 12px' }}>
+          <Box style={{ width: 38, height: 28, background: '#E8EFF8', borderRadius: 6, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>L4</Text>
+          </Box>
+          <Text style={{ width: 108, fontSize: 18, fontWeight: 700, color: '#1A2230' }}>实时流计算</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#4A5568' }}>Structured Streaming · Socket 源</Text>
+          <Text style={{ fontSize: 12, color: '#5F6B7D' }}>1m / 5m 双窗口 + checkpoint</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', height: 54, gap: 10, background: '#F7F9FC', border: '1px solid #E5E7EB', borderRadius: 8, padding: '0 12px' }}>
+          <Box style={{ width: 38, height: 28, background: '#E8EFF8', borderRadius: 6, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>L5</Text>
+          </Box>
+          <Text style={{ width: 108, fontSize: 18, fontWeight: 700, color: '#1A2230' }}>Django 接口</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#4A5568' }}>Django 4.2 + DRF · 39 个 REST</Text>
+          <Text style={{ fontSize: 12, color: '#5F6B7D' }}>/api · code / message / data</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', height: 54, gap: 10, background: '#F7F9FC', border: '1px solid #E5E7EB', borderRadius: 8, padding: '0 12px' }}>
+          <Box style={{ width: 38, height: 28, background: '#E8EFF8', borderRadius: 6, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>L6</Text>
+          </Box>
+          <Text style={{ width: 108, fontSize: 18, fontWeight: 700, color: '#1A2230' }}>移动端 H5</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#4A5568' }}>Vue 3 + Vite · Uniapp shim</Text>
+          <Text style={{ fontSize: 12, color: '#5F6B7D' }}>6 Tab · 22 页面</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', height: 54, gap: 10, background: '#F7F9FC', border: '1px solid #E5E7EB', borderRadius: 8, padding: '0 12px' }}>
+          <Box style={{ width: 38, height: 28, background: '#E8EFF8', borderRadius: 6, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>L7</Text>
+          </Box>
+          <Text style={{ width: 108, fontSize: 18, fontWeight: 700, color: '#1A2230' }}>云端部署</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#4A5568' }}>腾讯云 CVM 2C2G · Nginx + gunicorn</Text>
+          <Text style={{ fontSize: 12, color: '#5F6B7D' }}>62.234.141.102</Text>
+        </Box>
+      </Box>
+
+      {/* 右：三处部署 */}
+      <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between' }}>
+        <Box style={{ background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 16, fontWeight: 700, color: '#0E3F8C' }}>VMware 三节点集群（L1–L4）</Text>
+          <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230' }}>csgo-master 192.168.29.10</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.4 }}>NameNode / ResourceManager / Hive Metastore / MySQL / Streaming Driver</Text>
+          <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230' }}>csgo-slave1 .11 · csgo-slave2 .12</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568' }}>DataNode / NodeManager，共 3 个节点</Text>
+        </Box>
+        <Box style={{ background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 16, fontWeight: 700, color: '#0E3F8C' }}>腾讯云 CVM（L5–L7）· 62.234.141.102</Text>
+          <Text style={{ fontSize: 13, color: '#1A2230', lineHeight: 1.45 }}>2C2G · Nginx :80 → <span style={{ fontWeight: 700 }}>/api</span> → gunicorn 127.0.0.1:8001</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.45 }}>systemd 服务 csgo-arena；H5 静态目录 /var/www/csgo-arena/h5；媒体 /media 38 MB</Text>
+        </Box>
+        <Box style={{ background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 16, fontWeight: 700, color: '#0E3F8C' }}>本机运行版（答辩现场演示）</Text>
+          <Text style={{ fontSize: 13, color: '#1A2230', lineHeight: 1.45 }}>local_app/start.bat → 127.0.0.1:8686 页面服务 + Django 后端（自动选空闲端口）</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.45 }}>只监听本机；数据库缺失自动 migrate + seed；关闭窗口即停</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 12, height: 50, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '0 16px', flexDirection: 'row', alignItems: 'center' }}>
+      <Text style={{ fontSize: 16, color: '#1A2230' }}><span style={{ fontWeight: 700, color: '#0E3F8C' }}>数据流向：</span>data/raw → HDFS / Hive（ODS → DWD → DWS → ADS）→ Spark 批处理 → Socket 流计算 → MySQL / JSON → Django /api → Vue / Uniapp / 公网 H5</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>04</span> / 13</Text>
+  </Box>
+</Slide>

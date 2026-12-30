@@ -1,0 +1,98 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>01</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>数据来源与规模</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>数据来源与规模：3 个来源，20 万行地图级明细</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 20, marginTop: 14, minHeight: 0 }}>
+      {/* 左列：来源表 + KPI + 结论 */}
+      <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between', minWidth: 0 }}>
+        <Table
+          style={{ width: '100%', height: 276 }}
+          defaultTextStyle={{ fontSize: 16, color: '#1A2230', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.25 }}
+          defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+          cells={[
+            [
+              { text: '来源', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#1E4FA8' } } },
+              { text: '形式与格式', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#1E4FA8' } } },
+              { text: '采集时间', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#1E4FA8' } } },
+              { text: '规模', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#1E4FA8' } } }
+            ],
+            [
+              { text: 'HLTV 结果页', textStyle: { bold: true, color: '#0E3F8C' } },
+              'HTML 解析为 CSV；重试 3 次、间隔 ≥1 s',
+              '2026-12-17',
+              '种子 12 条'
+            ],
+            [
+              { text: '公开数据集', textStyle: { bold: true, color: '#0E3F8C' } },
+              'Liquipedia 公开页 / 下载直链 → JSON / CSV',
+              '2026-12-17',
+              '种子 12 条'
+            ],
+            [
+              { text: 'bulk_expand 扩量', textStyle: { bold: true, color: '#0E3F8C' } },
+              '按真实战队 / 赛事 / 地图字段与日期生成',
+              '2026-12-17',
+              '200,000 行 · 715 分区'
+            ],
+            [
+              { text: '合计', textStyle: { bold: true, color: '#0E3F8C' } },
+              '20 个字段：时间 / 类别 / 数值 / 文本四类齐全',
+              '2025-01 ~ 2026-12',
+              '762 个文件 · 36 MB'
+            ]
+          ]}
+        />
+
+        <Box style={{ flexDirection: 'row', gap: 12 }}>
+          <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>200,000</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>ODS 原始行数</Text>
+          </Box>
+          <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>198,013</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>清洗后 DWD 行数</Text>
+          </Box>
+          <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>762</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>原始文件 · 36 MB</Text>
+          </Box>
+          <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+            <Text style={{ fontSize: 38, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>24</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>个月 · 2025-01 起</Text>
+          </Box>
+        </Box>
+
+        <Box style={{ background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '12px 16px' }}>
+          <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#0E3F8C' }}>判断：</span>规模、跨度、字段类型三项同时达线；原始 200,000 → 去重 198,992 → 必填过滤 198,013，三级数字可由 <span style={{ fontWeight: 700 }}>--qc</span> 一键复跑核对。</Text>
+        </Box>
+      </Box>
+
+      {/* 右列：实拍数据总览 */}
+      <Box style={{ width: 196, flexDirection: 'column' }}>
+        <Box style={{ border: '1px solid #D6DCE5', borderRadius: 18, padding: 5, background: '#F0F5FC', width: 196 }}>
+          <Image src='assets/data_overview.png' style={{ width: 184, height: 388, borderRadius: 13, objectFit: 'cover' }} />
+        </Box>
+        <Text style={{ fontSize: 12, color: '#5F6B7D', marginTop: 8, lineHeight: 1.45 }}>实拍：数据总览页（v1.34.0）<br />375 场 · 36 队 · 164 名选手</Text>
+      </Box>
+    </Box>
+
+  </Box>
+
+  {/* 页脚 */}
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>03</span> / 13</Text>
+  </Box>
+</Slide>

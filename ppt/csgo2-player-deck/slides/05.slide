@@ -1,0 +1,122 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>02</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>数仓分层与表血缘</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>数仓分层与表血缘：ODS → ADS 一条链</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    {/* 血链条：5 个节点 */}
+    <Box style={{ flexDirection: 'row', alignItems: 'stretch', height: 126, marginTop: 14 }}>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8', letterSpacing: 0.5 }}>ODS 原始 · 外表 ORC</Text>
+        <Text style={{ fontSize: 15, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>stg_match_csv / ods_match_raw</Text>
+        <Text style={{ fontSize: 28, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1, marginTop: 2 }}>200,000</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568' }}>20 个字段，未清洗</Text>
+      </Box>
+      <Box style={{ width: 24, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 20, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8', letterSpacing: 0.5 }}>DWD 明细 · Parquet</Text>
+        <Text style={{ fontSize: 15, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>dwd_match_detail</Text>
+        <Text style={{ fontSize: 28, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1, marginTop: 2 }}>198,013</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568' }}>715 分区 · 主键 match_id</Text>
+      </Box>
+      <Box style={{ width: 24, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 20, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8', letterSpacing: 0.5 }}>DWS 汇总 · ORC</Text>
+        <Text style={{ fontSize: 15, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>dws_team_day</Text>
+        <Text style={{ fontSize: 28, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1, marginTop: 2 }}>25,700</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568' }}>战队 × 日，一场拆两队</Text>
+      </Box>
+      <Box style={{ width: 24, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 20, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8', letterSpacing: 0.5 }}>ADS 结果 · ORC</Text>
+        <Text style={{ fontSize: 15, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>ads_team_ranking 等</Text>
+        <Text style={{ fontSize: 28, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1, marginTop: 2 }}>14 个</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568' }}>指标结果集，供导出查询</Text>
+      </Box>
+      <Box style={{ width: 24, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 20, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #1E4FA8', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8', letterSpacing: 0.5 }}>MySQL → Django /api</Text>
+        <Text style={{ fontSize: 15, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>ads_team_ranking 36 行</Text>
+        <Text style={{ fontSize: 28, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1, marginTop: 2 }}>39 个</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568' }}>REST 接口对外提供数据</Text>
+      </Box>
+    </Box>
+
+    {/* 下半区：清洗表 + 口径卡 */}
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 16, marginTop: 12, minHeight: 0 }}>
+      <Box style={{ width: 640, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 17, fontWeight: 700, color: '#1A2230', marginBottom: 4 }}>清洗前后行数（R1–R8 顺序执行）</Text>
+        <Table
+          style={{ width: '100%', height: 198 }}
+          defaultTextStyle={{ fontSize: 16, color: '#1A2230', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.2 }}
+          defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+          cells={[
+            [
+              { text: '阶段', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#1E4FA8' } } },
+              { text: '行数', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#1E4FA8' } } },
+              { text: '说明', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#1E4FA8' } } }
+            ],
+            [
+              { text: 'input_rows', textStyle: { bold: true, color: '#0E3F8C' } },
+              { text: '200,000', textStyle: { bold: true, color: '#0E3F8C' } },
+              '20 字段原始 CSV，36 MB / 762 文件'
+            ],
+            [
+              { text: 'after_dedup', textStyle: { bold: true, color: '#0E3F8C' } },
+              '198,992',
+              '按 match_id 去重，删除 1,008 行'
+            ],
+            [
+              { text: 'after_required_fields', textStyle: { bold: true, color: '#0E3F8C' } },
+              '198,013',
+              '必填字段缺失过滤，再删 979 行'
+            ],
+            [
+              { text: 'output_rows', textStyle: { bold: true, color: '#0E3F8C' } },
+              { text: '198,013', textStyle: { bold: true, color: '#0E3F8C' } },
+              'dropped 1,987 行，写入 DWD 分区表'
+            ]
+          ]}
+        />
+        <Text style={{ fontSize: 12, color: '#5F6B7D', marginTop: 4 }}>质检留痕：data/qc_report.md · clean_qc.json（--qc 输出）；清洗规则见 warehouse/clean_rules.md。</Text>
+      </Box>
+
+      <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 16px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 17, fontWeight: 700, color: '#1A2230' }}>粒度与口径（答辩必问）</Text>
+        <Box style={{ flexDirection: 'column', gap: 8, marginTop: 8 }}>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>DWD</span>　一张地图一条记录，主键 match_id；按 dt 分区共 715 个。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>DWS</span>　一场比赛给两队各记一行，再按战队 + dt 求和；map_cnt 是地图场次。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>ADS</span>　一个战队一条当前榜；系列赛场次用 count(distinct series_id)。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>视图</span>　view_match_live 复用 DWD，过滤 stars ≥ 4 或 viewers ≥ 50,000。</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 8, height: 42, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '0 16px', flexDirection: 'row', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1A2230' }}><span style={{ fontWeight: 700, color: '#0E3F8C' }}>判断：</span>Hive SQL 与 PySpark 共用同一套清洗规则与口径，198,013 行与 715 个分区可按表名直接复核。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>05</span> / 13</Text>
+  </Box>
+</Slide>

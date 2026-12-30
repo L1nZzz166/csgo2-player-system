@@ -1,0 +1,61 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>07</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>总结展望与 AI 心得</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>总结展望：成果、待改进、AI 使用心得与课程建议</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 14, marginTop: 14 }}>
+      <Box style={{ flexDirection: 'row', gap: 16, height: 240 }}>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>项目成果</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>七层链路全部跑通：762 个原始文件 → DWD 198,013 行 → 14 个 ADS → 2 个流式查询 → 39 个接口 → 22 个页面 → 公网可访问。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 36, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>7 层 · 39 接口</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 5 }}>本地 48 项测试通过</Text>
+          </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>待改进</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>真实抓取占比偏低，需扩大 HLTV / 虎扑真实采集；补齐集群 YARN 截图与 Application ID；录制 3–5 分钟演示视频。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 36, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>3 项待办</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 5 }}>数据 / 集群 / 视频</Text>
+          </Box>
+        </Box>
+      </Box>
+
+      <Box style={{ flexDirection: 'row', gap: 16, height: 240 }}>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>AI 使用心得</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>采纳脚本骨架、测试用例与文档结构；否决 pandas 替代 Spark、编造性能数字；人工修正指标口径、集群命令与页面文案。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 24, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.1 }}>WorkBuddy · DeepSeek V4.1</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 3 }}>辅助开发工具</Text>
+          </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 20px', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <Text style={{ fontSize: 24, fontWeight: 700, color: '#0E3F8C' }}>课程建议</Text>
+          <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>增加 Hive 与 Spark on YARN 的实操课时和报错排查案例；提供集群预约与样例数据模板；汇报增设口径抽问。</Text>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+            <Text style={{ fontSize: 36, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>3 条建议</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginBottom: 5 }}>课时 · 资源 · 考核</Text>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>12</span> / 13</Text>
+  </Box>
+</Slide>

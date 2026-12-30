@@ -1,0 +1,122 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>03</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>Spark 作业与优化</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>Spark 作业与性能优化：1.437 s → 0.320 s</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    {/* 上排：耗时条 + 作业卡 */}
+    <Box style={{ flexDirection: 'row', gap: 16, height: 164, marginTop: 14 }}>
+      <Box style={{ width: 660, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 16, fontWeight: 700, color: '#1A2230' }}>同口径基准：缓存后的 groupBy 耗时</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginTop: 8 }}>
+          <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Text style={{ width: 52, fontSize: 14, color: '#4A5568' }}>优化前</Text>
+            <Box style={{ width: 280, height: 22, background: '#E8EFF8', borderRadius: 4 }}>
+              <Box style={{ width: 280, height: 22, background: '#8FA9BD', borderRadius: 4 }} />
+            </Box>
+            <Text style={{ fontSize: 18, fontWeight: 700, color: '#4A5568' }}>1.437 s</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', alignItems: 'center' }}>
+            <Text style={{ fontSize: 40, fontWeight: 700, color: '#1E4FA8', lineHeight: 1.05 }}>-77.7%</Text>
+            <Text style={{ fontSize: 12, color: '#4A5568' }}>groupBy 耗时下降</Text>
+          </Box>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginTop: 6 }}>
+          <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Text style={{ width: 52, fontSize: 14, color: '#4A5568' }}>优化后</Text>
+            <Box style={{ width: 280, height: 22, background: '#E8EFF8', borderRadius: 4 }}>
+              <Box style={{ width: 62, height: 22, background: '#1E4FA8', borderRadius: 4 }} />
+            </Box>
+            <Text style={{ fontSize: 18, fontWeight: 700, color: '#1E4FA8' }}>0.320 s</Text>
+          </Box>
+        </Box>
+        <Text style={{ fontSize: 12, color: '#5F6B7D', marginTop: 4 }}>环境 local[*] · 198,013 行 × 20 列 · --benchmark 实测（2026-12-17）</Text>
+      </Box>
+
+      <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 16, fontWeight: 700, color: '#1A2230' }}>3 个 PySpark 作业 · 13 类指标</Text>
+        <Text style={{ fontSize: 14, color: '#1A2230', lineHeight: 1.55, marginTop: 5 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>clean_dwd.py</span>　R1–R8 清洗，输出 DWD（Parquet，本地 CSV 兜底）</Text>
+        <Text style={{ fontSize: 14, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>agg_ads.py</span>　13 类指标，写入 DWS 与 14 个 ADS 结果集</Text>
+        <Text style={{ fontSize: 14, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>export_mysql.py</span>　ADS 导出 CSV 或 JDBC 写入 MySQL</Text>
+        <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>窗口函数 row_number / lead / lag · UDF excitement_score</Text>
+      </Box>
+    </Box>
+
+    {/* 下排：对比表 + explain */}
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 16, marginTop: 12, minHeight: 0 }}>
+      <Box style={{ width: 660, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 16, fontWeight: 700, color: '#1A2230', marginBottom: 4 }}>优化前后对比（同一份输入、同一 --dt 口径）</Text>
+        <Table
+          style={{ width: '100%', height: 268 }}
+          defaultTextStyle={{ fontSize: 15, color: '#1A2230', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.2 }}
+          defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+          cells={[
+            [
+              { text: '优化项', textStyle: { bold: true, color: '#FFFFFF', fontSize: 15 }, cellStyle: { background: { color: '#1E4FA8' } } },
+              { text: '优化前', textStyle: { bold: true, color: '#FFFFFF', fontSize: 15 }, cellStyle: { background: { color: '#1E4FA8' } } },
+              { text: '优化后', textStyle: { bold: true, color: '#FFFFFF', fontSize: 15 }, cellStyle: { background: { color: '#1E4FA8' } } }
+            ],
+            [
+              { text: 'shuffle 分区', textStyle: { bold: true, color: '#0E3F8C' } },
+              '200',
+              '8（单分区数据不再拆出大量小任务）'
+            ],
+            [
+              { text: '广播 join', textStyle: { bold: true, color: '#0E3F8C' } },
+              'autoBroadcastJoinThreshold = -1（关闭）',
+              'F.broadcast(event_tier 三行小表)'
+            ],
+            [
+              { text: '缓存', textStyle: { bold: true, color: '#0E3F8C' } },
+              '无，groupBy 每次重扫源数据',
+              'detail.cache()，物化 0.989 秒'
+            ],
+            [
+              { text: '分区裁剪', textStyle: { bold: true, color: '#0E3F8C' } },
+              '全量扫描',
+              '集群用 --dt 只读当天分区'
+            ],
+            [
+              { text: '实测耗时', textStyle: { bold: true, color: '#0E3F8C' } },
+              { text: '1.437 s', textStyle: { bold: true, color: '#4A5568' } },
+              { text: '0.320 s（-77.7%）', textStyle: { bold: true, color: '#1E4FA8' } }
+            ]
+          ]}
+        />
+      </Box>
+
+      <Box style={{ flex: 1, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 16, fontWeight: 700, color: '#1A2230', marginBottom: 4 }}>explain 摘录：广播 join 已生效</Text>
+        <CodeBlock
+          code={`+- *(2) BroadcastHashJoin [event_tier#214], [event_tier#1657],
+    LeftOuter, BuildRight, false
+   +- FileScan csv [match_id#17, ..., source_url#37]`}
+          language='sql'
+          width={468}
+          fontSize={13}
+          theme='github-light'
+          macHeader={false}
+          background='#F7F9FC'
+        />
+        <Box style={{ flex: 1, marginTop: 10, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '10px 14px', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#0E3F8C' }}>判断：</span>分区裁剪、shuffle 下调、广播 join、缓存四项叠加，groupBy 从 1.437 s 降到 0.320 s；缓存物化 0.989 s 由后续总量、趋势、分位数多次复用摊薄。</Text>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>06</span> / 13</Text>
+  </Box>
+</Slide>

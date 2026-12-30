@@ -1,0 +1,93 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>06</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>最大问题及解决</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>最大问题及解决：Windows 缺 winutils 导致 Spark 读写失败</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    {/* 上排：现象 / 定位 / 方案对比 */}
+    <Box style={{ flexDirection: 'row', gap: 14, height: 312, marginTop: 14 }}>
+      <Box style={{ width: 340, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 14px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, fontWeight: 700, color: '#0E3F8C' }}>现象</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55, marginTop: 6 }}>本机 Windows 运行 agg_ads.py 读取分区目录时作业中断；写 Parquet 也报缺 winutils.exe / hadoop.dll。</Text>
+        <Box style={{ background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, padding: '8px 10px', marginTop: 10 }}>
+          <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.5 }}>Py4JJavaError 底层的异常：</Text>
+          <Text style={{ fontSize: 13, fontWeight: 700, color: '#1A2230', lineHeight: 1.45, marginTop: 2 }}>java.lang.UnsatisfiedLinkError: NativeIO$Windows.access0</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.45, marginTop: 2 }}>RawLocalFileSystem.listStatus / FileUtil.canRead</Text>
+        </Box>
+        <Text style={{ fontSize: 13, color: '#4A5568', lineHeight: 1.5, marginTop: 8 }}>Windows 11 · PySpark 3.4.1 · OpenJDK 17 · local[*]</Text>
+      </Box>
+
+      <Box style={{ width: 378, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 14px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, fontWeight: 700, color: '#0E3F8C' }}>定位过程</Text>
+        <Box style={{ flexDirection: 'row', gap: 8, marginTop: 10 }}>
+          <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>①</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#1A2230', lineHeight: 1.5 }}>单文件 data/sample/matches.csv（36 行）跑 clean_dwd.py 成功，清洗逻辑没问题。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 8, marginTop: 8 }}>
+          <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>②</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#1A2230', lineHeight: 1.5 }}>合并 200,000 行 CSV 清洗成功，输出 198,013 行，读单个文件正常。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 8, marginTop: 8 }}>
+          <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8' }}>③</Text>
+          <Text style={{ flex: 1, fontSize: 14, color: '#1A2230', lineHeight: 1.5 }}>输入改为分区目录立即失败，读目录会调用 Hadoop NativeIO。</Text>
+        </Box>
+        <Box style={{ marginTop: 'auto', background: '#E8EFF8', borderRadius: 6, padding: '6px 10px' }}>
+          <Text style={{ fontSize: 14, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.45 }}>判断：运行环境缺 native 库，不是 SQL 逻辑错误。</Text>
+        </Box>
+      </Box>
+
+      <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 14px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, fontWeight: 700, color: '#0E3F8C' }}>备选方案对比</Text>
+        <Box style={{ flexDirection: 'column', gap: 8, marginTop: 10 }}>
+          <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230', lineHeight: 1.45 }}>A 安装 winutils 并配置 HADOOP_HOME</Text>
+              <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.45 }}>改动系统环境，换机不可复现</Text>
+            </Box>
+            <Text style={{ padding: '2px 8px', borderRadius: 10, background: '#E8EFF8', color: '#4A5568', fontSize: 12 }}>未采纳</Text>
+          </Box>
+          <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230', lineHeight: 1.45 }}>B 改用 pandas 做统计</Text>
+              <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.45 }}>违反不得以单机 pandas 冒充 Spark 的要求</Text>
+            </Box>
+            <Text style={{ padding: '2px 8px', borderRadius: 10, background: '#FBEAEA', color: '#A33A36', fontSize: 12 }}>否决</Text>
+          </Box>
+          <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8, background: '#E8EFF8', borderRadius: 6, padding: '6px 8px' }}>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 14, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.45 }}>C job_common.py 捕获异常：本地 CSV 降级写出</Text>
+              <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.45 }}>集群仍走标准目录与 Parquet / ORC 格式</Text>
+            </Box>
+            <Text style={{ padding: '2px 8px', borderRadius: 10, background: '#1E4FA8', color: '#FFFFFF', fontSize: 12, fontWeight: 700 }}>采纳</Text>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
+
+    {/* 下排：结果 + 同类问题 */}
+    <Box style={{ flexDirection: 'row', gap: 14, flex: 1, marginTop: 12, minHeight: 0 }}>
+      <Box style={{ flex: 1, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '10px 16px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, fontWeight: 700, color: '#0E3F8C' }}>最终结果</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55, marginTop: 4 }}>198,013 行正常产出，3 个 Spark 作业与四项优化全部保留；本地仅输出方式降级，集群仍使用目录 + Parquet/ORC，计算逻辑不变。</Text>
+      </Box>
+      <Box style={{ width: 380, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 16, fontWeight: 700, color: '#0E3F8C' }}>同类问题：双查询抢同一个 Socket 源</Text>
+        <Text style={{ fontSize: 14, color: '#1A2230', lineHeight: 1.5, marginTop: 4 }}>producer.py 按 --clients 2 开两条连接；两个查询各自 readStream、各自 checkpoint 子目录。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>11</span> / 13</Text>
+  </Box>
+</Slide>

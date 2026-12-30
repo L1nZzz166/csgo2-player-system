@@ -1,0 +1,104 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', color: '#1A2230', padding: 60 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 22 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1E4FA8', letterSpacing: 1 }}>04</Text>
+        <Text style={{ fontSize: 14, color: '#5F6B7D', letterSpacing: 0.5 }}>实时流计算</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 期末汇报</Text>
+    </Box>
+
+    <Text style={{ fontSize: 34, fontWeight: 700, color: '#1A2230', marginTop: 6, lineHeight: 1.25 }}>实时流计算：两个窗口查询，各 65 批 SUCCEEDED</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    {/* KPI 行 */}
+    <Box style={{ flexDirection: 'row', gap: 12, height: 112, marginTop: 14 }}>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 40, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>2 个</Text>
+        <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>流式查询（1m 滚动 + 5m 滚动）</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 40, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>65 批</Text>
+        <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>每个查询均为 SUCCEEDED</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 40, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>640 s</Text>
+        <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>连续运行时长（10 秒触发一次）</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 40, fontWeight: 700, color: '#0E3F8C', lineHeight: 1.1 }}>2 min</Text>
+        <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>水位线 · 吞吐 ≥5 条/秒</Text>
+      </Box>
+    </Box>
+
+    {/* 两个查询卡片 */}
+    <Box style={{ flexDirection: 'row', gap: 16, height: 168, marginTop: 12 }}>
+      <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 17, fontWeight: 700, color: '#0E3F8C' }}>region_1m · 按赛区滚动聚合</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55, marginTop: 5 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>窗口</span>　1 分钟滚动窗口，事件时间，水位线 2 分钟</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>聚合</span>　按 region 分组，统计事件数与平均观众</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>输出</span>　update 模式，10 秒触发一批，共 65 批</Text>
+        <Text style={{ fontSize: 12, color: '#5F6B7D', marginTop: 4 }}>checkpoint：hdfs://csgo-master:9000/user/csgo/ck/match_stream/region_1m</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 17, fontWeight: 700, color: '#0E3F8C' }}>map_5m · 按地图滚动聚合</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55, marginTop: 5 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>窗口</span>　5 分钟滚动窗口，事件时间，水位线 2 分钟</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>聚合</span>　按 map_name 分组，统计事件数与平均观众</Text>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}><span style={{ fontWeight: 700, color: '#1E4FA8' }}>输出</span>　append 模式，10 秒触发一批，共 65 批</Text>
+        <Text style={{ fontSize: 12, color: '#5F6B7D', marginTop: 4 }}>checkpoint：hdfs://csgo-master:9000/user/csgo/ck/match_stream/map_5m</Text>
+      </Box>
+    </Box>
+
+    {/* 链路节点 */}
+    <Box style={{ flexDirection: 'row', alignItems: 'center', height: 104, marginTop: 12 }}>
+      <Box style={{ flex: 1, height: 96, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8' }}>01 事件源</Text>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>producer.py</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.4, marginTop: 2 }}>Socket 127.0.0.1:9999<br />≥5 条/秒 · --clients 2</Text>
+      </Box>
+      <Box style={{ width: 22, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, height: 96, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8' }}>02 两条独立流</Text>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>readStream × 2</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.4, marginTop: 2 }}>各自 readStream 与查询名<br />互不占用连接</Text>
+      </Box>
+      <Box style={{ width: 22, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, height: 96, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8' }}>03 事件时间</Text>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>watermark 2 min</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.4, marginTop: 2 }}>容忍迟到与乱序事件<br />窗口结果按批次更新</Text>
+      </Box>
+      <Box style={{ width: 22, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, height: 96, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8' }}>04 触发与输出</Text>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>trigger 10 s</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.4, marginTop: 2 }}>region：update<br />map：append</Text>
+      </Box>
+      <Box style={{ width: 22, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, fontWeight: 700, color: '#1E4FA8' }}>→</Text>
+      </Box>
+      <Box style={{ flex: 1, height: 96, background: '#E8EFF8', border: '1px solid #1E4FA8', borderRadius: 10, padding: '8px 12px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 12, fontWeight: 700, color: '#1E4FA8' }}>05 状态与恢复</Text>
+        <Text style={{ fontSize: 14, fontWeight: 700, color: '#1A2230', marginTop: 2 }}>HDFS checkpoint</Text>
+        <Text style={{ fontSize: 12, color: '#4A5568', lineHeight: 1.4, marginTop: 2 }}>两个查询各自子目录<br />重启从断点续跑</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 8, height: 44, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', borderRadius: 8, padding: '0 16px', flexDirection: 'row', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1A2230' }}><span style={{ fontWeight: 700, color: '#0E3F8C' }}>判断：</span>双查询共享同一 Socket 源时改为 --clients 2 两条独立连接；水位线与独立 checkpoint 让 65 批全部成功且可恢复。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}>CS：GO2玩家系统 · 2024级云计算应用02班 林志杰 24510206030229</Text>
+    <Text style={{ fontSize: 13, color: '#5F6B7D' }}><span style={{ color: '#1E4FA8', fontWeight: 700 }}>07</span> / 13</Text>
+  </Box>
+</Slide>
