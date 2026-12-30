@@ -45,3 +45,7 @@ deploy/.env
 
 # 本地生成的作业打包产物
 submit/
+
+# PPT 生成过程缓存
+ppt/**/.slidep/
+ppt/**/.cache/
