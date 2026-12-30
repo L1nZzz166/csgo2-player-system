@@ -6,9 +6,9 @@
 
 | # | 材料 | 存放位置 | 状态 |
 | --- | --- | --- | --- |
-| 1 | 项目源码包（zip） | 根目录各层；`python tools/package_submission.py --student-id 学号 --name 姓名` 生成 | [x] 脚本与源码就绪，提交前执行 |
+| 1 | 项目源码包（zip） | 根目录各层；`python tools/package_submission.py --student-id 24510206030229 --name 林志杰` 生成 | [x] 已生成 `submit/24510206030229-林志杰-source.zip` |
 | 2 | 数据集与建库脚本 | `data/raw`（36MB）、`data/sample`、`warehouse/hive_ddl.sql`、`warehouse/clean_rules.md`、`data/qc_report.md` | [x] 已有；[ ] 集群重跑后补 `count(*)` 截图 |
-| 3 | 技术文档 | `docs/技术文档-CS：GO2玩家系统.docx` | [x] 成稿，六部分约 8000 汉字；[ ] 填写封面班级/姓名/学号、6.4 节本人总结与 AI 心得 |
+| 3 | 技术文档 | `docs/技术文档-CS：GO2玩家系统.docx` | [x] 成稿，六部分约 8000 汉字；[x] 封面已填 2024级云计算应用02班 / 林志杰 / 24510206030229；[ ] 6.4 节本人总结与 AI 心得（待本人填写） |
 | 4 | 汇报文件 | `slides/slides.html`（单文件 7 页 HTML，方向键/按钮翻页，可打印） | [x] 成稿；二维码已更新为公网地址 `http://62.234.141.102/`；[ ] 填封面信息、替换截图占位 |
 | 5 | 演示视频 | `docs/demo_video_script.md` 提供 3–5 分钟分镜与讲解词 | [ ] 本人录制 mp4（≤200MB），命名 `学号-姓名` |
 
